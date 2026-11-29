@@ -1,3 +1,3 @@
-2026-11-29T22:03:08.272831+05:30
-status: ok
-posts: 1
+2026-11-29T23:52:24.878980+05:30
+status: gemini_failed
+posts: 0
