@@ -1,72 +1,6 @@
 {
   "runs": [
     {
-      "run_id": "2026-10-11T17:06:55.823194+05:30",
-      "status": "ok",
-      "posts_published": 0,
-      "policy_published": 1,
-      "items_seen": 1,
-      "items_evaluated": 0,
-      "items_skipped": 0,
-      "views_filtered": 0,
-      "more_reads": 1,
-      "learn_links_matched": 0,
-      "policy_seen": 6,
-      "policy_evaluated": 6,
-      "policy_skipped": 5,
-      "items_detail": [],
-      "policy_detail": [
-        {
-          "title": "Prime Minister's speech during inauguration of development projects in Chennai.",
-          "score": 1,
-          "gate": "Skip entirely",
-          "ministry": "Prime Minister's Office",
-          "horizon": "Immediate",
-          "material": false
-        },
-        {
-          "title": "INS Sahyadri arrives in Vladivostok for bilateral exercise Indra-2026 with Russia.",
-          "score": 1,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Defence",
-          "horizon": "Immediate",
-          "material": false
-        },
-        {
-          "title": "Foundation stone laying for ICMR High Altitude Medical Research Centre in Keylong.",
-          "score": 2,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Health and Family Welfare",
-          "horizon": "Immediate",
-          "material": false
-        },
-        {
-          "title": "Minister leads youth in fitness activities and anti-drug rally.",
-          "score": 1,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Youth Affairs and Sports",
-          "horizon": "Immediate",
-          "material": false
-        },
-        {
-          "title": "Uttarakhand delegation meets West Bengal Governor during Yuva Sangam Phase VII.",
-          "score": 1,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Education",
-          "horizon": "Immediate",
-          "material": false
-        },
-        {
-          "title": "India's self-reliance mission in pulses production.",
-          "score": 6,
-          "gate": "Policy Desk",
-          "ministry": "Ministry of Agriculture and Farmers Welfare",
-          "horizon": "Structural (3-5Y+)",
-          "material": false
-        }
-      ]
-    },
-    {
       "run_id": "2026-10-11T19:53:21.250871+05:30",
       "status": "gemini_failed",
       "posts_published": 0,
@@ -30943,6 +30877,15 @@
         }
       ],
       "policy_detail": []
+    },
+    {
+      "run_id": "2026-12-01T04:24:44.192751+05:30",
+      "status": "skipped",
+      "posts_published": 0,
+      "policy_published": 0,
+      "items_seen": 0,
+      "items_skipped": 0,
+      "more_reads": 0
     }
   ]
 }
