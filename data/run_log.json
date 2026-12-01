@@ -1,34 +1,6 @@
 {
   "runs": [
     {
-      "run_id": "2026-10-12T01:12:57.522171+05:30",
-      "status": "ok",
-      "posts_published": 1,
-      "policy_published": 0,
-      "items_seen": 2,
-      "items_evaluated": 1,
-      "items_skipped": 0,
-      "views_filtered": 1,
-      "more_reads": 0,
-      "learn_links_matched": 0,
-      "policy_seen": 0,
-      "policy_evaluated": 0,
-      "policy_skipped": 0,
-      "items_detail": [
-        {
-          "title": "Students get 10% off on Air India domestic base fares",
-          "score": 5,
-          "gate": "Impact post",
-          "content_type": "news",
-          "persona": "new_investor",
-          "category": "product",
-          "actionability": 1,
-          "behavioral_risk": "low"
-        }
-      ],
-      "policy_detail": []
-    },
-    {
       "run_id": "2026-10-12T06:15:42.960050+05:30",
       "status": "ok",
       "posts_published": 0,
@@ -30854,6 +30826,96 @@
           "gate": "Skip entirely",
           "ministry": "Prime Minister's Office",
           "horizon": "Immediate",
+          "material": false
+        }
+      ]
+    },
+    {
+      "run_id": "2026-12-01T17:43:55.366848+05:30",
+      "status": "ok",
+      "posts_published": 0,
+      "policy_published": 1,
+      "items_seen": 9,
+      "items_evaluated": 0,
+      "items_skipped": 2,
+      "views_filtered": 3,
+      "more_reads": 1,
+      "learn_links_matched": 0,
+      "policy_seen": 9,
+      "policy_evaluated": 9,
+      "policy_skipped": 8,
+      "items_detail": [],
+      "policy_detail": [
+        {
+          "title": "Home Minister participates in Lok Sabha discussion on 132nd Constitutional Amendment and Delimitation (Second) Bill, 2026.",
+          "score": 2,
+          "gate": "Skip entirely",
+          "ministry": "Ministry of Home Affairs",
+          "horizon": "Pending Parliament",
+          "material": false
+        },
+        {
+          "title": "Ministry of Science to host event celebrating poverty alleviation technologies.",
+          "score": 1,
+          "gate": "Skip entirely",
+          "ministry": "Ministry of Science and Technology",
+          "horizon": "Immediate",
+          "material": false
+        },
+        {
+          "title": "RARI Patna hosts CCRAS Abhyudaya Darshan 2026 for Ayurveda research exhibition.",
+          "score": 1,
+          "gate": "Skip entirely",
+          "ministry": "Ministry of AYUSH",
+          "horizon": "Immediate",
+          "material": false
+        },
+        {
+          "title": "CCRAS-CARI hosts Abhyudaya Darshan 2026 open house in New Delhi.",
+          "score": 1,
+          "gate": "Skip entirely",
+          "ministry": "Ministry of AYUSH",
+          "horizon": "Immediate",
+          "material": false
+        },
+        {
+          "title": "Bhandara district level capacity building and labour code awareness program.",
+          "score": 2,
+          "gate": "Skip entirely",
+          "ministry": "Ministry of Labour and Employment",
+          "horizon": "Immediate",
+          "material": false
+        },
+        {
+          "title": "Digital India Bhashini Division included in UNDP Atlas of Innovation.",
+          "score": 2,
+          "gate": "Skip entirely",
+          "ministry": "Ministry of Electronics and IT",
+          "horizon": "Immediate",
+          "material": false
+        },
+        {
+          "title": "Nationwide Digital Life Certificate Campaign 5 concludes with 1.94 crore certificates issued.",
+          "score": 2,
+          "gate": "Skip entirely",
+          "ministry": "Ministry of Personnel, Public Grievances and Pensions",
+          "horizon": "Immediate",
+          "material": false
+        },
+        {
+          "title": "National Land Monetization Corporation extends e-auction deadline for 5.12-acre plot in New Delhi.",
+          "score": 4,
+          "gate": "Skip entirely",
+          "ministry": "Ministry of Finance",
+          "horizon": "Immediate",
+          "material": false
+        },
+        {
+          "title": "TRAI issues Standards of Quality of Service (Amendment) Regulations, 2026 for wireline and wireless services.",
+          "score": 7,
+          "gate": "Policy Desk",
+          "ministry": "TRAI",
+          "horizon": "Near-term (0-12M)",
           "material": false
         }
       ]
