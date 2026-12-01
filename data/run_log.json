@@ -1,48 +1,6 @@
 {
   "runs": [
     {
-      "run_id": "2026-10-11T21:28:30.678031+05:30",
-      "status": "ok",
-      "posts_published": 0,
-      "policy_published": 0,
-      "items_seen": 3,
-      "items_evaluated": 0,
-      "items_skipped": 0,
-      "views_filtered": 2,
-      "more_reads": 1,
-      "learn_links_matched": 0,
-      "policy_seen": 3,
-      "policy_evaluated": 3,
-      "policy_skipped": 3,
-      "items_detail": [],
-      "policy_detail": [
-        {
-          "title": "Minister of DoNER to lead development-focused programs in Mizoram.",
-          "score": 2,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Development of North Eastern Region",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        },
-        {
-          "title": "Prime Minister attends golden jubilee celebration of a school in Chennai.",
-          "score": 1,
-          "gate": "Skip entirely",
-          "ministry": "Prime Minister's Office",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        },
-        {
-          "title": "Prime Minister inaugurates and lays foundation for development projects worth over Rs 13,000 crore in Chennai.",
-          "score": 4,
-          "gate": "Skip entirely",
-          "ministry": "Prime Minister's Office",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        }
-      ]
-    },
-    {
       "run_id": "2026-10-11T22:17:05.947884+05:30",
       "status": "ok",
       "posts_published": 1,
@@ -30853,6 +30811,32 @@
       "items_seen": 0,
       "items_skipped": 0,
       "more_reads": 0
+    },
+    {
+      "run_id": "2026-12-01T09:43:11.379804+05:30",
+      "status": "ok",
+      "posts_published": 0,
+      "policy_published": 0,
+      "items_seen": 11,
+      "items_evaluated": 0,
+      "items_skipped": 9,
+      "views_filtered": 1,
+      "more_reads": 0,
+      "learn_links_matched": 0,
+      "policy_seen": 1,
+      "policy_evaluated": 1,
+      "policy_skipped": 1,
+      "items_detail": [],
+      "policy_detail": [
+        {
+          "title": "Prime Minister acknowledges criticality achievement at RAPP-8 nuclear power plant.",
+          "score": 2,
+          "gate": "Skip entirely",
+          "ministry": "Department of Atomic Energy",
+          "horizon": "Immediate",
+          "material": false
+        }
+      ]
     }
   ]
 }
