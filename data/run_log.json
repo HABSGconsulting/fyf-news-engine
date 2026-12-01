@@ -1,48 +1,6 @@
 {
   "runs": [
     {
-      "run_id": "2026-10-11T19:53:21.250871+05:30",
-      "status": "gemini_failed",
-      "posts_published": 0,
-      "policy_published": 0,
-      "items_seen": 6,
-      "items_evaluated": 0,
-      "items_skipped": 0,
-      "views_filtered": 0,
-      "more_reads": 0,
-      "learn_links_matched": 0,
-      "policy_seen": 3,
-      "policy_evaluated": 3,
-      "policy_skipped": 3,
-      "items_detail": [],
-      "policy_detail": [
-        {
-          "title": "Prime Minister's address at the Golden Jubilee celebration of Jayagopal Garodia Hindu Vidyalaya.",
-          "score": 1,
-          "gate": "Skip entirely",
-          "ministry": "Prime Minister's Office",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        },
-        {
-          "title": "Department of Ex-Servicemen Welfare intensifies efforts for Special Campaign 6.0 regarding cleanliness and pendency reduction.",
-          "score": 2,
-          "gate": "Skip entirely",
-          "ministry": "Department of Ex-Servicemen Welfare",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        },
-        {
-          "title": "IITM Pune organizes APARC Early Career Workshop and curtain raiser for ESTIC.",
-          "score": 1,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Earth Sciences",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        }
-      ]
-    },
-    {
       "run_id": "2026-10-11T21:28:30.678031+05:30",
       "status": "ok",
       "posts_published": 0,
@@ -30880,6 +30838,15 @@
     },
     {
       "run_id": "2026-12-01T04:24:44.192751+05:30",
+      "status": "skipped",
+      "posts_published": 0,
+      "policy_published": 0,
+      "items_seen": 0,
+      "items_skipped": 0,
+      "more_reads": 0
+    },
+    {
+      "run_id": "2026-12-01T05:52:34.693597+05:30",
       "status": "skipped",
       "posts_published": 0,
       "policy_published": 0,
