@@ -1,15 +1,6 @@
 {
   "runs": [
     {
-      "run_id": "2026-10-13T04:05:38.940841+05:30",
-      "status": "skipped",
-      "posts_published": 0,
-      "policy_published": 0,
-      "items_seen": 0,
-      "items_skipped": 0,
-      "more_reads": 0
-    },
-    {
       "run_id": "2026-10-13T08:14:08.393500+05:30",
       "status": "ok",
       "posts_published": 4,
@@ -30629,6 +30620,15 @@
           "material": false
         }
       ]
+    },
+    {
+      "run_id": "2026-12-03T04:53:25.124193+05:30",
+      "status": "skipped",
+      "posts_published": 0,
+      "policy_published": 0,
+      "items_seen": 0,
+      "items_skipped": 0,
+      "more_reads": 0
     }
   ]
 }
