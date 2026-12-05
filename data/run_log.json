@@ -1,96 +1,6 @@
 {
   "runs": [
     {
-      "run_id": "2026-10-15T05:39:39.366522+05:30",
-      "status": "ok",
-      "posts_published": 0,
-      "policy_published": 1,
-      "items_seen": 2,
-      "items_evaluated": 0,
-      "items_skipped": 0,
-      "views_filtered": 0,
-      "more_reads": 1,
-      "learn_links_matched": 0,
-      "policy_seen": 19,
-      "policy_evaluated": 9,
-      "policy_skipped": 8,
-      "items_detail": [],
-      "policy_detail": [
-        {
-          "title": "National Saras Mela to be held in Vijayawada",
-          "score": 1,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Rural Development",
-          "horizon": "Immediate",
-          "material": false
-        },
-        {
-          "title": "Advanced chemicals, petrochemicals and material technologies included under RDI scheme",
-          "score": 6,
-          "gate": "Policy Desk",
-          "ministry": "Ministry of Chemicals and Fertilizers",
-          "horizon": "Cyclical (1-3Y)",
-          "material": false
-        },
-        {
-          "title": "CCRAS launches SPARK 5.0 and Ayurshodh 2026 for Ayurveda research",
-          "score": 2,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Ayush",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        },
-        {
-          "title": "Government integrates National Law Universities to resolve pending criminal cases in hotspot districts",
-          "score": 4,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Law and Justice",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        },
-        {
-          "title": "ITRA to organize national seminar on AI in Ayurveda",
-          "score": 1,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Ayush",
-          "horizon": "Immediate",
-          "material": false
-        },
-        {
-          "title": "KAUMARACON 2026 international pediatric Ayurveda conference to begin",
-          "score": 1,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Ayush",
-          "horizon": "Immediate",
-          "material": false
-        },
-        {
-          "title": "India and Brunei review bilateral trade and economic cooperation",
-          "score": 3,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Commerce and Industry",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        },
-        {
-          "title": "Defence Minister calls for closer collaboration between academia and industry for indigenous tech",
-          "score": 3,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Defence",
-          "horizon": "Structural (3-5Y+)",
-          "material": false
-        },
-        {
-          "title": "India strengthens S&T partnership with Global South through MEA-CSIR program",
-          "score": 3,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of External Affairs",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        }
-      ]
-    },
-    {
       "run_id": "2026-10-15T07:23:29.390831+05:30",
       "status": "ok",
       "posts_published": 3,
@@ -30295,6 +30205,51 @@
           "gate": "Skip entirely",
           "ministry": "Press Information Bureau",
           "horizon": "Near-term (0-12M)",
+          "material": false
+        }
+      ]
+    },
+    {
+      "run_id": "2026-12-05T10:15:21.030943+05:30",
+      "status": "ok",
+      "posts_published": 1,
+      "policy_published": 1,
+      "items_seen": 6,
+      "items_evaluated": 1,
+      "items_skipped": 1,
+      "views_filtered": 2,
+      "more_reads": 2,
+      "learn_links_matched": 0,
+      "policy_seen": 4,
+      "policy_evaluated": 2,
+      "policy_skipped": 1,
+      "items_detail": [
+        {
+          "title": "US Fed rate hikes loom despite job market cooling",
+          "score": 5,
+          "gate": "Impact post",
+          "content_type": "news",
+          "persona": "long_term_investor",
+          "category": "macro",
+          "actionability": 1,
+          "behavioral_risk": "medium"
+        }
+      ],
+      "policy_detail": [
+        {
+          "title": "Government initiates AgriStack as a digital public infrastructure for the agricultural sector.",
+          "score": 7,
+          "gate": "Policy Desk",
+          "ministry": "Ministry of Agriculture and Farmers Welfare",
+          "horizon": "Structural (3-5Y+)",
+          "material": false
+        },
+        {
+          "title": "CSIR-NIScPR organizes workshop on technology readiness assessment and capacity building.",
+          "score": 2,
+          "gate": "Skip entirely",
+          "ministry": "Ministry of Science and Technology",
+          "horizon": "Immediate",
           "material": false
         }
       ]
