@@ -1,23 +1,6 @@
 {
   "runs": [
     {
-      "run_id": "2026-10-16T21:10:40.977993+05:30",
-      "status": "gemini_failed",
-      "posts_published": 0,
-      "policy_published": 0,
-      "items_seen": 1,
-      "items_evaluated": 0,
-      "items_skipped": 0,
-      "views_filtered": 0,
-      "more_reads": 0,
-      "learn_links_matched": 0,
-      "policy_seen": 14,
-      "policy_evaluated": 0,
-      "policy_skipped": 0,
-      "items_detail": [],
-      "policy_detail": []
-    },
-    {
       "run_id": "2026-10-16T23:17:30.716209+05:30",
       "status": "gemini_failed",
       "posts_published": 0,
@@ -29738,6 +29721,15 @@
     },
     {
       "run_id": "2026-12-07T01:00:24.145520+05:30",
+      "status": "skipped",
+      "posts_published": 0,
+      "policy_published": 0,
+      "items_seen": 0,
+      "items_skipped": 0,
+      "more_reads": 0
+    },
+    {
+      "run_id": "2026-12-07T02:59:19.543227+05:30",
       "status": "skipped",
       "posts_published": 0,
       "policy_published": 0,
