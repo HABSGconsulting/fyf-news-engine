@@ -1,34 +1,6 @@
 {
   "runs": [
     {
-      "run_id": "2026-10-18T19:05:26.109269+05:30",
-      "status": "ok",
-      "posts_published": 1,
-      "policy_published": 0,
-      "items_seen": 2,
-      "items_evaluated": 1,
-      "items_skipped": 0,
-      "views_filtered": 0,
-      "more_reads": 1,
-      "learn_links_matched": 0,
-      "policy_seen": 0,
-      "policy_evaluated": 0,
-      "policy_skipped": 0,
-      "items_detail": [
-        {
-          "title": "Mandatory train travel insurance coming for station counter tickets from October 2026",
-          "score": 6,
-          "gate": "Impact post",
-          "content_type": "news",
-          "persona": "new_investor",
-          "category": "regulatory",
-          "actionability": 1,
-          "behavioral_risk": "low"
-        }
-      ],
-      "policy_detail": []
-    },
-    {
       "run_id": "2026-10-18T20:21:19.182203+05:30",
       "status": "ok",
       "posts_published": 0,
@@ -29723,6 +29695,15 @@
     },
     {
       "run_id": "2026-12-09T03:05:04.433782+05:30",
+      "status": "skipped",
+      "posts_published": 0,
+      "policy_published": 0,
+      "items_seen": 0,
+      "items_skipped": 0,
+      "more_reads": 0
+    },
+    {
+      "run_id": "2026-12-09T04:08:45.179238+05:30",
       "status": "skipped",
       "posts_published": 0,
       "policy_published": 0,
