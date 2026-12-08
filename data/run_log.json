@@ -1,88 +1,6 @@
 {
   "runs": [
     {
-      "run_id": "2026-10-17T18:43:52.510394+05:30",
-      "status": "ok",
-      "posts_published": 0,
-      "policy_published": 1,
-      "items_seen": 1,
-      "items_evaluated": 0,
-      "items_skipped": 1,
-      "views_filtered": 0,
-      "more_reads": 0,
-      "learn_links_matched": 0,
-      "policy_seen": 8,
-      "policy_evaluated": 8,
-      "policy_skipped": 7,
-      "items_detail": [],
-      "policy_detail": [
-        {
-          "title": "Ministry and regional offices participate in Swachhata Hi Seva campaign 2026",
-          "score": 1,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Government",
-          "horizon": "Immediate",
-          "material": false
-        },
-        {
-          "title": "Minister participates in Vande Mataram 150th anniversary youth dialogue and plantation drive",
-          "score": 1,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Agriculture",
-          "horizon": "Immediate",
-          "material": false
-        },
-        {
-          "title": "Review of Khet Bachao Abhiyan preparations scheduled from October 22 to November 30",
-          "score": 2,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Agriculture",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        },
-        {
-          "title": "General health and emotional wellness awareness initiative",
-          "score": 1,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Health",
-          "horizon": "Immediate",
-          "material": false
-        },
-        {
-          "title": "IITM conducts first stakeholder consultation for Climate Services Implementation Framework",
-          "score": 3,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Earth Sciences",
-          "horizon": "Structural (3-5Y+)",
-          "material": false
-        },
-        {
-          "title": "Official condolences expressed on the passing of a musician",
-          "score": 1,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Government",
-          "horizon": "Immediate",
-          "material": false
-        },
-        {
-          "title": "Inauguration of Project Seabird infrastructure by FOC-in-C (WNC)",
-          "score": 4,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Defence",
-          "horizon": "Structural (3-5Y+)",
-          "material": false
-        },
-        {
-          "title": "FSSAI bans added sucrose and fructose in food products for infants up to six months",
-          "score": 7,
-          "gate": "Policy Desk",
-          "ministry": "Ministry of Health and Family Welfare",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        }
-      ]
-    },
-    {
       "run_id": "2026-10-17T19:56:47.221714+05:30",
       "status": "ok",
       "posts_published": 1,
@@ -29792,6 +29710,15 @@
     },
     {
       "run_id": "2026-12-08T04:48:53.076955+05:30",
+      "status": "skipped",
+      "posts_published": 0,
+      "policy_published": 0,
+      "items_seen": 0,
+      "items_skipped": 0,
+      "more_reads": 0
+    },
+    {
+      "run_id": "2026-12-08T06:17:50.406804+05:30",
       "status": "skipped",
       "posts_published": 0,
       "policy_published": 0,
