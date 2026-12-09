@@ -1,48 +1,6 @@
 {
   "runs": [
     {
-      "run_id": "2026-10-18T20:21:19.182203+05:30",
-      "status": "ok",
-      "posts_published": 0,
-      "policy_published": 0,
-      "items_seen": 2,
-      "items_evaluated": 0,
-      "items_skipped": 0,
-      "views_filtered": 0,
-      "more_reads": 2,
-      "learn_links_matched": 0,
-      "policy_seen": 3,
-      "policy_evaluated": 3,
-      "policy_skipped": 3,
-      "items_detail": [],
-      "policy_detail": [
-        {
-          "title": "Indian Naval Ship Sudarshini departs from Salalah, Oman for Lokayan 2026",
-          "score": 1,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Defence",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        },
-        {
-          "title": "Prime Minister extends best wishes to the Indian contingent for Asian Para Games 2026",
-          "score": 1,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Youth Affairs and Sports",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        },
-        {
-          "title": "NCRTC celebrates three years of Namo Bharat operations",
-          "score": 2,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Housing and Urban Affairs",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        }
-      ]
-    },
-    {
       "run_id": "2026-10-18T22:23:37.310690+05:30",
       "status": "ok",
       "posts_published": 0,
@@ -29704,6 +29662,15 @@
     },
     {
       "run_id": "2026-12-09T04:08:45.179238+05:30",
+      "status": "skipped",
+      "posts_published": 0,
+      "policy_published": 0,
+      "items_seen": 0,
+      "items_skipped": 0,
+      "more_reads": 0
+    },
+    {
+      "run_id": "2026-12-09T05:48:32.452429+05:30",
       "status": "skipped",
       "posts_published": 0,
       "policy_published": 0,
