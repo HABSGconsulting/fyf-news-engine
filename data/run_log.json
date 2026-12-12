@@ -1,69 +1,6 @@
 {
   "runs": [
     {
-      "run_id": "2026-10-22T16:10:00.819446+05:30",
-      "status": "ok",
-      "posts_published": 2,
-      "policy_published": 0,
-      "items_seen": 15,
-      "items_evaluated": 2,
-      "items_skipped": 5,
-      "views_filtered": 3,
-      "more_reads": 5,
-      "learn_links_matched": 0,
-      "policy_seen": 3,
-      "policy_evaluated": 3,
-      "policy_skipped": 3,
-      "items_detail": [
-        {
-          "title": "Boost your Jio IPO bid with up to 60% funding",
-          "score": 7,
-          "gate": "Impact post + Premium",
-          "content_type": "news",
-          "persona": "active_trader",
-          "category": "product",
-          "actionability": 1,
-          "behavioral_risk": "medium"
-        },
-        {
-          "title": "New RBI rules strengthen your protection against online banking fraud",
-          "score": 9,
-          "gate": "Impact post + Premium + Blog",
-          "content_type": "news",
-          "persona": "retail_borrower",
-          "category": "regulatory",
-          "actionability": 2,
-          "behavioral_risk": "low"
-        }
-      ],
-      "policy_detail": [
-        {
-          "title": "Joint press statement by the Prime Minister of India and the Prime Minister of Poland",
-          "score": 1,
-          "gate": "Skip entirely",
-          "ministry": "Prime Minister's Office",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        },
-        {
-          "title": "Vice President inaugurates conference on cooperative federalism and legal reforms",
-          "score": 2,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Law and Justice",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        },
-        {
-          "title": "Secretary of DARE calls for reimagining agricultural higher education through global partnerships",
-          "score": 2,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Agriculture and Farmers Welfare",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        }
-      ]
-    },
-    {
       "run_id": "2026-10-22T18:43:15.033029+05:30",
       "status": "ok",
       "posts_published": 3,
@@ -29639,6 +29576,15 @@
     },
     {
       "run_id": "2026-12-13T02:33:08.623188+05:30",
+      "status": "skipped",
+      "posts_published": 0,
+      "policy_published": 0,
+      "items_seen": 0,
+      "items_skipped": 0,
+      "more_reads": 0
+    },
+    {
+      "run_id": "2026-12-13T04:52:25.544371+05:30",
       "status": "skipped",
       "posts_published": 0,
       "policy_published": 0,
