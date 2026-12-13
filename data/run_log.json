@@ -1,95 +1,6 @@
 {
   "runs": [
     {
-      "run_id": "2026-10-23T14:22:58.066863+05:30",
-      "status": "ok",
-      "posts_published": 3,
-      "policy_published": 0,
-      "items_seen": 17,
-      "items_evaluated": 3,
-      "items_skipped": 3,
-      "views_filtered": 4,
-      "more_reads": 7,
-      "learn_links_matched": 0,
-      "policy_seen": 5,
-      "policy_evaluated": 5,
-      "policy_skipped": 5,
-      "items_detail": [
-        {
-          "title": "Jio Platforms IPO sets global record with 1 crore applications",
-          "score": 7,
-          "gate": "Impact post + Premium",
-          "content_type": "news",
-          "persona": "new_investor",
-          "category": "performance",
-          "actionability": 1,
-          "behavioral_risk": "low"
-        },
-        {
-          "title": "New UK-India social security rules benefit employees on overseas assignments",
-          "score": 6,
-          "gate": "Impact post",
-          "content_type": "news",
-          "persona": "salaried_taxpayer",
-          "category": "regulatory",
-          "actionability": 1,
-          "behavioral_risk": "low"
-        },
-        {
-          "title": "EPFO board to discuss increasing minimum pension on November 19",
-          "score": 7,
-          "gate": "Impact post + Premium",
-          "content_type": "news",
-          "persona": "fixed_income_investor",
-          "category": "regulatory",
-          "actionability": 1,
-          "behavioral_risk": "medium"
-        }
-      ],
-      "policy_detail": [
-        {
-          "title": "Prime Minister's speech at Chinmaya Amrit Mahotsav global conference.",
-          "score": 1,
-          "gate": "Skip entirely",
-          "ministry": "Prime Minister's Office",
-          "horizon": "Immediate",
-          "material": false
-        },
-        {
-          "title": "Ministry of Steel to conduct an open house on import-related issues on October 28.",
-          "score": 4,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Steel",
-          "horizon": "Immediate",
-          "material": false
-        },
-        {
-          "title": "Information regarding Agri-voltaics.",
-          "score": 3,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of New and Renewable Energy",
-          "horizon": "Immediate",
-          "material": false
-        },
-        {
-          "title": "Prime Minister shares Sanskrit Subhashitam on the significance of freedom.",
-          "score": 1,
-          "gate": "Skip entirely",
-          "ministry": "Prime Minister's Office",
-          "horizon": "Immediate",
-          "material": false
-        },
-        {
-          "title": "Prime Minister congratulates athlete on winning bronze medal.",
-          "score": 1,
-          "gate": "Skip entirely",
-          "ministry": "Prime Minister's Office",
-          "horizon": "Immediate",
-          "material": false
-        }
-      ]
-    },
-    {
       "run_id": "2026-10-23T16:01:46.490776+05:30",
       "status": "ok",
       "posts_published": 1,
@@ -29326,6 +29237,40 @@
         }
       ],
       "policy_detail": []
+    },
+    {
+      "run_id": "2026-12-14T01:52:13.021433+05:30",
+      "status": "ok",
+      "posts_published": 0,
+      "policy_published": 0,
+      "items_seen": 0,
+      "items_evaluated": 0,
+      "items_skipped": 0,
+      "views_filtered": 0,
+      "more_reads": 0,
+      "learn_links_matched": 0,
+      "policy_seen": 2,
+      "policy_evaluated": 2,
+      "policy_skipped": 2,
+      "items_detail": [],
+      "policy_detail": [
+        {
+          "title": "Prime Minister extends greetings on the fifth anniversary of the Kashi Vishwanath Dham inauguration.",
+          "score": 1,
+          "gate": "Skip entirely",
+          "ministry": "Prime Minister's Office",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "Minister of State for Textiles inaugurates 'Crafted for the Future' and 'Kashi Revisited' exhibitions.",
+          "score": 1,
+          "gate": "Skip entirely",
+          "ministry": "Ministry of Textiles",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        }
+      ]
     }
   ]
 }
