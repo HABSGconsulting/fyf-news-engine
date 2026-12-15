@@ -1,34 +1,6 @@
 {
   "runs": [
     {
-      "run_id": "2026-10-25T05:15:45.801628+05:30",
-      "status": "ok",
-      "posts_published": 1,
-      "policy_published": 0,
-      "items_seen": 1,
-      "items_evaluated": 1,
-      "items_skipped": 0,
-      "views_filtered": 0,
-      "more_reads": 0,
-      "learn_links_matched": 0,
-      "policy_seen": 0,
-      "policy_evaluated": 0,
-      "policy_skipped": 0,
-      "items_detail": [
-        {
-          "title": "Madhya Pradesh farmers receive \u20b9318 crore in crop insurance payouts",
-          "score": 5,
-          "gate": "Impact post",
-          "content_type": "news",
-          "persona": "business_owner",
-          "category": "macro",
-          "actionability": 1,
-          "behavioral_risk": "low"
-        }
-      ],
-      "policy_detail": []
-    },
-    {
       "run_id": "2026-10-25T07:12:18.263721+05:30",
       "status": "ok",
       "posts_published": 1,
@@ -29174,6 +29146,184 @@
         }
       ],
       "policy_detail": []
+    },
+    {
+      "run_id": "2026-12-15T22:33:32.094268+05:30",
+      "status": "ok",
+      "posts_published": 0,
+      "policy_published": 3,
+      "items_seen": 0,
+      "items_evaluated": 0,
+      "items_skipped": 0,
+      "views_filtered": 0,
+      "more_reads": 0,
+      "learn_links_matched": 0,
+      "policy_seen": 20,
+      "policy_evaluated": 20,
+      "policy_skipped": 17,
+      "items_detail": [],
+      "policy_detail": [
+        {
+          "title": "Indian Railways announces 22 special train trips on key routes.",
+          "score": 2,
+          "gate": "Skip entirely",
+          "ministry": "Ministry of Railways",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "Ministry of Tourism participates in China International Travel Mart 2026.",
+          "score": 1,
+          "gate": "Skip entirely",
+          "ministry": "Ministry of Tourism",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "Indian Railways special arrangements for 360th Prakash Parv.",
+          "score": 1,
+          "gate": "Skip entirely",
+          "ministry": "Ministry of Railways",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "President of India to visit Tamil Nadu, Puducherry, and Telangana.",
+          "score": 1,
+          "gate": "Skip entirely",
+          "ministry": "President's Secretariat",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "Minister celebrates poverty reduction achievements linked to water and sanitation.",
+          "score": 2,
+          "gate": "Skip entirely",
+          "ministry": "Ministry of Jal Shakti",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "CCI approves acquisition of stake in Tropical Agro and JU Agri Sciences.",
+          "score": 5,
+          "gate": "Skip entirely",
+          "ministry": "CCI",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "CCI approves 49.90% stake acquisition in Jio Credit Limited by NB Holdings.",
+          "score": 6,
+          "gate": "Policy Desk",
+          "ministry": "CCI",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "IP&TAFS celebrates 52nd Foundation Day.",
+          "score": 1,
+          "gate": "Skip entirely",
+          "ministry": "Ministry of Communications",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "Minister highlights employment opportunities in technology-based mobility.",
+          "score": 2,
+          "gate": "Skip entirely",
+          "ministry": "Ministry of Road Transport and Highways",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "Ministry of DoNER to celebrate national poverty reduction milestone.",
+          "score": 1,
+          "gate": "Skip entirely",
+          "ministry": "Ministry of DoNER",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "US to continue tariff-free access for Indian generic drugs and pharma materials.",
+          "score": 7,
+          "gate": "Policy Desk",
+          "ministry": "Ministry of Commerce and Industry",
+          "horizon": "Structural (3-5Y+)",
+          "material": false
+        },
+        {
+          "title": "Minister calls for strengthening 'My Bharat' and NSS reach.",
+          "score": 2,
+          "gate": "Skip entirely",
+          "ministry": "Ministry of Youth Affairs and Sports",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "Minister emphasizes farmer interests in trade deals.",
+          "score": 2,
+          "gate": "Skip entirely",
+          "ministry": "Ministry of Agriculture",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "Department of Posts launches 'Postman for a Day' initiative.",
+          "score": 1,
+          "gate": "Skip entirely",
+          "ministry": "Department of Posts",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "Government and ADB sign $516.83 million loan for rural roads and clean energy.",
+          "score": 7,
+          "gate": "Policy Desk",
+          "ministry": "Ministry of Finance",
+          "horizon": "Cyclical (1-3Y)",
+          "material": false
+        },
+        {
+          "title": "Review of RDSS and PM Surya Ghar scheme progress in five UTs.",
+          "score": 4,
+          "gate": "Skip entirely",
+          "ministry": "Ministry of Power",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "Agriculture Ministers discuss horticulture development in J&K.",
+          "score": 2,
+          "gate": "Skip entirely",
+          "ministry": "Ministry of Agriculture",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "Social welfare initiative for livelihood rehabilitation.",
+          "score": 1,
+          "gate": "Skip entirely",
+          "ministry": "Ministry of Social Justice and Empowerment",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "Defence Minister to attend Defence Estates Organization centenary celebrations.",
+          "score": 1,
+          "gate": "Skip entirely",
+          "ministry": "Ministry of Defence",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "CCRAS displays manuscript science at World Ayurveda Congress.",
+          "score": 1,
+          "gate": "Skip entirely",
+          "ministry": "Ministry of AYUSH",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        }
+      ]
     }
   ]
 }
