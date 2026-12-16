@@ -1,77 +1,6 @@
 {
   "runs": [
     {
-      "run_id": "2026-10-25T19:28:50.045455+05:30",
-      "status": "ok",
-      "posts_published": 2,
-      "policy_published": 1,
-      "items_seen": 3,
-      "items_evaluated": 2,
-      "items_skipped": 1,
-      "views_filtered": 0,
-      "more_reads": 0,
-      "learn_links_matched": 0,
-      "policy_seen": 4,
-      "policy_evaluated": 4,
-      "policy_skipped": 3,
-      "items_detail": [
-        {
-          "title": "NPS Vatsalya: What happens to your child's pension account at 18?",
-          "score": 5,
-          "gate": "Impact post",
-          "content_type": "news",
-          "persona": "fixed_income_investor",
-          "category": "product",
-          "actionability": 1,
-          "behavioral_risk": "low"
-        },
-        {
-          "title": "Buying gold this Dhanteras? Verify purity beyond just the hallmark",
-          "score": 5,
-          "gate": "Impact post",
-          "content_type": "news",
-          "persona": "retail_borrower",
-          "category": "behavioral",
-          "actionability": 1,
-          "behavioral_risk": "low"
-        }
-      ],
-      "policy_detail": [
-        {
-          "title": "Prime Minister addresses the inauguration of key RBI facilities in Bhubaneswar.",
-          "score": 1,
-          "gate": "Skip entirely",
-          "ministry": "Reserve Bank of India",
-          "horizon": "Immediate",
-          "material": false
-        },
-        {
-          "title": "Vice President C.P. Radhakrishnan to visit Andhra Pradesh on October 26-27.",
-          "score": 1,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Home Affairs",
-          "horizon": "Immediate",
-          "material": false
-        },
-        {
-          "title": "CCPA intensifies action against misleading advertisements and non-compliant sale of walkie-talkies.",
-          "score": 6,
-          "gate": "Policy Desk",
-          "ministry": "Ministry of Consumer Affairs",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        },
-        {
-          "title": "12th BRICS Parliamentary Forum to be held at Parliament House complex.",
-          "score": 1,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Parliamentary Affairs",
-          "horizon": "Immediate",
-          "material": false
-        }
-      ]
-    },
-    {
       "run_id": "2026-10-25T20:36:37.889007+05:30",
       "status": "gemini_policy_failed",
       "posts_published": 0,
@@ -29305,6 +29234,34 @@
           "material": false
         }
       ]
+    },
+    {
+      "run_id": "2026-12-16T10:44:53.235684+05:30",
+      "status": "ok",
+      "posts_published": 1,
+      "policy_published": 0,
+      "items_seen": 6,
+      "items_evaluated": 1,
+      "items_skipped": 0,
+      "views_filtered": 2,
+      "more_reads": 3,
+      "learn_links_matched": 0,
+      "policy_seen": 0,
+      "policy_evaluated": 0,
+      "policy_skipped": 0,
+      "items_detail": [
+        {
+          "title": "CM Kamal Yojana: Check your \u20b920,000 application status online today",
+          "score": 7,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "new_investor",
+          "category": "regulatory",
+          "actionability": 2,
+          "behavioral_risk": "low"
+        }
+      ],
+      "policy_detail": []
     }
   ]
 }
