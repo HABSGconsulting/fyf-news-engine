@@ -1,115 +1,6 @@
 {
   "runs": [
     {
-      "run_id": "2026-10-26T21:51:49.006554+05:30",
-      "status": "ok",
-      "posts_published": 1,
-      "policy_published": 0,
-      "items_seen": 10,
-      "items_evaluated": 1,
-      "items_skipped": 7,
-      "views_filtered": 1,
-      "more_reads": 1,
-      "learn_links_matched": 0,
-      "policy_seen": 10,
-      "policy_evaluated": 10,
-      "policy_skipped": 10,
-      "items_detail": [
-        {
-          "title": "Smallcap sell-off intensifies as MTF positions face forced liquidation",
-          "score": 7,
-          "gate": "Impact post + Premium",
-          "content_type": "news",
-          "persona": "active_trader",
-          "category": "macro",
-          "actionability": 1,
-          "behavioral_risk": "medium"
-        }
-      ],
-      "policy_detail": [
-        {
-          "title": "Prime Minister interacts with BRICS parliamentarians during the 12th BRICS Parliamentary Forum.",
-          "score": 1,
-          "gate": "Skip entirely",
-          "ministry": "Press Information Bureau",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        },
-        {
-          "title": "Minister invites Korean firms for shipbuilding investment and advocates for global maritime standards.",
-          "score": 2,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Ports, Shipping and Waterways",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        },
-        {
-          "title": "Ministry launches 'Nasha Mukt Yuva, Viksit Bharat' quiz program.",
-          "score": 1,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Social Justice and Empowerment",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        },
-        {
-          "title": "CSIR-NPL hosts 53rd Shanti Swarup Bhatnagar Memorial Tournament.",
-          "score": 1,
-          "gate": "Skip entirely",
-          "ministry": "CSIR",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        },
-        {
-          "title": "Launch of Swachhata Abhiyan 6.0.",
-          "score": 1,
-          "gate": "Skip entirely",
-          "ministry": "Government of India",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        },
-        {
-          "title": "India hosts 61st meeting of the International Committee of Legal Metrology.",
-          "score": 2,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Consumer Affairs",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        },
-        {
-          "title": "Morarji Desai National Institute of Yoga inaugurates five-day workshop on Patanjali Yoga Sutras.",
-          "score": 1,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Ayush",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        },
-        {
-          "title": "Ministry to organize 'Transport Mela' in Delhi-NCR under 'Parivartan' scheme.",
-          "score": 2,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Road Transport and Highways",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        },
-        {
-          "title": "Health Minister launches capacity building program for professionals in de-addiction services.",
-          "score": 2,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Health and Family Welfare",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        },
-        {
-          "title": "Defence Minister calls for 'Atmanirbharta 2.0' in the defence sector.",
-          "score": 3,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Defence",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        }
-      ]
-    },
-    {
       "run_id": "2026-10-26T23:14:08.719426+05:30",
       "status": "ok",
       "posts_published": 2,
@@ -29287,6 +29178,15 @@
     },
     {
       "run_id": "2026-12-17T01:10:04.360223+05:30",
+      "status": "skipped",
+      "posts_published": 0,
+      "policy_published": 0,
+      "items_seen": 0,
+      "items_skipped": 0,
+      "more_reads": 0
+    },
+    {
+      "run_id": "2026-12-17T01:56:11.283996+05:30",
       "status": "skipped",
       "posts_published": 0,
       "policy_published": 0,
