@@ -1,173 +1,6 @@
 {
   "runs": [
     {
-      "run_id": "2026-10-29T13:13:05.647671+05:30",
-      "status": "ok",
-      "posts_published": 2,
-      "policy_published": 2,
-      "items_seen": 25,
-      "items_evaluated": 2,
-      "items_skipped": 13,
-      "views_filtered": 5,
-      "more_reads": 5,
-      "learn_links_matched": 0,
-      "policy_seen": 16,
-      "policy_evaluated": 16,
-      "policy_skipped": 14,
-      "items_detail": [
-        {
-          "title": "EAAA India Alternatives IPO: Check your allotment status today",
-          "score": 5,
-          "gate": "Impact post",
-          "content_type": "news",
-          "persona": "new_investor",
-          "category": "performance",
-          "actionability": 1,
-          "behavioral_risk": "low"
-        },
-        {
-          "title": "BLS Polymers IPO: Subscription hits 42.47 times on final day",
-          "score": 5,
-          "gate": "Impact post",
-          "content_type": "news",
-          "persona": "active_trader",
-          "category": "performance",
-          "actionability": 1,
-          "behavioral_risk": "low"
-        }
-      ],
-      "policy_detail": [
-        {
-          "title": "Home Minister reviews cyclone preparedness for Andhra Pradesh, Puducherry, Odisha, and Chhattisgarh.",
-          "score": 2,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Home Affairs",
-          "horizon": "Immediate",
-          "material": false
-        },
-        {
-          "title": "Textiles Committee highlights achievements under Special Campaign 6.0.",
-          "score": 2,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Textiles",
-          "horizon": "Immediate",
-          "material": false
-        },
-        {
-          "title": "Defence Minister reaffirms commitment to regional security and counter-terrorism at ADMM-Plus.",
-          "score": 2,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Defence",
-          "horizon": "Immediate",
-          "material": false
-        },
-        {
-          "title": "Prime Minister shares Sanskrit Subhashitam on the importance of faith.",
-          "score": 1,
-          "gate": "Skip entirely",
-          "ministry": "Prime Minister's Office",
-          "horizon": "Immediate",
-          "material": false
-        },
-        {
-          "title": "ESIC extends Amnesty Scheme 2025 deadline to December 31, 2026.",
-          "score": 6,
-          "gate": "Policy Desk",
-          "ministry": "Ministry of Labour and Employment",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        },
-        {
-          "title": "My Bharat organizes 'Viksit Bharat Yuva Samvad' for electoral awareness.",
-          "score": 2,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Youth Affairs and Sports",
-          "horizon": "Immediate",
-          "material": false
-        },
-        {
-          "title": "Commerce Minister discusses export competitiveness and market diversification with Export Promotion Councils.",
-          "score": 3,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Commerce and Industry",
-          "horizon": "Immediate",
-          "material": false
-        },
-        {
-          "title": "Defence Minister holds bilateral talks with South Korean counterpart.",
-          "score": 2,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Defence",
-          "horizon": "Immediate",
-          "material": false
-        },
-        {
-          "title": "MSME Ministry releases Rs 1,000 crore margin money subsidy for 11,333 new micro-enterprises under PMEGP.",
-          "score": 7,
-          "gate": "Policy Desk",
-          "ministry": "Ministry of Micro, Small and Medium Enterprises",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        },
-        {
-          "title": "Legislative Department conducts workshop on best practices under Special Campaign 6.",
-          "score": 2,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Law and Justice",
-          "horizon": "Immediate",
-          "material": false
-        },
-        {
-          "title": "Prime Minister chairs 54th PRAGATI meeting.",
-          "score": 3,
-          "gate": "Skip entirely",
-          "ministry": "Prime Minister's Office",
-          "horizon": "Immediate",
-          "material": false
-        },
-        {
-          "title": "Minister Gajendra Singh Shekhawat emphasizes India's cultural consciousness.",
-          "score": 1,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Jal Shakti",
-          "horizon": "Immediate",
-          "material": false
-        },
-        {
-          "title": "Workshop on transcription and editing of Telugu Ayurvedic manuscripts concludes at CCRAS-NIIMH.",
-          "score": 2,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of AYUSH",
-          "horizon": "Immediate",
-          "material": false
-        },
-        {
-          "title": "Department of Pharmaceuticals reports outcomes of Special Campaign 6.0.",
-          "score": 2,
-          "gate": "Skip entirely",
-          "ministry": "Department of Pharmaceuticals",
-          "horizon": "Immediate",
-          "material": false
-        },
-        {
-          "title": "Workshop on revision of base year for State-level Index of Industrial Production (IIP) scheduled.",
-          "score": 5,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Statistics and Programme Implementation",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        },
-        {
-          "title": "Secretary Sudhansh Pant reviews implementation of welfare schemes in Assam.",
-          "score": 2,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Personnel, Public Grievances and Pensions",
-          "horizon": "Immediate",
-          "material": false
-        }
-      ]
-    },
-    {
       "run_id": "2026-10-29T15:54:32.475310+05:30",
       "status": "ok",
       "posts_published": 9,
@@ -28969,6 +28802,141 @@
         }
       ],
       "policy_detail": []
+    },
+    {
+      "run_id": "2026-12-19T16:30:27.551147+05:30",
+      "status": "ok",
+      "posts_published": 2,
+      "policy_published": 4,
+      "items_seen": 6,
+      "items_evaluated": 2,
+      "items_skipped": 0,
+      "views_filtered": 2,
+      "more_reads": 2,
+      "learn_links_matched": 0,
+      "policy_seen": 12,
+      "policy_evaluated": 12,
+      "policy_skipped": 8,
+      "items_detail": [
+        {
+          "title": "Maximize your savings: FD rates now reach up to 8.25%",
+          "score": 8,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "fixed_income_investor",
+          "category": "performance",
+          "actionability": 1,
+          "behavioral_risk": "low"
+        },
+        {
+          "title": "Edelweiss launches \u20b9300 crore NCD issue: Check yield and tenure",
+          "score": 7,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "fixed_income_investor",
+          "category": "product",
+          "actionability": 1,
+          "behavioral_risk": "low"
+        }
+      ],
+      "policy_detail": [
+        {
+          "title": "Indian Navy assists Mauritius National Coast Guard in anti-narcotics operation.",
+          "score": 2,
+          "gate": "Skip entirely",
+          "ministry": "Ministry of Defence",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "Bilateral meeting held between Minister of State for Commerce and Industry and Morocco's Minister of Foreign Trade.",
+          "score": 2,
+          "gate": "Skip entirely",
+          "ministry": "Ministry of Commerce and Industry",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "Inauguration of Saras Shakti Collection pavilion at India Women Trade Fair 2026.",
+          "score": 2,
+          "gate": "Skip entirely",
+          "ministry": "Ministry of Rural Development",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "Minister Ashwini Vaishnaw launches 'Design Pillar' under Semicon 2.0.",
+          "score": 7,
+          "gate": "Policy Desk",
+          "ministry": "Ministry of Electronics and Information Technology",
+          "horizon": "Cyclical (1-3Y)",
+          "material": false
+        },
+        {
+          "title": "Prime Minister extends greetings on Goa Liberation Day.",
+          "score": 1,
+          "gate": "Skip entirely",
+          "ministry": "Prime Minister's Office",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "Prime Minister expresses condolences on the demise of journalist Prashant Mishra.",
+          "score": 1,
+          "gate": "Skip entirely",
+          "ministry": "Prime Minister's Office",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "Japan commits Rs 6,624.22 crore ODA for Delhi Mass Rapid Transport System Project Phase 5A.",
+          "score": 7,
+          "gate": "Policy Desk",
+          "ministry": "Ministry of Finance",
+          "horizon": "Structural (3-5Y+)",
+          "material": false
+        },
+        {
+          "title": "IndiaAI Mission hosts lecture on AI for entrepreneurs.",
+          "score": 2,
+          "gate": "Skip entirely",
+          "ministry": "Ministry of Electronics and Information Technology",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "DGGI seizes 115 tons of agricultural grade urea diverted for industrial use.",
+          "score": 6,
+          "gate": "Policy Desk",
+          "ministry": "Ministry of Finance",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "DRI seizes 67,000 kg of subsidized urea intended for unauthorized export.",
+          "score": 6,
+          "gate": "Policy Desk",
+          "ministry": "Ministry of Finance",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "Nationwide 'Nasha Mukt Bharat' quiz sees 24,000 participants.",
+          "score": 1,
+          "gate": "Skip entirely",
+          "ministry": "Ministry of Social Justice and Empowerment",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "Article on small business and financial self-reliance.",
+          "score": 2,
+          "gate": "Skip entirely",
+          "ministry": "Ministry of Rural Development",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        }
+      ]
     }
   ]
 }
