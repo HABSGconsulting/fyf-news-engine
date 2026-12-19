@@ -1,115 +1,6 @@
 {
   "runs": [
     {
-      "run_id": "2026-10-29T00:37:42.775752+05:30",
-      "status": "ok",
-      "posts_published": 1,
-      "policy_published": 2,
-      "items_seen": 4,
-      "items_evaluated": 1,
-      "items_skipped": 3,
-      "views_filtered": 0,
-      "more_reads": 0,
-      "learn_links_matched": 0,
-      "policy_seen": 20,
-      "policy_evaluated": 10,
-      "policy_skipped": 8,
-      "items_detail": [
-        {
-          "title": "Direct plans to become default on AMC apps starting November 1",
-          "score": 9,
-          "gate": "Impact post + Premium + Blog",
-          "content_type": "news",
-          "persona": "mutual_fund_investor",
-          "category": "regulatory",
-          "actionability": 2,
-          "behavioral_risk": "medium"
-        }
-      ],
-      "policy_detail": [
-        {
-          "title": "GeM portal introduces reforms to enhance accessibility and affordability of public procurement for MSMEs.",
-          "score": 6,
-          "gate": "Policy Desk",
-          "ministry": "Ministry of Commerce and Industry",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        },
-        {
-          "title": "Defence Minister holds bilateral talks with Singapore counterpart on the sidelines of ADMM-Plus.",
-          "score": 2,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Defence",
-          "horizon": "Immediate",
-          "material": false
-        },
-        {
-          "title": "MSDE urges CPSEs to accelerate apprenticeship engagement.",
-          "score": 3,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Skill Development and Entrepreneurship",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        },
-        {
-          "title": "DoT leads thematic session on Intelligent Networks and Quantum Communication at ESTIC 2026.",
-          "score": 2,
-          "gate": "Skip entirely",
-          "ministry": "Department of Telecommunications",
-          "horizon": "Immediate",
-          "material": false
-        },
-        {
-          "title": "MNRE intensifies e-waste management efforts under Special Campaign 6.0.",
-          "score": 3,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of New and Renewable Energy",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        },
-        {
-          "title": "Lok Sabha Speaker emphasizes mutual respect in democracy.",
-          "score": 1,
-          "gate": "Skip entirely",
-          "ministry": "Lok Sabha Secretariat",
-          "horizon": "Immediate",
-          "material": false
-        },
-        {
-          "title": "Minister of State for Education honors winners of Viksit Bharat Buildathon 2025.",
-          "score": 1,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Education",
-          "horizon": "Immediate",
-          "material": false
-        },
-        {
-          "title": "Chairman of Rajya Sabha meets European Parliament delegation.",
-          "score": 1,
-          "gate": "Skip entirely",
-          "ministry": "Rajya Sabha Secretariat",
-          "horizon": "Immediate",
-          "material": false
-        },
-        {
-          "title": "MoPNG reports progress on Special Campaign 6, generating Rs 49.46 crore from scrap disposal.",
-          "score": 3,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Petroleum and Natural Gas",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        },
-        {
-          "title": "NPPA issues revised MRPs for 543 anti-cancer drug brands, effective November 9, 2026.",
-          "score": 7,
-          "gate": "Policy Desk",
-          "ministry": "National Pharmaceutical Pricing Authority",
-          "horizon": "Immediate",
-          "material": false
-        }
-      ]
-    },
-    {
       "run_id": "2026-10-29T02:03:09.868591+05:30",
       "status": "ok",
       "posts_published": 0,
@@ -29014,6 +28905,23 @@
       "items_skipped": 1,
       "views_filtered": 1,
       "more_reads": 0,
+      "learn_links_matched": 0,
+      "policy_seen": 0,
+      "policy_evaluated": 0,
+      "policy_skipped": 0,
+      "items_detail": [],
+      "policy_detail": []
+    },
+    {
+      "run_id": "2026-12-19T06:24:36.958321+05:30",
+      "status": "ok",
+      "posts_published": 0,
+      "policy_published": 0,
+      "items_seen": 1,
+      "items_evaluated": 0,
+      "items_skipped": 0,
+      "views_filtered": 0,
+      "more_reads": 1,
       "learn_links_matched": 0,
       "policy_seen": 0,
       "policy_evaluated": 0,
