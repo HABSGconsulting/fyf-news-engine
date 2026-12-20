@@ -1,104 +1,6 @@
 {
   "runs": [
     {
-      "run_id": "2026-10-30T20:06:52.958932+05:30",
-      "status": "gemini_failed",
-      "posts_published": 0,
-      "policy_published": 1,
-      "items_seen": 11,
-      "items_evaluated": 0,
-      "items_skipped": 0,
-      "views_filtered": 0,
-      "more_reads": 0,
-      "learn_links_matched": 0,
-      "policy_seen": 20,
-      "policy_evaluated": 10,
-      "policy_skipped": 9,
-      "items_detail": [],
-      "policy_detail": [
-        {
-          "title": "President of India to visit Maharashtra and Haryana",
-          "score": 1,
-          "gate": "Skip entirely",
-          "ministry": "President's Secretariat",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        },
-        {
-          "title": "Feature story on economic challenges and research aspirations",
-          "score": 1,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Finance",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        },
-        {
-          "title": "UPI payment facility enabled for online booking at Burj Khalifa and Resorts World Sentosa",
-          "score": 6,
-          "gate": "Policy Desk",
-          "ministry": "Ministry of Finance",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        },
-        {
-          "title": "Department of Posts issues commemorative stamps on breast cancer awareness",
-          "score": 1,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Communications",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        },
-        {
-          "title": "Participation report for 'Nasha Mukt Yuva' quiz",
-          "score": 1,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Youth Affairs and Sports",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        },
-        {
-          "title": "Clarification on MCA role in NCLT member appointment process",
-          "score": 4,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Corporate Affairs",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        },
-        {
-          "title": "Conclusion of Hindi Pakhwada 2026",
-          "score": 1,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Rural Development",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        },
-        {
-          "title": "Eastern Coalfields Limited creates warship model from scrap",
-          "score": 1,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Coal",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        },
-        {
-          "title": "41st National Governance Webinar Series held",
-          "score": 1,
-          "gate": "Skip entirely",
-          "ministry": "Department of Administrative Reforms and Public Grievances",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        },
-        {
-          "title": "Special Campaign 6.0 for administrative efficiency",
-          "score": 3,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Development of North Eastern Region",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        }
-      ]
-    },
-    {
       "run_id": "2026-10-30T21:46:18.687150+05:30",
       "status": "ok",
       "posts_published": 3,
@@ -28577,6 +28479,40 @@
           "score": 1,
           "gate": "Skip entirely",
           "ministry": "Ministry of Home Affairs",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        }
+      ]
+    },
+    {
+      "run_id": "2026-12-20T21:50:08.111607+05:30",
+      "status": "ok",
+      "posts_published": 0,
+      "policy_published": 0,
+      "items_seen": 0,
+      "items_evaluated": 0,
+      "items_skipped": 0,
+      "views_filtered": 0,
+      "more_reads": 0,
+      "learn_links_matched": 0,
+      "policy_seen": 2,
+      "policy_evaluated": 2,
+      "policy_skipped": 2,
+      "items_detail": [],
+      "policy_detail": [
+        {
+          "title": "Lok Sabha Speaker emphasizes universal access to education regardless of geography or economic status.",
+          "score": 1,
+          "gate": "Skip entirely",
+          "ministry": "Lok Sabha",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "Health Secretary reviews national de-addiction treatment services and infrastructure at AIIMS.",
+          "score": 2,
+          "gate": "Skip entirely",
+          "ministry": "Ministry of Health and Family Welfare",
           "horizon": "Near-term (0-12M)",
           "material": false
         }
