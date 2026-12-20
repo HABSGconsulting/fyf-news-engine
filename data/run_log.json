@@ -1,34 +1,6 @@
 {
   "runs": [
     {
-      "run_id": "2026-10-30T00:42:07.766233+05:30",
-      "status": "ok",
-      "posts_published": 1,
-      "policy_published": 0,
-      "items_seen": 3,
-      "items_evaluated": 1,
-      "items_skipped": 2,
-      "views_filtered": 0,
-      "more_reads": 0,
-      "learn_links_matched": 0,
-      "policy_seen": 0,
-      "policy_evaluated": 0,
-      "policy_skipped": 0,
-      "items_detail": [
-        {
-          "title": "ITAT ruling protects your business income from being clubbed with spouse's",
-          "score": 5,
-          "gate": "Impact post",
-          "content_type": "news",
-          "persona": "business_owner",
-          "category": "taxation",
-          "actionability": 1,
-          "behavioral_risk": "medium"
-        }
-      ],
-      "policy_detail": []
-    },
-    {
       "run_id": "2026-10-30T02:05:02.074535+05:30",
       "status": "ok",
       "posts_published": 0,
@@ -28636,6 +28608,15 @@
           "material": false
         }
       ]
+    },
+    {
+      "run_id": "2026-12-20T05:33:31.241985+05:30",
+      "status": "skipped",
+      "posts_published": 0,
+      "policy_published": 0,
+      "items_seen": 0,
+      "items_skipped": 0,
+      "more_reads": 0
     }
   ]
 }
