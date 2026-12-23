@@ -141,3 +141,11 @@ def test_distributor_notes_are_private_and_keyed_by_story(run):
     assert any(path.endswith(f"/{story}.md") for path in files)
     assert note["message_en"] and note["message_hi"] == ""     # invented figure removed
     assert log["desk_notes"] == 1
+
+
+def test_headlines_read_today_are_counted_and_published(run):
+    import datetime
+    run([item(1), item(2)])
+    log, files, _ = run([item(3)])
+    (path,) = [p for p in files if p.startswith("data/edition/")]
+    assert json.loads(files[path])["read"] == 3

@@ -25,7 +25,7 @@ def _age_hours(stamp: str) -> float:
 
 
 def load(path: str = PATH) -> dict:
-    state = {"news": [], "policy": [], "desk": [], "recent_titles": []}
+    state = {"news": [], "policy": [], "desk": [], "recent_titles": [], "edition": {}}
     if os.path.exists(path):
         try:
             with open(path, encoding="utf-8") as f:

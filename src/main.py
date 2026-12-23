@@ -100,6 +100,10 @@ def main(dry_run: bool = False) -> None:
     fresh_news = [i for i in fresh_news if pending._key(i) not in queued_keys]
     fresh_news, repeats = pending.drop_duplicates(fresh_news, state["recent_titles"])
     news = pending.merge(state["news"], fresh_news)
+    # How many headlines were read today, shown to readers next to how many were kept
+    today = run_dt.strftime("%Y-%m-%d")
+    read_before = state["edition"].get("read", 0) if state["edition"].get("day") == today else 0
+    state["edition"] = {"day": today, "read": read_before + len(fresh_news) + len(repeats)}
     policy = pending.merge(state["policy"], filter_seen(raw_policy))
     print(f"      {len(news)} news ({waiting[0]} queued, {len(repeats)} repeats dropped), "
           f"{len(policy)} policy ({waiting[1]} queued)")
@@ -216,6 +220,7 @@ def main(dry_run: bool = False) -> None:
         print(f"[5/5] Dry run: {len(files)} files written to output/. Nothing published or recorded.")
     else:
         if files:
+            files[f"data/edition/{today}.json"] = json.dumps({"read": state["edition"]["read"]})
             print(f"[5/5] Publishing {len(files)} files...")
             publish_files(files, run_label)
         if done_hashes:
