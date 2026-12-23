@@ -1,68 +1,54 @@
 {
- "news": [],
- "policy": [
+ "news": [
   {
-   "title": "लोक सभा अध्यक्ष ने पूर्व प्रधानमंत्री चौधरी चरण सिंह को पुष्पांजलि अर्पित की",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353701",
-   "summary": "",
-   "body": "",
-   "source": "PIB Ministry of Finance",
-   "feed_type": "policy",
-   "queued_at": "2026-12-23T09:12:17.102673+00:00",
-   "attempts": 2
-  },
-  {
-   "title": "उत्तर प्रदेश के गाजियाबाद में 22 दिसंबर को श्रम संहिताओं पर श्रम संवाद के अंतर्गत “जिला स्तरीय क्षमता निर्माण एवं जागरूकता कार्यक्रम” आयोजित किया गया",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353679",
-   "summary": "",
-   "body": "",
-   "source": "PIB Ministry of Finance",
-   "feed_type": "policy",
-   "queued_at": "2026-12-23T09:12:17.102678+00:00",
-   "attempts": 2
-  },
-  {
-   "title": "सरकारी आश्वासनों संबंधी समिति की 80वीं रिपोर्ट पर प्रेस विज्ञप्ति",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353803",
-   "summary": "",
-   "body": "",
-   "source": "PIB Ministry of Finance",
-   "feed_type": "policy",
-   "queued_at": "2026-12-23T10:59:04.622673+00:00",
+   "title": "Stock market holidays 2027 India full list: Check NSE, BSE calendar for trading and non-trading days - Download PDF",
+   "url": "https://www.livemint.com/market/stock-market-news/stock-market-holidays-2027-india-full-list-check-nse-bse-calendar-for-trading-and-non-trading-days-download-pdf-11798022426062.html",
+   "summary": "Indian stock markets will close on 10 weekdays in 2027 for national and religious holidays, according to BSE. Nine additional festivals fall on weekends. Although October 29 is a regular market holiday for Diwali Laxmi Pujan, BSE plans a shorter Muhurat Trading session that day.&nbsp;",
+   "body": "Indian stock markets will close on 10 weekdays in 2027 for national and religious holidays, according to BSE. Nine additional festivals fall on weekends. Although October 29 is a regular market holiday for Diwali Laxmi Pujan, BSE plans a shorter Muhurat Trading session that day.&nbsp;",
+   "source": "Mint Markets",
+   "feed_type": "news",
+   "queued_at": "2026-12-23T11:39:30.674676+00:00",
    "attempts": 1
   },
   {
-   "title": "महिला-आरक्षित स्थानीय निकायों में ‘प्रॉक्सी गवर्नेंस’",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353715",
-   "summary": "",
-   "body": "",
-   "source": "PIB Ministry of Finance",
-   "feed_type": "policy",
-   "queued_at": "2026-12-23T10:59:04.622677+00:00",
-   "attempts": 1
-  },
-  {
-   "title": "ग्राम पंचायतों में 'सभासार' का उपयोग",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353713",
-   "summary": "",
-   "body": "",
-   "source": "PIB Ministry of Finance",
-   "feed_type": "policy",
-   "queued_at": "2026-12-23T10:59:04.622680+00:00",
-   "attempts": 1
-  },
-  {
-   "title": "प्रधानमंत्री विकसित ग्राम स्वराज योजना",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353710",
-   "summary": "",
-   "body": "",
-   "source": "PIB Ministry of Finance",
-   "feed_type": "policy",
-   "queued_at": "2026-12-23T10:59:04.622684+00:00",
+   "title": "Ananya Birla’s Svatantra Microfin and Sillverton Industries end with 2% listing gains",
+   "url": "https://www.thehindubusinessline.com/markets/svatantra-microfin-lists-at-2-premium-sillverton-industries-sees-tepid-start/article71847761.ece",
+   "summary": "Svatantra Microfin shares listed at ₹112.10 on the BSE, nearly 2% premium, against the IPO issue price of ₹110; On the NSE, the stock began trading at ₹112",
+   "body": "Svatantra Microfin shares listed at ₹112.10 on the BSE, nearly 2% premium, against the IPO issue price of ₹110; On the NSE, the stock began trading at ₹112",
+   "source": "BusinessLine Markets",
+   "feed_type": "news",
+   "queued_at": "2026-12-23T11:39:30.674680+00:00",
    "attempts": 1
   }
  ],
- "desk": [],
+ "policy": [
+  {
+   "title": "महिला एवं बाल विकास मंत्रालय ने निगरानी और ट्रैकिंग के लिए एक महत्वपूर्ण प्रशासनिक माध्‍यम के रूप में ‘पोषण ट्रैकर’ एप्लिकेशन की शुरुआत की",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353871",
+   "summary": "",
+   "body": "",
+   "source": "PIB Ministry of Finance",
+   "feed_type": "policy",
+   "queued_at": "2026-12-23T11:39:16.666908+00:00",
+   "attempts": 0
+  }
+ ],
+ "desk": [
+  {
+   "url": "202612231708-new-timelines-set-for-ministries-to-submit-pending-governmen",
+   "title": "New timelines set for ministries to submit pending government assurance reports",
+   "facts": "New timelines set for ministries to submit pending government assurance reports\nRajya Sabha Secretariat: Directive\nThe Committee on Government Assurances issued its 80th report. It mandates strict adherence to deadlines for reporting on pending assurances to ensure parliamentary accountability.\nThis internal governance change ensures that government promises made in Parliament are tracked and fulfilled more efficiently.\nCitizens can track the status of government assurances on the official digital parliament website.\nMinistries must submit status notes on pending assurances by January 31 each year.\nAssurance fulfillment period is calculated from the date of the Minister's reply in Rajya Sabha.\nOnly correspondence addressed directly to the Committee Section will be considered.",
+   "queued_at": "2026-12-23T11:42:28.927196+00:00",
+   "attempts": 1
+  },
+  {
+   "url": "202612231708-new-scheme-approved-to-strengthen-village-governance-and-tra",
+   "title": "New scheme approved to strengthen village governance and training",
+   "facts": "New scheme approved to strengthen village governance and training\nMinistry of Panchayati Raj: Scheme\nThe government approved the Pradhan Mantri Vikas Gram Swaraj Yojana (PM-VGSY) for the period 2026-27 to 2030-31. It aims to provide institutional support and training to local bodies.\nThis scheme provides funds for training elected representatives and officials, which may improve local service delivery in villages.\nLocal residents can monitor the implementation of training programs and development activities in their respective Gram Panchayats.\nTotal financial outlay is Rs 7,395.55 crore.\nCentral share is Rs 4,869.48 crore and State share is Rs 2,526.07 crore.\nScheme covers all states and union territories.\nRs 7,395.55 crore: Total financial outlay\nRs 4,869.48 crore: Central share\nRs 2,526.07 crore: State share",
+   "queued_at": "2026-12-23T11:42:28.927218+00:00",
+   "attempts": 1
+  }
+ ],
  "recent_titles": [
   {
    "title": "Gold, silver ETFs draw big money despite correction. What's in store for 2027?",
@@ -886,10 +872,35 @@
   {
    "title": "Shriram Food Industry to launch ₹150.5-crore IPO on December 28",
    "at": "2026-12-23T10:56:38.432130+00:00"
+  },
+  {
+   "title": "New digital insurance marketplace Bima Sugam is now live",
+   "at": "2026-12-23T11:39:30.674636+00:00",
+   "headline": true
+  },
+  {
+   "title": "Two investors, two Gold ETFs: Why returns are not identical and what to check before investing | Explained",
+   "at": "2026-12-23T11:39:30.674663+00:00"
+  },
+  {
+   "title": "Stocks to buy tomorrow, December 24: SBI Securities picks Groww, SJS Enterprises; check target prices",
+   "at": "2026-12-23T11:39:30.674665+00:00"
+  },
+  {
+   "title": "Nifty 50 prediction December 2027: Bull case target 32500; Emkay overweight on financials, consumer discretionary",
+   "at": "2026-12-23T11:39:30.674666+00:00"
+  },
+  {
+   "title": "FPIs pour record ₹1.56-lakh crore into Indian equities in November",
+   "at": "2026-12-23T11:39:30.674667+00:00"
+  },
+  {
+   "title": "Bima Sugam is live: what works, what doesn't on the new insurance marketplace",
+   "at": "2026-12-23T11:39:30.674669+00:00"
   }
  ],
  "edition": {
   "day": "2026-12-23",
-  "read": 201
+  "read": 208
  }
 }

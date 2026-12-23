@@ -1,23 +1,6 @@
 {
   "runs": [
     {
-      "run_id": "2026-11-02T19:27:57.154381+05:30",
-      "status": "gemini_failed",
-      "posts_published": 0,
-      "policy_published": 0,
-      "items_seen": 15,
-      "items_evaluated": 0,
-      "items_skipped": 0,
-      "views_filtered": 0,
-      "more_reads": 0,
-      "learn_links_matched": 0,
-      "policy_seen": 11,
-      "policy_evaluated": 0,
-      "policy_skipped": 0,
-      "items_detail": [],
-      "policy_detail": []
-    },
-    {
       "run_id": "2026-11-02T23:00:43.179369+05:30",
       "status": "ok",
       "posts_published": 9,
@@ -29291,6 +29274,189 @@
         "503 gemini-3.1-flash-lite": 1
       },
       "desk_notes": 14
+    },
+    {
+      "run_id": "2026-12-23T17:12:28.928304+05:30",
+      "status": "gemini_partial",
+      "posts_published": 1,
+      "policy_published": 9,
+      "items_seen": 7,
+      "items_evaluated": 1,
+      "items_skipped": 2,
+      "views_filtered": 2,
+      "learn_links_matched": 0,
+      "policy_seen": 18,
+      "policy_evaluated": 18,
+      "policy_skipped": 9,
+      "repeats_dropped": 0,
+      "items_detail": [
+        {
+          "title": "New digital insurance marketplace Bima Sugam is now live",
+          "score": 9,
+          "gate": "Impact post + Premium + Blog",
+          "content_type": "news",
+          "persona": "new_investor",
+          "category": "product",
+          "actionability": 1,
+          "behavioral_risk": "medium"
+        }
+      ],
+      "policy_detail": [
+        {
+          "title": "",
+          "score": 1,
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "Awareness program held on new labour codes and social security schemes",
+          "score": 6,
+          "gate": "Policy Desk",
+          "ministry": "Ministry of Labour and Employment",
+          "horizon": "Immediate",
+          "material": false
+        },
+        {
+          "title": "New timelines set for ministries to submit pending government assurance reports",
+          "score": 6,
+          "gate": "Policy Desk",
+          "ministry": "Rajya Sabha Secretariat",
+          "horizon": "Immediate",
+          "material": false
+        },
+        {
+          "title": "",
+          "score": 2,
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "",
+          "score": 2,
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "New scheme approved to strengthen village governance and training",
+          "score": 6,
+          "gate": "Policy Desk",
+          "ministry": "Ministry of Panchayati Raj",
+          "horizon": "Structural (3-5Y+)",
+          "material": false
+        },
+        {
+          "title": "Government to launch nationwide campaign against fake fertilizers, seeds and forced tagging",
+          "score": 7,
+          "gate": "Policy Desk",
+          "ministry": "Ministry of Agriculture and Farmers Welfare",
+          "horizon": "Immediate",
+          "material": false
+        },
+        {
+          "title": "",
+          "score": 2,
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "",
+          "score": 3,
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "",
+          "score": 3,
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "Skill development training shows measurable increase in employment and income for participants",
+          "score": 6,
+          "gate": "Policy Desk",
+          "ministry": "Ministry of Skill Development and Entrepreneurship",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "New urban reform program launched to improve municipal services and revenue",
+          "score": 6,
+          "gate": "Policy Desk",
+          "ministry": "Ministry of Housing and Urban Affairs",
+          "horizon": "Structural (3-5Y+)",
+          "material": false
+        },
+        {
+          "title": "Road safety and infrastructure upgrades approved for National Highway-75 in Karnataka",
+          "score": 7,
+          "gate": "Policy Desk",
+          "ministry": "Ministry of Road Transport and Highways",
+          "horizon": "Cyclical (1-3Y)",
+          "material": false
+        },
+        {
+          "title": "",
+          "score": 2,
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "Ex-gratia relief announced for victims of accident in Kandhamal, Odisha",
+          "score": 6,
+          "gate": "Policy Desk",
+          "ministry": "Prime Minister's Office",
+          "horizon": "Immediate",
+          "material": false
+        },
+        {
+          "title": "",
+          "score": 1,
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "Two lakh Anganwadi centers to be upgraded under Saksham Anganwadi and Poshan 2.0",
+          "score": 6,
+          "gate": "Policy Desk",
+          "ministry": "Ministry of Women and Child Development",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "",
+          "score": 4,
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        }
+      ],
+      "queued_news": 2,
+      "queued_policy": 1,
+      "ai": {
+        "call gemini-3.5-flash-lite": 3,
+        "503 gemini-3.5-flash-lite": 1,
+        "bad_reply gemini-3.5-flash-lite": 1,
+        "call gemini-3.1-flash-lite": 7,
+        "503 gemini-3.1-flash-lite": 1
+      },
+      "desk_notes": 8
     }
   ]
 }
