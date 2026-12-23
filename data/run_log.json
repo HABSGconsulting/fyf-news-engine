@@ -1,74 +1,6 @@
 {
   "runs": [
     {
-      "run_id": "2026-11-03T08:36:11.221991+05:30",
-      "status": "ok",
-      "posts_published": 5,
-      "policy_published": 0,
-      "items_seen": 25,
-      "items_evaluated": 5,
-      "items_skipped": 5,
-      "views_filtered": 1,
-      "more_reads": 14,
-      "learn_links_matched": 0,
-      "policy_seen": 0,
-      "policy_evaluated": 0,
-      "policy_skipped": 0,
-      "items_detail": [
-        {
-          "title": "Dividend alert: Last day to buy these 8 stocks for payouts",
-          "score": 6,
-          "gate": "Impact post",
-          "content_type": "news",
-          "persona": "long_term_investor",
-          "category": "performance",
-          "actionability": 1,
-          "behavioral_risk": "low"
-        },
-        {
-          "title": "Bonus issue alert: Last day to buy this pharma stock",
-          "score": 6,
-          "gate": "Impact post",
-          "content_type": "news",
-          "persona": "long_term_investor",
-          "category": "performance",
-          "actionability": 1,
-          "behavioral_risk": "low"
-        },
-        {
-          "title": "REITs and InvITs can now tap overseas capital",
-          "score": 7,
-          "gate": "Impact post + Premium",
-          "content_type": "news",
-          "persona": "long_term_investor",
-          "category": "regulatory",
-          "actionability": 1,
-          "behavioral_risk": "low"
-        },
-        {
-          "title": "Short-term yields climb as bank CD rates cross 8% mark",
-          "score": 8,
-          "gate": "Impact post + Premium",
-          "content_type": "news",
-          "persona": "fixed_income_investor",
-          "category": "macro",
-          "actionability": 1,
-          "behavioral_risk": "medium"
-        },
-        {
-          "title": "Finance Minister signals potential review of LTCG tax structure",
-          "score": 7,
-          "gate": "Impact post + Premium",
-          "content_type": "news",
-          "persona": "long_term_investor",
-          "category": "taxation",
-          "actionability": 1,
-          "behavioral_risk": "low"
-        }
-      ],
-      "policy_detail": []
-    },
-    {
       "run_id": "2026-11-03T09:32:35.847670+05:30",
       "status": "ok",
       "posts_published": 3,
@@ -29833,6 +29765,63 @@
         "503 gemini-3.1-flash-lite": 1
       },
       "desk_notes": 1
+    },
+    {
+      "run_id": "2026-12-24T01:13:06.853284+05:30",
+      "status": "ok",
+      "posts_published": 3,
+      "policy_published": 0,
+      "items_seen": 19,
+      "items_evaluated": 3,
+      "items_skipped": 12,
+      "views_filtered": 2,
+      "learn_links_matched": 0,
+      "policy_seen": 0,
+      "policy_evaluated": 0,
+      "policy_skipped": 0,
+      "repeats_dropped": 4,
+      "items_detail": [
+        {
+          "title": "Water supply to be shut for 12 hours in Navi Mumbai",
+          "score": 7,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "retail_borrower",
+          "category": "house",
+          "actionability": 1,
+          "behavioral_risk": "medium"
+        },
+        {
+          "title": "AI cameras to catch motorists hiding number plates at tolls",
+          "score": 6,
+          "gate": "Impact post",
+          "content_type": "news",
+          "persona": "retail_borrower",
+          "category": "regulatory",
+          "actionability": 1,
+          "behavioral_risk": "low"
+        },
+        {
+          "title": "India to offer free e-visas to citizens of 11 ASEAN countries",
+          "score": 6,
+          "gate": "Impact post",
+          "content_type": "news",
+          "persona": "new_investor",
+          "category": "macro",
+          "actionability": 1,
+          "behavioral_risk": "low"
+        }
+      ],
+      "policy_detail": [],
+      "queued_news": 0,
+      "queued_policy": 0,
+      "ai": {
+        "call gemini-3.5-flash-lite": 3,
+        "503 gemini-3.5-flash-lite": 1,
+        "bad_reply gemini-3.5-flash-lite": 1,
+        "call gemini-3.1-flash-lite": 3
+      },
+      "desk_notes": 2
     }
   ]
 }

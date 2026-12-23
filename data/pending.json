@@ -1,7 +1,15 @@
 {
  "news": [],
  "policy": [],
- "desk": [],
+ "desk": [
+  {
+   "url": "20261224-0111-water-supply-to-be-shut-for-12-hours",
+   "title": "Water supply to be shut for 12 hours in Navi Mumbai",
+   "facts": "Water supply to be shut for 12 hours in Navi Mumbai\nThe local authority has announced a 12-hour water supply shutdown. This is scheduled for December 28. Ten areas in Navi Mumbai will be affected by this maintenance work.\nWater supply will be stopped for 12 hours on December 28.\nResidents living in 10 specific areas of Navi Mumbai.\nShutdown date: December 28\nDuration: 12 hours\nAffected: 10 areas in Navi Mumbai\nYou will need to manage your household water usage carefully during this period.\n12: hours of water supply shutdown",
+   "queued_at": "2026-12-23T19:43:06.851271+00:00",
+   "attempts": 1
+  }
+ ],
  "recent_titles": [
   {
    "title": "Gold, silver ETFs draw big money despite correction. What's in store for 2027?",
@@ -1528,10 +1536,101 @@
   {
    "title": "Canara Bank raises MCLR by 10 bps across all seven tenures; check latest lending rates",
    "at": "2026-12-23T18:15:33.435869+00:00"
+  },
+  {
+   "title": "Water supply to be shut for 12 hours in Navi Mumbai",
+   "at": "2026-12-23T19:42:58.177449+00:00",
+   "headline": true
+  },
+  {
+   "title": "AI cameras to catch motorists hiding number plates at tolls",
+   "at": "2026-12-23T19:42:58.178163+00:00",
+   "headline": true
+  },
+  {
+   "title": "India to offer free e-visas to citizens of 11 ASEAN countries",
+   "at": "2026-12-23T19:42:58.178578+00:00",
+   "headline": true
+  },
+  {
+   "title": "Stocks To Watch Today: Bharat Electronics, Great Eastern Shippping, Hyundai Motor India, NLC India, NHPC",
+   "at": "2026-12-23T19:42:58.178772+00:00"
+  },
+  {
+   "title": "Viral Video Shows Thirsty Elephant Opening Water Tanker Lid With Trunk To Quench Its Thirst - Watch",
+   "at": "2026-12-23T19:42:58.178775+00:00"
+  },
+  {
+   "title": "Trade Setup For Dec 24: Nifty Holds 25,400 As Bulls Eye Comeback; Buy The Dip Or Wait?",
+   "at": "2026-12-23T19:42:58.178777+00:00"
+  },
+  {
+   "title": "26/11 Photojournalist Sebastian D'Souza, Whose Photos Helped Nail Kasab, Laid To Rest In Goa",
+   "at": "2026-12-23T19:42:58.178779+00:00"
+  },
+  {
+   "title": "'Are You Dating Medha Shankr?' Samay Raina's Answer On 12th Fail Actor Leaves Karan Johar Curious",
+   "at": "2026-12-23T19:42:58.178781+00:00"
+  },
+  {
+   "title": "Starlink On Drones? SpaceX Admits Its Terminals Were Used Without Permission In Ukraine",
+   "at": "2026-12-23T19:42:58.178783+00:00"
+  },
+  {
+   "title": "Ranbir Kapoor Said He Was Not Doing Dhoom 4. Now, He Has Reportedly Signed The Film",
+   "at": "2026-12-23T19:42:58.178784+00:00"
+  },
+  {
+   "title": "Gold Loans Fuelled Rural Spending. Now The Price Crash Could Reverse It, Says Axis MF",
+   "at": "2026-12-23T19:42:58.178786+00:00"
+  },
+  {
+   "title": "PSL's Overseas Spending Spree: Haris Rauf Demands Better Pay; Mark Butcher Says 'Govt Money Coming In'",
+   "at": "2026-12-23T19:42:58.178787+00:00"
+  },
+  {
+   "title": "Who Is Aditya Mittal? The Man Behind Westview Sports' Rajasthan Royals Takeover Worth $1.65 Billion",
+   "at": "2026-12-23T19:42:58.178789+00:00"
+  },
+  {
+   "title": "What Changed For Samay Raina After India's Got Latent Controversy? 'I Play It Like A Game Now'",
+   "at": "2026-12-23T19:42:58.178790+00:00"
+  },
+  {
+   "title": "Buy, Sell Or Hold: NHPC, Tata Steel, IDFC First Bank, Maruti Suzuki, Jio Platforms And ONGC — Ask Profit",
+   "at": "2026-12-23T19:42:58.178792+00:00"
+  },
+  {
+   "title": "US Treasury yields advance as inflation data keeps hike bets intact",
+   "at": "2026-12-23T19:42:58.178793+00:00"
+  },
+  {
+   "title": "Wall St rises with Nvidia but trade choppy as inflation data spurs caution",
+   "at": "2026-12-23T19:42:58.178795+00:00"
+  },
+  {
+   "title": "Navi Mumbai Water Cut On December 28: 10 Areas To Face 12-Hour Supply Shutdown",
+   "at": "2026-12-23T19:42:58.178796+00:00"
+  },
+  {
+   "title": "Air India Travel Advisory: Fog Could Disrupt Flights On Thursday; Free Change Or Full Refund On Offer",
+   "at": "2026-12-23T19:42:58.178808+00:00"
+  },
+  {
+   "title": "'Cow Dung On Number Plates': Gadkari On How Motorists Dodge Tolls, And How AI Will Catch Them",
+   "at": "2026-12-23T19:42:58.178810+00:00"
+  },
+  {
+   "title": "India Offers Free 30-Day Multiple-Entry E-Visas To Citizens Of 11 ASEAN Countries: Check Full List",
+   "at": "2026-12-23T19:42:58.178812+00:00"
+  },
+  {
+   "title": "Upcoming IPO: Shriram Food Industry’s public issue launch date, price band, shares listing and key details",
+   "at": "2026-12-23T19:42:58.178813+00:00"
   }
  ],
  "edition": {
-  "day": "2026-12-23",
-  "read": 353
+  "day": "2026-12-24",
+  "read": 21
  }
 }
