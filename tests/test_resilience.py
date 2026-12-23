@@ -184,7 +184,8 @@ def test_a_family_policy_card_needs_no_analyst_fields():
     from src.ai.schema import PolicyCard
     text = {k + h: "x" for k in ("context_and_trigger", "mechanism_of_impact", "forward_outlook") for h in ("", "_hi")}
     card = PolicyCard.model_validate(dict(text, ministry="Reserve Bank of India", decision_type="Circular",
-                                          headline="x", headline_hi="x", horizon="Immediate", relevance_score=9))
+                                          headline="x", headline_hi="x", horizon="Immediate", relevance_score=9,
+                                          family_effect="pays"))
     assert card.gate_action == "Policy Desk"
 
 
@@ -199,4 +200,10 @@ def test_one_write_up_per_event():
 def test_a_score_alone_is_enough_for_a_skipped_policy_item():
     from src.ai.schema import PolicyCard
     card = PolicyCard.model_validate({"item_number": 0, "relevance_score": 2})
+    assert card.gate_action == "Skip entirely"
+
+
+def test_a_high_score_with_no_family_effect_is_not_published():
+    from src.ai.schema import PolicyCard
+    card = PolicyCard.model_validate({"item_number": 0, "relevance_score": 7, "family_effect": "None"})
     assert card.gate_action == "Skip entirely"

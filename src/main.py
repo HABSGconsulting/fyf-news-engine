@@ -52,6 +52,7 @@ def _policy_audit(card) -> dict:
     return {
         "title":    card.headline,
         "score":    card.relevance_score,
+        "effect":   card.family_effect,
         "gate":     card.gate_action,
         "ministry": card.ministry,
         "horizon":  card.horizon,

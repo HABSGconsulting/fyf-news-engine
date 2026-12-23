@@ -397,6 +397,9 @@ POLICY_HORIZON_VALUES = Literal[
 ]
 
 
+FAMILY_EFFECTS = {"pays", "earns", "saves", "entitled", "must_do"}
+
+
 class PolicyCard(BaseModel):
     ministry: str
     decision_type: str
@@ -418,6 +421,7 @@ class PolicyCard(BaseModel):
     market_lens_hi: Optional[str] = Field(default=None)
     relevance_score: int = Field(ge=1, le=10)
     sentiment: str = Field(default="neutral")
+    family_effect: str = Field(default="")
     source_url: str = Field(default="")
     gate_action: str = Field(default="")
     key_points: List[str] = Field(default_factory=list)
@@ -437,8 +441,11 @@ class PolicyCard(BaseModel):
     @classmethod
     def a_skipped_item_needs_only_its_score(cls, data):
         """The model sends just a score for items it leaves out; that is a complete answer."""
-        score = data.get("relevance_score") if isinstance(data, dict) else None
-        if isinstance(score, int) and score < 6:
+        if not isinstance(data, dict):
+            return data
+        score = data.get("relevance_score")
+        no_effect = str(data.get("family_effect") or "").strip().lower() == "none"
+        if no_effect or (isinstance(score, int) and score < 6):
             data = dict(data)
             for name in ("ministry", "decision_type", "headline", "horizon"):
                 data[name] = data.get(name) or ""
@@ -448,6 +455,11 @@ class PolicyCard(BaseModel):
     @classmethod
     def coerce_str_fields(cls, v):
         return v if isinstance(v, str) and v.strip() else ""
+
+    @field_validator("family_effect", mode="before")
+    @classmethod
+    def coerce_family_effect(cls, v):
+        return v.strip().lower() if isinstance(v, str) else ""
 
     @field_validator("horizon", mode="before")
     @classmethod
@@ -462,7 +474,8 @@ class PolicyCard(BaseModel):
         _VALID_SENTIMENTS = {"positive", "negative", "neutral", "watch"}
         if not self.sentiment or self.sentiment.strip() not in _VALID_SENTIMENTS:
             self.sentiment = "neutral"
-        if self.relevance_score < 6:
+        # a high score alone does not publish: the story must change something for a family
+        if self.relevance_score < 6 or self.family_effect == "none":
             self.gate_action = "Skip entirely"
             self.materiality_flag = False
             self.context_and_trigger = None
@@ -477,6 +490,8 @@ class PolicyCard(BaseModel):
             self.market_lens_hi = None
             self.headline_hi = None
             return self
+        if self.family_effect not in FAMILY_EFFECTS:
+            raise ValueError("family_effect required for relevance_score >= 6.")
         self.gate_action = "Policy Desk"
         missing_en = not self.context_and_trigger or not self.mechanism_of_impact or not self.forward_outlook
         missing_hi = not self.context_and_trigger_hi or not self.mechanism_of_impact_hi or not self.forward_outlook_hi

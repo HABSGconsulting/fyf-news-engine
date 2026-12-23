@@ -42,6 +42,24 @@ RELEVANCE SCORE (1-10). Publish only what changes something for a household or a
         know about.
   8-10  A change that reaches most households: tax, rates, deposits, loans, pensions.
 
+FAMILY EFFECT: the second test. A story is published only if it passes this too.
+For every item scoring 6 or more, ask what changes for a household or a small business
+reading this, and set family_effect to one of:
+  pays       a price, tax, fee, interest rate or EMI they pay changes
+  earns      wages, pension, interest or business income changes
+  saves      something about their savings, deposits, investments or insurance changes
+  entitled   a benefit, subsidy, right or service they can now claim
+  must_do    a deadline or duty they must meet
+  none       nothing above
+The effect must be stated in the release and must reach people across India, a whole state
+or a large group such as all pensioners or all small traders. These are "none":
+  - how government, Parliament or a regulator does its own work (reports, timelines, posts)
+  - awareness programmes, campaigns, training drives and reviews of progress
+  - a road, building or project in one place
+  - relief for the victims of one accident or event
+  - a scheme or target announced with nothing a reader can claim or must do
+When unsure, answer "none". For "none" leave the text fields null.
+
 FOR EVERY ITEM SCORING 6 OR MORE, in English and in Hindi (_hi fields):
   context_and_trigger   What happened: 2-3 short sentences. Who decided what, when, and
                         what was true before.
@@ -66,13 +84,14 @@ FIELD RULES
   sectors_affected   Short lower_case words, or an empty list.
   gate_action        Always "". It is set from relevance_score.
 
-For items scoring 5 or less, leave the text fields null.
+For items scoring 5 or less, send only item_number and relevance_score.
 
-EXACT KEYS for every item scoring 6 or more. All of them must be filled, the _hi ones in Hindi:
+EXACT KEYS for every item scoring 6 or more with a family_effect other than "none". All of them
+must be filled, the _hi ones in Hindi (for "none": item_number, relevance_score, family_effect):
   "item_number", "ministry", "decision_type", "headline", "headline_hi",
   "context_and_trigger", "context_and_trigger_hi",
   "mechanism_of_impact", "mechanism_of_impact_hi",
   "forward_outlook", "forward_outlook_hi",
   "key_points", "key_points_hi", "key_figures", "key_figures_hi",
   "horizon", "sentiment", "personas_affected", "sectors_affected",
-  "relevance_score", "gate_action" 
+  "relevance_score", "family_effect", "gate_action" 
