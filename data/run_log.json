@@ -1,23 +1,6 @@
 {
   "runs": [
     {
-      "run_id": "2026-11-02T06:32:30.333351+05:30",
-      "status": "ok",
-      "posts_published": 0,
-      "policy_published": 0,
-      "items_seen": 6,
-      "items_evaluated": 0,
-      "items_skipped": 4,
-      "views_filtered": 1,
-      "more_reads": 1,
-      "learn_links_matched": 0,
-      "policy_seen": 0,
-      "policy_evaluated": 0,
-      "policy_skipped": 0,
-      "items_detail": [],
-      "policy_detail": []
-    },
-    {
       "run_id": "2026-11-02T08:15:14.479654+05:30",
       "status": "ok",
       "posts_published": 3,
@@ -28865,6 +28848,270 @@
           "material": false
         }
       ]
+    },
+    {
+      "run_id": "2026-12-23T13:26:00.699865+05:30",
+      "status": "gemini_partial",
+      "posts_published": 17,
+      "policy_published": 0,
+      "items_seen": 60,
+      "items_evaluated": 17,
+      "items_skipped": 32,
+      "views_filtered": 11,
+      "learn_links_matched": 0,
+      "policy_seen": 18,
+      "policy_evaluated": 8,
+      "policy_skipped": 8,
+      "repeats_dropped": 7,
+      "items_detail": [
+        {
+          "title": "How to check your CM KAMAL Yojana payment status online",
+          "score": 8,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "new_investor",
+          "category": "regulatory",
+          "actionability": 2,
+          "behavioral_risk": "medium"
+        },
+        {
+          "title": "SEBI tightens storage rules for gold and silver ETFs",
+          "score": 9,
+          "gate": "Impact post + Premium + Blog",
+          "content_type": "news",
+          "persona": "mutual_fund_investor",
+          "category": "regulatory",
+          "actionability": 2,
+          "behavioral_risk": "low"
+        },
+        {
+          "title": "8th Pay Commission: What to expect for your salary and arrears",
+          "score": 7,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "salaried_taxpayer",
+          "category": null,
+          "actionability": 1,
+          "behavioral_risk": "low"
+        },
+        {
+          "title": "Indian Bank internet banking remains down for 1.2 crore customers",
+          "score": 10,
+          "gate": "Impact post + Premium + Blog",
+          "content_type": "news",
+          "persona": "retail_borrower",
+          "category": "regulatory",
+          "actionability": 2,
+          "behavioral_risk": "medium"
+        },
+        {
+          "title": "Punjab & Sind Bank reports attempted cyber security incident",
+          "score": 10,
+          "gate": "Impact post + Premium + Blog",
+          "content_type": "news",
+          "persona": "retail_borrower",
+          "category": "regulatory",
+          "actionability": 2,
+          "behavioral_risk": "low"
+        },
+        {
+          "title": "Correct your EPF details online without visiting the office",
+          "score": 9,
+          "gate": "Impact post + Premium + Blog",
+          "content_type": "news",
+          "persona": "salaried_taxpayer",
+          "category": "product",
+          "actionability": 2,
+          "behavioral_risk": "low"
+        },
+        {
+          "title": "Inheriting family gold? 7 rules to avoid disputes and tax surprises",
+          "score": 8,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "fixed_income_investor",
+          "category": "house",
+          "actionability": 2,
+          "behavioral_risk": "medium"
+        },
+        {
+          "title": "Gold loan warning: 8 mistakes that could cost you your jewellery",
+          "score": 9,
+          "gate": "Impact post + Premium + Blog",
+          "content_type": "news",
+          "persona": "retail_borrower",
+          "category": null,
+          "actionability": 2,
+          "behavioral_risk": "medium"
+        },
+        {
+          "title": "Indian Bank internet banking outage: How to manage your money",
+          "score": 6,
+          "gate": "Impact post",
+          "content_type": "news",
+          "persona": "new_investor",
+          "category": "regulatory",
+          "actionability": 1,
+          "behavioral_risk": "medium"
+        },
+        {
+          "title": "New safety rules for your gold and silver ETF investments",
+          "score": 7,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "mutual_fund_investor",
+          "category": "regulatory",
+          "actionability": 2,
+          "behavioral_risk": "low"
+        },
+        {
+          "title": "You can still apply for the CM KAMAL Yojana in UP",
+          "score": 8,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "salaried_taxpayer",
+          "category": "product",
+          "actionability": 2,
+          "behavioral_risk": "medium"
+        },
+        {
+          "title": "Buy foreign currency easily through your banking apps",
+          "score": 6,
+          "gate": "Impact post",
+          "content_type": "news",
+          "persona": "new_investor",
+          "category": "product",
+          "actionability": 1,
+          "behavioral_risk": "low"
+        },
+        {
+          "title": "Check your PF balance easily using WhatsApp",
+          "score": 8,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "salaried_taxpayer",
+          "category": "product",
+          "actionability": 2,
+          "behavioral_risk": "low"
+        },
+        {
+          "title": "Himachal Pradesh pensioners to receive arrears in January 2027",
+          "score": 7,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "fixed_income_investor",
+          "category": null,
+          "actionability": 1,
+          "behavioral_risk": "medium"
+        },
+        {
+          "title": "OYO parent company initiates debt prepayment of Rs 2,500 crore",
+          "score": 6,
+          "gate": "Impact post",
+          "content_type": "news",
+          "persona": "long_term_investor",
+          "category": "performance",
+          "actionability": 1,
+          "behavioral_risk": null
+        },
+        {
+          "title": "AGI Infra shares drop 40% following ED search",
+          "score": 8,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "long_term_investor",
+          "category": "performance",
+          "actionability": 1,
+          "behavioral_risk": "medium"
+        },
+        {
+          "title": "Deadline for foreign asset disclosure to tax department is Dec 31",
+          "score": 9,
+          "gate": "Impact post + Premium + Blog",
+          "content_type": "news",
+          "persona": "salaried_taxpayer",
+          "category": "taxation",
+          "actionability": 2,
+          "behavioral_risk": "medium"
+        }
+      ],
+      "policy_detail": [
+        {
+          "title": "RBI issues new compliance and audit rules for Asset Reconstruction Companies.",
+          "score": 2,
+          "gate": "Skip entirely",
+          "ministry": "Reserve Bank of India",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "RBI updates governance rules for Credit Information Companies.",
+          "score": 2,
+          "gate": "Skip entirely",
+          "ministry": "Reserve Bank of India",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "RBI issues governance and control updates for All India Financial Institutions.",
+          "score": 2,
+          "gate": "Skip entirely",
+          "ministry": "Reserve Bank of India",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "RBI Issues Governance and Control Function Directions for Regional Rural Banks",
+          "score": 3,
+          "gate": "Skip entirely",
+          "ministry": "Reserve Bank of India",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "RBI Issues Governance and Control Function Directions for Local Area Banks",
+          "score": 3,
+          "gate": "Skip entirely",
+          "ministry": "Reserve Bank of India",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "RBI Issues Governance and Control Function Directions for Payments Banks",
+          "score": 3,
+          "gate": "Skip entirely",
+          "ministry": "Reserve Bank of India",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "RBI Issues Governance and Control Function Directions for Small Finance Banks",
+          "score": 3,
+          "gate": "Skip entirely",
+          "ministry": "Reserve Bank of India",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "Ministry of Power hosts beneficiaries of household electrification schemes",
+          "score": 2,
+          "gate": "Skip entirely",
+          "ministry": "Ministry of Power",
+          "horizon": "Structural (3-5Y+)",
+          "material": false
+        }
+      ],
+      "queued_news": 39,
+      "queued_policy": 13,
+      "ai": {
+        "call gemini-3.5-flash-lite": 12,
+        "503 gemini-3.5-flash-lite": 5,
+        "call gemini-3.1-flash-lite": 23,
+        "bad_reply gemini-3.1-flash-lite": 10,
+        "bad_reply gemini-3.5-flash-lite": 5,
+        "gave_up policy": 1
+      },
+      "desk_notes": 17
     }
   ]
 }
