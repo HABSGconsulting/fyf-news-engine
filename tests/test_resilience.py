@@ -1,4 +1,5 @@
 """Runs the whole pipeline with a fake Gemini. No network, no keys.  python -m pytest tests"""
+import itertools
 import json
 import os
 import shutil
@@ -17,6 +18,8 @@ CONFIG = {"chains": {"score": ["a", "b"], "content": ["a", "b"], "policy": ["a",
           "rounds": 2, "round_waits_sec": [1], "run_budget_sec": 999}
 
 
+_serial = itertools.count()      # every written headline is its own event
+
 def score_row(i):
     row = {"index": i, "content_type": "news", "editorial_impact_score": 7, "gate_action": "Impact post + Premium"}
     for name, value in [("reach", 2), ("immediacy", 2), ("materiality", 2), ("surprise", 0), ("actionability", 1)]:
@@ -25,7 +28,7 @@ def score_row(i):
 
 
 def content_row(i, **extra):
-    text = {"headline": f"Story number {i} headline", "who_affected": "You.", "what_changes": "Rate is 7.5% now.",
+    text = {"headline": f"Story number {next(_serial)} headline", "who_affected": "You.", "what_changes": "Rate is 7.5% now.",
             "action_to_consider": "Read it.", "what_happened": "Something happened.", "key_points": ["From 1 May."],
             "key_figures": [{"value": "7.5%", "label": "rate"}, {"value": "99%", "label": "invented"}]}
     return {"item_number": i, "content_en": text, "content_hi": dict(text), "sentiment": "positive",
@@ -183,3 +186,11 @@ def test_a_family_policy_card_needs_no_analyst_fields():
     card = PolicyCard.model_validate(dict(text, ministry="Reserve Bank of India", decision_type="Circular",
                                           headline="x", headline_hi="x", horizon="Immediate", relevance_score=9))
     assert card.gate_action == "Policy Desk"
+
+
+def test_one_write_up_per_event():
+    from src.store.pending import same_event
+    assert same_event("Svatantra Microfin and Sillverton Industries make mixed stock market debuts",
+                      "Svatantra Microfin and Sillverton Industries start trading on stock exchanges")
+    assert not same_event("PNB launches 444-day FD with up to 7.45% interest",
+                          "Bank of India launches 700-day FD at 7.80% interest")

@@ -80,6 +80,44 @@ def same_story(a: str, b: str) -> bool:
     return len(x & y) / len(x | y) >= 0.6
 
 
+# Words too common in money headlines to show that two stories are one event
+_GENERIC = set("""the and for your you new how what with from are now may can will this that has have into over
+under check know get its their more about after when who why to of on in at by up as is be it an or need today
+online rule update government share market stock investor crore lakh guide detail key launch announce interest
+rate fd day sebi rbi""".split())
+
+
+def _event_words(headline: str) -> set:
+    found = re.findall(r"[a-z]{2,}|\d+", headline.lower())
+    return {w[:-1] if len(w) > 4 and w.endswith("s") else w for w in found} - _GENERIC
+
+
+def same_event(a: str, b: str) -> bool:
+    """Two written headlines about one happening. Different figures mean a different story."""
+    x, y = _event_words(a), _event_words(b)
+    numbers_x, numbers_y = {w for w in x if w.isdigit()}, {w for w in y if w.isdigit()}
+    if numbers_x and numbers_y and not numbers_x & numbers_y:
+        return False
+    shared = len(x & y)
+    return shared >= 3 and shared >= 0.4 * min(len(x), len(y))
+
+
+def one_per_event(posts: list, state: dict) -> list:
+    """Keep the first write-up of each event, counting the last day's headlines."""
+    since = (_now() - timedelta(hours=24)).isoformat()
+    known = [r["title"] for r in state["recent_titles"] if r.get("headline") and r.get("at", "") >= since]
+    kept = []
+    for post in posts:
+        headline = post.content_en.headline
+        if any(same_event(headline, k) for k in known):
+            print(f"      [REPEAT] {headline[:90]}")
+            continue
+        kept.append(post)
+        known.append(headline)
+        state["recent_titles"].append({"title": headline, "at": _now().isoformat(), "headline": True})
+    return kept
+
+
 def drop_duplicates(items: list, recent: list) -> tuple:
     """Split into (unique, repeats) across feeds and the last three days."""
     seen = [r["title"] for r in recent]

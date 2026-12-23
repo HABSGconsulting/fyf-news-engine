@@ -17,6 +17,7 @@ RELEVANCE SCORE (1-10). Publish only what changes something for a household or a
         A Finance Minister's or RBI Governor's statement about money, tax, prices or
         business is news and scores 6 or more.
   4-5   Internal or institutional matters with no effect a family or small trader would feel.
+        Governance, audit, compliance or risk functions inside banks and lenders are 4.
   6-7   A rule, rate, limit, date or scheme that some households or small businesses must
         know about.
   8-10  A change that reaches most households: tax, rates, deposits, loans, pensions.

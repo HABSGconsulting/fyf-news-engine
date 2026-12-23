@@ -166,6 +166,9 @@ def main(dry_run: bool = False) -> None:
                 qualifying.append(item)
 
         posts, written, unwritten = run_content_pass(qualifying, score_map) if qualifying else ([], [], [])
+        written_count = len(posts)
+        posts = pending.one_per_event(posts, state)
+        log["repeats_dropped"] += written_count - len(posts)
         done_hashes += mark_seen(finished + written)
         pending.remember(state, finished + written)
         news_queue += pending.to_queue(unscored + unwritten, attempted=True)
