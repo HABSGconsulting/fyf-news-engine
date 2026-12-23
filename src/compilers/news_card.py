@@ -123,6 +123,7 @@ title_hi:        {_yaml_str(hi.headline if hi else "")}
 date:            {date_str}
 draft:           false
 content_type:    {_yaml_str(ct_val)}
+topic:           {_yaml_str(post.topic)}
 category:        {_yaml_str(category_label)}
 sentiment:       {_yaml_str(sentiment_val)}
 impact_horizon:  {_yaml_str(horizon_label)}

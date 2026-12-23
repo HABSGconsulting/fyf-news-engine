@@ -43,7 +43,7 @@ STEP 2 — SCORE on 5 dimensions (0, 1, or 2 each). Max total = 10.
    0: No direct wallet impact — sentiment, in-line earnings, executive moves, opinions
    1: Indirect impact — sector-wide trends, commodity prices, broad market moves
    2: Direct wallet impact — tax law changes, EMI/rate changes, MF expense ratios,
-      regulatory compliance rules for retail accounts, new scheme launches with pricing
+      regulatory compliance rules for retail accounts
 
 4. SURPRISE / DELTA (0-2)
    0: Fully expected, widely telegraphed, already priced in
@@ -65,15 +65,22 @@ STEP 2 — SCORE on 5 dimensions (0, 1, or 2 each). Max total = 10.
 ---
 STEP 3 — GATE (sum all 5 scores → editorial_impact_score):
 
-  0-3:  Skip entirely
-  4:    More Reads
-  5-6:  Impact post
+  0-5:  Skip entirely
+  6:    Impact post
   7-8:  Impact post + Premium
   9-10: Impact post + Premium + Blog
 
   OVERRIDE RULES:
   - content_type = "view"      → always "Skip entirely" regardless of score
-  - content_type = "soft_news" → max "More Reads" regardless of score
+  - content_type = "soft_news" → always "Skip entirely" regardless of score
+
+LAUNCHES AND PROMOTION: a new fund offer (NFO), a new scheme, plan or product launch, or
+anything that reads as promoting one company is content_type "view".
+
+ONE EVENT, ONE STORY: if two items report the same event, score the most complete one and
+set "duplicate_of" on each of the others to its index. If an item only repeats a headline
+listed under ALREADY PUBLISHED, set "duplicate_of": -1. A real update with a new decision,
+date or figure is not a repeat. Otherwise leave "duplicate_of" out.
 
 ---
 Return ONLY valid JSON in this exact format:

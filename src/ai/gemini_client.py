@@ -50,12 +50,14 @@ def _number(row: dict, position: int, total: int):
 # Pass 1 - score
 # ---------------------------------------------------------------------------
 
-def run_score_pass(news_items: list):
+def run_score_pass(news_items: list, recent: list = ()):
     """Returns ScoreOutput (possibly covering only some items) or None."""
     lines = []
     for i, item in enumerate(news_items):
         lines += [f"[ITEM {i}]", f"Title: {item['title']}", f"Summary: {item['summary']}",
                   f"Source: {item['source']}", ""]
+    if recent:
+        lines += ["ALREADY PUBLISHED (do not score these):", *(f"- {r['title']}" for r in list(recent)[-80:]), ""]
 
     def parse(reply):
         scores = {}
@@ -86,11 +88,9 @@ _SCORE_FIELDS = ["reach_score", "reach_reasoning", "immediacy_score", "immediacy
 
 def _gate(score: int) -> str:
     """The gate is arithmetic, so compute it here and never trust a model for it."""
-    if score <= 3:
+    if score <= 5:
         return "Skip entirely"
-    if score == 4:
-        return "More Reads"
-    if score <= 6:
+    if score == 6:
         return "Impact post"
     if score <= 8:
         return "Impact post + Premium"

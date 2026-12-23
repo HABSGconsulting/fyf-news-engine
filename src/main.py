@@ -15,15 +15,15 @@ from src.store import pending
 from src.feeds.dedup import filter_seen, mark_seen, write_seen_hashes
 from src.ai.desk import run_desk_pass, story_facts
 from src.store import desk_store
-from src.ai.gemini_client import run_score_pass, run_content_pass, run_policy_batch, get_router
+from src.ai.gemini_client import run_score_pass, run_content_pass, run_policy_batch, get_router, _gate
 from src.compilers.news_card import build_news_card, build_section_indexes
-from src.compilers.more_reads import build_more_reads
 from src.compilers.policy_card import build_policy_card, build_policy_section_index
 from src.git.publisher import publish_files
 from src.logs.run_log import write_run_log
-from src.ai.schema import MoreReadsItem, Category, ImpactPost
+from src.ai.schema import ImpactPost
 from src.learn.matcher import get_learn_links
-from config.settings import NEWS_MAX_ITEMS_PER_CALL, POLICY_MAX_ITEMS_PER_RUN
+from config.settings import (NEWS_MAX_ITEMS_PER_CALL, POLICY_MAX_ITEMS_PER_RUN,
+                             MAX_IMPACT_POSTS_PER_DAY, MAX_IMPACT_POSTS_PER_RUN, MUST_PUBLISH_SCORE)
 
 IST = timezone(timedelta(hours=5, minutes=30))
 
@@ -74,6 +74,15 @@ def _enrich_learn_links(qualifying: list) -> int:
     return matched
 
 
+def _room(qualifying: list, score_map: dict, published_today: int) -> tuple:
+    """(to write now, left out). The strongest stories first, within the day's and run's limits."""
+    score = lambda item: score_map[item["_pass1_index"]].editorial_impact_score
+    room = max(0, min(MAX_IMPACT_POSTS_PER_RUN, MAX_IMPACT_POSTS_PER_DAY - published_today))
+    ranked = sorted(qualifying, key=score, reverse=True)
+    chosen = [item for n, item in enumerate(ranked) if n < room or score(item) >= MUST_PUBLISH_SCORE]
+    return chosen, [item for item in ranked if item not in chosen]
+
+
 def _story_id(files: dict) -> str:
     """The last part of the story's web address, which the site uses to ask for its notes."""
     path = next(p for p in files if not p.endswith(".hi.md"))
@@ -103,7 +112,9 @@ def main(dry_run: bool = False) -> None:
     # How many headlines were read today, shown to readers next to how many were kept
     today = run_dt.strftime("%Y-%m-%d")
     read_before = state["edition"].get("read", 0) if state["edition"].get("day") == today else 0
-    state["edition"] = {"day": today, "read": read_before + len(fresh_news) + len(repeats)}
+    published_today = state["edition"].get("published", 0) if state["edition"].get("day") == today else 0
+    state["edition"] = {"day": today, "read": read_before + len(fresh_news) + len(repeats),
+                        "published": published_today}
     policy = pending.merge(state["policy"], filter_seen(raw_policy))
     print(f"      {len(news)} news ({waiting[0]} queued, {len(repeats)} repeats dropped), "
           f"{len(policy)} policy ({waiting[1]} queued)")
@@ -114,7 +125,7 @@ def main(dry_run: bool = False) -> None:
     log = {
         "status": "ok", "posts_published": 0, "policy_published": 0,
         "items_seen": len(news), "items_evaluated": 0, "items_skipped": 0, "views_filtered": 0,
-        "more_reads": 0, "learn_links_matched": 0, "policy_seen": len(policy),
+        "left_out": 0, "learn_links_matched": 0, "policy_seen": len(policy),
         "policy_evaluated": 0, "policy_skipped": 0, "repeats_dropped": len(repeats),
         "items_detail": [], "policy_detail": [],
     }
@@ -133,10 +144,10 @@ def main(dry_run: bool = False) -> None:
         for i, item in enumerate(news):
             item["_pass1_index"] = i
         print("[3/5] Scoring news...")
-        scores = run_score_pass(news)
+        scores = run_score_pass(news, state["recent_titles"])
         score_map = {s.index: s for s in scores.scores} if scores else {}
 
-        qualifying, finished, unscored, more_reads = [], [], [], []
+        qualifying, finished, unscored = [], [], []
         for i, item in enumerate(news):
             score = score_map.get(i)
             if not score:
@@ -144,21 +155,22 @@ def main(dry_run: bool = False) -> None:
             elif score.content_type.value == "view":
                 log["views_filtered"] += 1
                 finished.append(item)
-            elif score.gate_action == "Skip entirely":
+            elif (score.duplicate_of is not None or score.content_type.value == "soft_news"
+                  or _gate(score.editorial_impact_score) == "Skip entirely"):
                 log["items_skipped"] += 1
-                finished.append(item)
-            elif score.gate_action == "More Reads":
-                more_reads.append(item)
                 finished.append(item)
             else:
                 qualifying.append(item)
 
+        qualifying, left_out = _room(qualifying, score_map, published_today)
+        finished += left_out
+        log["left_out"] = len(left_out)
         posts, written, unwritten = run_content_pass(qualifying, score_map) if qualifying else ([], [], [])
+        state["edition"]["published"] += len(posts)
         done_hashes += mark_seen(finished + written)
         pending.remember(state, finished + written)
         news_queue += pending.to_queue(unscored + unwritten, attempted=True)
 
-        log["more_reads"] = len(more_reads)
         log["items_evaluated"] = log["posts_published"] = len(posts)
         log["items_detail"] = [_item_audit(p) for p in posts]
         if posts:
@@ -171,12 +183,6 @@ def main(dry_run: bool = False) -> None:
                 desk.append(_desk_entry(card_files, c.headline, [
                     c.what_happened, c.what_changes, c.who_affected, *c.key_points, c.why_it_matters,
                 ], c.key_figures))
-        links = [MoreReadsItem(title=i["title"], url=i["url"], one_liner=i.get("summary", "")[:120],
-                               category=Category.MACRO)
-                 for i in more_reads if i.get("title") and i.get("url")]
-        if links:
-            path, content = build_more_reads(links, run_dt)
-            files[path] = content
         if unscored or unwritten:
             log["status"] = "gemini_partial" if (finished or written) else "gemini_failed"
 
@@ -248,7 +254,7 @@ def main(dry_run: bool = False) -> None:
         write_run_log(log)
 
     print(f"\n=== Done. {log['posts_published']} news posts, {log['policy_published']} policy cards, "
-          f"{log['more_reads']} more reads, {len(news_queue) + len(policy_queue)} queued. "
+          f"{log['left_out']} left out, {len(news_queue) + len(policy_queue)} queued. "
           f"Status: {log['status']} ===")
 
 

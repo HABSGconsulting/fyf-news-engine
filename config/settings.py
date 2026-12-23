@@ -34,7 +34,9 @@ NEWS_FRESHNESS_BUFFER_MINUTES  = 30
 # =============================================================================
 # PIPELINE SETTINGS
 # =============================================================================
-MAX_IMPACT_POSTS_PER_RUN       = 10
+MAX_IMPACT_POSTS_PER_DAY       = 10
+MAX_IMPACT_POSTS_PER_RUN       = 3    # so that later news still finds room
+MUST_PUBLISH_SCORE             = 9    # published even when the day is full
 IMPACT_SCORE_BLOG_THRESHOLD    = 9
 IMPACT_SCORE_PREMIUM_THRESHOLD = 7
 DEDUP_WINDOW_HOURS             = 48

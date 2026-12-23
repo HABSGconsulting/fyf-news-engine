@@ -149,3 +149,32 @@ def test_headlines_read_today_are_counted_and_published(run):
     log, files, _ = run([item(3)])
     (path,) = [p for p in files if p.startswith("data/edition/")]
     assert json.loads(files[path])["read"] == 3
+
+
+def test_only_the_strongest_fit_the_day(run):
+    log, files, _ = run([item(n) for n in range(5)])
+    assert log["posts_published"] == 3 and log["left_out"] == 2 and log["queued_news"] == 0
+    for _ in range(3):
+        log, _, _ = run([item(n) for n in range(100 + 10 * _, 105 + 10 * _)])
+    assert log["posts_published"] == 1          # ten a day
+
+
+def test_a_marked_repeat_and_a_score_of_five_are_left_out(run, monkeypatch):
+    real = score_row
+    def marked(i):
+        row = real(i)
+        if i == 1:
+            row["duplicate_of"] = 0
+        if i == 2:
+            row |= {"surprise_score": 0, "actionability_score": 0, "immediacy_score": 1}
+        return row
+    monkeypatch.setitem(globals(), "score_row", marked)
+    log, files, _ = run([item(1), item(2), item(3)])
+    assert log["posts_published"] == 1 and log["items_skipped"] == 2
+
+
+def test_the_topic_reaches_the_page(run, monkeypatch):
+    real = content_row
+    monkeypatch.setitem(globals(), "content_row", lambda i, **e: real(i, topic="tax"))
+    _, files, _ = run([item(1)])
+    assert front(posts(files)[0])["topic"] == "tax"

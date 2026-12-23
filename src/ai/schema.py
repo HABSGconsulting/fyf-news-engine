@@ -83,6 +83,7 @@ class ScoreItem(BaseModel):
     actionability_reasoning: str
     editorial_impact_score:  int = Field(ge=0, le=10)
     gate_action:             str
+    duplicate_of:            Optional[int] = None
 
     @field_validator("reach_score", "immediacy_score", "materiality_score",
                      "surprise_score", "actionability_score", mode="before")
@@ -208,6 +209,12 @@ class ImpactPost(BaseModel):
         "Impact post + Premium + Blog",
     ]
     content_type: ContentType = Field(default=ContentType.NEWS)
+    topic: str = ""
+
+    @field_validator("topic", mode="before")
+    @classmethod
+    def coerce_topic(cls, v):
+        return v if v in ("loans", "savings", "tax", "investing", "rules") else ""
 
     # --- Pass 2 content fields ---
     sentiment:          Optional[Sentiment]     = Field(default=None)
@@ -326,11 +333,9 @@ class ImpactPost(BaseModel):
         score = info.data.get("editorial_impact_score")
         if score is None:
             return v
-        if 0 <= score <= 3 and v != "Skip entirely":
+        if 0 <= score <= 5 and v != "Skip entirely":
             raise ValueError(f"Score {score} must map to 'Skip entirely', got '{v}'")
-        elif score == 4 and v != "More Reads":
-            raise ValueError(f"Score {score} must map to 'More Reads', got '{v}'")
-        elif 5 <= score <= 6 and v != "Impact post":
+        elif score == 6 and v != "Impact post":
             raise ValueError(f"Score {score} must map to 'Impact post', got '{v}'")
         elif 7 <= score <= 8 and v != "Impact post + Premium":
             raise ValueError(f"Score {score} must map to 'Impact post + Premium', got '{v}'")
