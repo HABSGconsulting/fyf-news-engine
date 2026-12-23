@@ -1,112 +1,6 @@
 {
   "runs": [
     {
-      "run_id": "2026-11-02T17:11:30.507428+05:30",
-      "status": "gemini_failed",
-      "posts_published": 0,
-      "policy_published": 1,
-      "items_seen": 21,
-      "items_evaluated": 0,
-      "items_skipped": 0,
-      "views_filtered": 0,
-      "more_reads": 0,
-      "learn_links_matched": 0,
-      "policy_seen": 11,
-      "policy_evaluated": 11,
-      "policy_skipped": 10,
-      "items_detail": [],
-      "policy_detail": [
-        {
-          "title": "Government expands Foreign Regional Registration Offices (FRROs) to strengthen institutional framework for foreign national management.",
-          "score": 3,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Home Affairs",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        },
-        {
-          "title": "Prime Minister to inaugurate and lay foundation for Pune Metro projects worth approximately Rs 21,800 crore.",
-          "score": 7,
-          "gate": "Policy Desk",
-          "ministry": "Ministry of Housing and Urban Affairs",
-          "horizon": "Cyclical (1-3Y)",
-          "material": false
-        },
-        {
-          "title": "Lok Sabha Speaker calls on representatives to respect dissent for strengthening democracy.",
-          "score": 1,
-          "gate": "Skip entirely",
-          "ministry": "Lok Sabha Secretariat",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        },
-        {
-          "title": "Western Coalfields Limited reports growth in production and overburden removal.",
-          "score": 3,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Coal",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        },
-        {
-          "title": "Prime Minister expresses grief over the accident in Jhunjhunu, Rajasthan.",
-          "score": 1,
-          "gate": "Skip entirely",
-          "ministry": "Prime Minister's Office",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        },
-        {
-          "title": "Governor of Odisha meets the Prime Minister.",
-          "score": 1,
-          "gate": "Skip entirely",
-          "ministry": "Prime Minister's Office",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        },
-        {
-          "title": "Prime Minister shares article on the role of solar energy in India's clean energy transition.",
-          "score": 2,
-          "gate": "Skip entirely",
-          "ministry": "Prime Minister's Office",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        },
-        {
-          "title": "Prime Minister shares article on how solar energy growth is creating new opportunities in India.",
-          "score": 2,
-          "gate": "Skip entirely",
-          "ministry": "Prime Minister's Office",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        },
-        {
-          "title": "Prime Minister shares Sanskrit Subhashit on the importance of determination and persistent efforts.",
-          "score": 1,
-          "gate": "Skip entirely",
-          "ministry": "Prime Minister's Office",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        },
-        {
-          "title": "National orientation program on public health for tribal healers held at Kanha Shanti Vanam.",
-          "score": 2,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of AYUSH",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        },
-        {
-          "title": "Sacred relics of Lord Buddha reach Tawang Monastery.",
-          "score": 1,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Culture",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        }
-      ]
-    },
-    {
       "run_id": "2026-11-02T19:27:57.154381+05:30",
       "status": "gemini_failed",
       "posts_published": 0,
@@ -29197,6 +29091,206 @@
         "gave_up policy": 1
       },
       "desk_notes": 12
+    },
+    {
+      "run_id": "2026-12-23T16:29:44.340648+05:30",
+      "status": "gemini_partial",
+      "posts_published": 9,
+      "policy_published": 5,
+      "items_seen": 53,
+      "items_evaluated": 9,
+      "items_skipped": 29,
+      "views_filtered": 15,
+      "learn_links_matched": 0,
+      "policy_seen": 16,
+      "policy_evaluated": 10,
+      "policy_skipped": 5,
+      "repeats_dropped": 2,
+      "items_detail": [
+        {
+          "title": "Review your PF account rules before the new year begins",
+          "score": 8,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "salaried_taxpayer",
+          "category": "regulatory",
+          "actionability": 1,
+          "behavioral_risk": "medium"
+        },
+        {
+          "title": "Uttar Pradesh women receive first installment under CM Kamal Yojana",
+          "score": 9,
+          "gate": "Impact post + Premium + Blog",
+          "content_type": "news",
+          "persona": "retail_borrower",
+          "category": null,
+          "actionability": 2,
+          "behavioral_risk": "medium"
+        },
+        {
+          "title": "New banking rules for Canara Bank and Bank of India customers",
+          "score": 9,
+          "gate": "Impact post + Premium + Blog",
+          "content_type": "news",
+          "persona": "retail_borrower",
+          "category": null,
+          "actionability": 2,
+          "behavioral_risk": "medium"
+        },
+        {
+          "title": "How the 8th Pay Commission might change your future salary",
+          "score": 6,
+          "gate": "Impact post",
+          "content_type": "news",
+          "persona": "salaried_taxpayer",
+          "category": null,
+          "actionability": 0,
+          "behavioral_risk": null
+        },
+        {
+          "title": "More failed transactions reported at India Post Payments Bank",
+          "score": 9,
+          "gate": "Impact post + Premium + Blog",
+          "content_type": "news",
+          "persona": "retail_borrower",
+          "category": null,
+          "actionability": 1,
+          "behavioral_risk": "high"
+        },
+        {
+          "title": "Medical visa validity extended to one year",
+          "score": 8,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "business_owner",
+          "category": null,
+          "actionability": 1,
+          "behavioral_risk": "low"
+        },
+        {
+          "title": "Government onion stocks and retail price updates",
+          "score": 8,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "mutual_fund_investor",
+          "category": "macro",
+          "actionability": 1,
+          "behavioral_risk": "medium"
+        },
+        {
+          "title": "ICICI Bank board meeting date and tax demand update",
+          "score": 6,
+          "gate": "Impact post",
+          "content_type": "news",
+          "persona": "long_term_investor",
+          "category": "performance",
+          "actionability": 1,
+          "behavioral_risk": "medium"
+        },
+        {
+          "title": "Shriram Food Industry IPO opens on December 28",
+          "score": 7,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "new_investor",
+          "category": "product",
+          "actionability": 1,
+          "behavioral_risk": "medium"
+        }
+      ],
+      "policy_detail": [
+        {
+          "title": "EPFO hosts knowledge exchange program on social security with Uganda delegation",
+          "score": 2,
+          "gate": "Skip entirely",
+          "ministry": "Ministry of Finance",
+          "horizon": "Immediate",
+          "material": false
+        },
+        {
+          "title": "Prime Minister extends greetings to citizens on Farmers Day",
+          "score": 1,
+          "gate": "Skip entirely",
+          "ministry": "Ministry of Finance",
+          "horizon": "Immediate",
+          "material": false
+        },
+        {
+          "title": "Appellate Authority disposes of RTI appeal regarding SEBI response",
+          "score": 3,
+          "gate": "Skip entirely",
+          "ministry": "SEBI",
+          "horizon": "Immediate",
+          "material": false
+        },
+        {
+          "title": "Appellate Authority denies disclosure of confidential market infrastructure audit reports",
+          "score": 3,
+          "gate": "Skip entirely",
+          "ministry": "SEBI",
+          "horizon": "Immediate",
+          "material": false
+        },
+        {
+          "title": "Appellate Authority confirms closure of adjudication proceedings for an individual",
+          "score": 3,
+          "gate": "Skip entirely",
+          "ministry": "SEBI",
+          "horizon": "Immediate",
+          "material": false
+        },
+        {
+          "title": "RBI issues consolidated governance directions for banks and financial entities",
+          "score": 6,
+          "gate": "Policy Desk",
+          "ministry": "Reserve Bank of India",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "Government scheme to promote electric passenger car manufacturing in India",
+          "score": 6,
+          "gate": "Policy Desk",
+          "ministry": "Ministry of Heavy Industries",
+          "horizon": "Structural (3-5Y+)",
+          "material": false
+        },
+        {
+          "title": "Increased funding and digital tools for financial self-reliance of Panchayats",
+          "score": 7,
+          "gate": "Policy Desk",
+          "ministry": "Ministry of Panchayati Raj",
+          "horizon": "Cyclical (1-3Y)",
+          "material": false
+        },
+        {
+          "title": "Draft guidelines proposed for safe children's social media and gaming use",
+          "score": 6,
+          "gate": "Policy Desk",
+          "ministry": "\u092e\u0939\u093f\u0932\u093e \u090f\u0935\u0902 \u092c\u093e\u0932 \u0935\u093f\u0915\u093e\u0938 \u092e\u0902\u0924\u094d\u0930\u093e\u0932\u092f",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "Kochi forum discusses PLI-MD 2.0 framework for medical device manufacturing",
+          "score": 6,
+          "gate": "Policy Desk",
+          "ministry": "\u0914\u0937\u0927\u093f \u0935\u093f\u092d\u093e\u0917",
+          "horizon": "Structural (3-5Y+)",
+          "material": false
+        }
+      ],
+      "queued_news": 0,
+      "queued_policy": 6,
+      "ai": {
+        "call gemini-3.5-flash-lite": 8,
+        "bad_reply gemini-3.5-flash-lite": 3,
+        "503 gemini-3.5-flash-lite": 3,
+        "call gemini-3.1-flash-lite": 13,
+        "timeout gemini-3.1-flash-lite": 2,
+        "503 gemini-3.1-flash-lite": 1
+      },
+      "desk_notes": 14
     }
   ]
 }
