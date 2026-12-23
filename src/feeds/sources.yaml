@@ -85,14 +85,13 @@ sources:
 
   - name: RBI Press Releases
     url: https://rbi.org.in/pressreleases_rss.xml
-    exclude_titles: ["auction", "money market operations", "treasury bill", "weekly statistical", "penalty on", "reference rate", "sovereign gold bond.*price", "governance.*control function", "control functions"]
+    exclude_titles: ["auction", "money market operations", "treasury bill", "weekly statistical", "penalty on", "reference rate", "sovereign gold bond.*price"]
     priority: high
     feed_type: policy
     tags: [regulatory, rbi, monetary_policy]
 
   - name: RBI Notifications
     url: https://rbi.org.in/notifications_rss.xml
-    exclude_titles: ["governance.*control function", "control functions"]   # how lenders run themselves; nothing for households
     priority: high
     feed_type: policy
     tags: [regulatory, rbi, circulars]

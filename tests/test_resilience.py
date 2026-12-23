@@ -207,3 +207,15 @@ def test_a_high_score_with_no_family_effect_is_not_published():
     from src.ai.schema import PolicyCard
     card = PolicyCard.model_validate({"item_number": 0, "relevance_score": 7, "family_effect": "None"})
     assert card.gate_action == "Skip entirely"
+
+
+def test_an_institution_story_is_published_and_marked_for_institutions():
+    from datetime import datetime, timezone
+    from src.ai.schema import PolicyCard
+    from src.compilers.policy_card import build_policy_card
+    text = {k + h: "x" for k in ("context_and_trigger", "mechanism_of_impact", "forward_outlook") for h in ("", "_hi")}
+    card = PolicyCard.model_validate(dict(text, ministry="Reserve Bank of India", decision_type="Circular",
+                                          headline="x", headline_hi="x", horizon="Immediate", relevance_score=7,
+                                          family_effect="institution"))
+    files = build_policy_card(card, datetime(2026, 12, 23, tzinfo=timezone.utc))
+    assert len(files) == 2 and all('audience: "institution"' in body for body in files.values())

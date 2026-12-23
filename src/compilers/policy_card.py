@@ -37,6 +37,10 @@ def _escape(text: Optional[str]) -> str:
     return text.replace('"', "'").replace('\n', ' ').strip()
 
 
+def _audience(card: PolicyCard) -> str:
+    return "institution" if card.family_effect == "institution" else "family"
+
+
 def _add_facts(lines: list, points: list, figures: list) -> None:
     if points:
         lines.append("key_points:")
@@ -67,6 +71,7 @@ def _build_frontmatter_en(
         f'sentiment: "{card.sentiment}"',
         f'relevance_score: {card.relevance_score}',
         'style: "family"',
+        f'audience: "{_audience(card)}"',
         f'source_url: "{card.source_url}"',
         f'display_date: "{display_date}"',
         f'context_and_trigger: "{_escape(card.context_and_trigger)}"',
@@ -108,6 +113,7 @@ def _build_frontmatter_hi(
         f'sentiment: "{card.sentiment}"',
         f'relevance_score: {card.relevance_score}',
         'style: "family"',
+        f'audience: "{_audience(card)}"',
         f'source_url: "{card.source_url}"',
         f'display_date: "{display_date}"',
         f'context_and_trigger: "{_escape(card.context_and_trigger_hi or card.context_and_trigger)}"',

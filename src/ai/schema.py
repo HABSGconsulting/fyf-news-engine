@@ -397,7 +397,7 @@ POLICY_HORIZON_VALUES = Literal[
 ]
 
 
-FAMILY_EFFECTS = {"pays", "earns", "saves", "entitled", "must_do"}
+FAMILY_EFFECTS = {"pays", "earns", "saves", "entitled", "must_do", "institution"}
 
 
 class PolicyCard(BaseModel):
@@ -474,7 +474,7 @@ class PolicyCard(BaseModel):
         _VALID_SENTIMENTS = {"positive", "negative", "neutral", "watch"}
         if not self.sentiment or self.sentiment.strip() not in _VALID_SENTIMENTS:
             self.sentiment = "neutral"
-        # a high score alone does not publish: the story must change something for a family
+        # a high score alone does not publish: the story must change something for someone
         if self.relevance_score < 6 or self.family_effect == "none":
             self.gate_action = "Skip entirely"
             self.materiality_flag = False
