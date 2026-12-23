@@ -38,7 +38,8 @@ The site is investor education, never advice. Reject every one of these:
   4. A buy, sell, hold, subscribe or target-price view on a stock or an IPO, including
      brokerage ratings and grey market premium.
   5. Directions to act on a portfolio: "should you invest", "book profits", "review your
-     allocation", "continue holding", "accumulate", "avoid", "is it time to buy".
+     allocation", "continue holding", "accumulate", "avoid", "is it time to buy". This covers
+     every asset and fund category (gold, bonds, equity, ETFs), not only stocks.
   6. Indicative, projected or assured yields or returns.
 Prefer: RBI and macro facts, SEBI and AMFI circulars and industry-level data, tax and Budget
 rules, and explainers of a fund category that name no fund house and no scheme. Broad index,

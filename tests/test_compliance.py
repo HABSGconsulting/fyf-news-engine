@@ -145,3 +145,27 @@ def test_every_story_prompt_carries_the_hard_rules(name):
     with open(f"src/ai/prompts/{name}", encoding="utf-8") as f:
         prompt = f.read()
     assert "HARD RULES" in prompt and "book profits" in prompt and "assured yields or returns" in prompt
+
+
+# --- the master list in fyf-main (data/compliance.yaml), and Hindi
+
+@pytest.mark.parametrize("text", [
+    "Bajaj Finserv Flexi Cap Fund falls", "Kotak Mahindra Mutual Fund said on Monday", "Carnelian Mutual Fund said on Monday",
+    "मिराए एसेट म्यूचुअल फंड", "यूटीआई म्यूचुअल फंड", "You should buy gold", "Switch to debt funds", "Invest in gold ETFs now",
+    "सर्वश्रेष्ठ फंड", "लक्ष्य मूल्य 500 रुपये", "इक्विटी फंड में निश्चित रिटर्न", "अपेक्षित प्रतिफल 12%"])
+def test_master_list_and_asset_directions_are_held(text):
+    assert check_text(text)
+
+
+@pytest.mark.parametrize("text", [
+    "एफडी FD पर निश्चित रिटर्न", "You should never buy ETFs from an unknown caller", "Gold rises 2% as the dollar weakens",
+    "Kotak Mahindra Bank names a new chief executive", "Households moved to gold in 2025"])
+def test_plain_facts_still_pass(text):
+    assert check_text(text) == []
+
+
+def test_house_style_strips_nukta_and_reworded_titles():
+    from src.compliance.filter import house_style
+    assert house_style("Consult your CA.") == "Consult a qualified tax professional."
+    assert house_style("Form 146 requires CA certification") == "Form 146 requires CA certification"
+    assert house_style("\u092b\u093c\u0902\u0921 \u092c\u095d\u093e") == "\u092b\u0902\u0921 \u092c\u095d\u093e"

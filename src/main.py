@@ -18,7 +18,7 @@ from src.store import desk_store
 from src.ai.gemini_client import run_score_pass, run_content_pass, run_policy_batch, get_router, _gate
 from src.compilers.news_card import build_news_card, build_section_indexes
 from src.compilers.policy_card import build_policy_card, build_policy_section_index
-from src.compliance.filter import quarantine
+from src.compliance.filter import house_style, quarantine
 from src.store import quarantine_store
 from src.git.publisher import publish_files
 from src.logs.run_log import write_run_log
@@ -239,6 +239,7 @@ def main(dry_run: bool = False) -> None:
 
     # ------------------------------------------------------------- compliance
     # The last step before anything is written to the site
+    files = {path: house_style(text) for path, text in files.items()}
     files, held = quarantine(files)
     if held:
         _record_held(held, log)

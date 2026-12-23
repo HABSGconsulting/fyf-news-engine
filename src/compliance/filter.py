@@ -17,7 +17,7 @@ import yaml
 _WARNINGS = re.compile(
     r"mutual funds? investments? are subject to market risks?,? (?:please )?read all (?:the )?"
     r"scheme[- ]related documents carefully\.?"
-    r"|म्यूचुअल फंड निवेश बाज़?ा?र के जोखिमों के अधीन हैं[^।.\n]*[।.]?",
+    r"|म्यूचुअल फंड निवेश बाज़?ा?र (?:के )?जोखिमों के अधीन हैं?[^।.\n]*[।.]?",
     re.I)
 
 # Fund houses. Longer names first so that the reason names the whole brand.
@@ -25,7 +25,8 @@ _BRANDS = [
     "Aditya Birla Sun Life", "Baroda BNP Paribas", "Franklin Templeton", "Mahindra Manulife",
     "Canara Robeco", "ICICI Prudential", "The Wealth Company", "Motilal Oswal", "Parag Parikh",
     "Franklin India", "Nippon India", "Jio BlackRock", "JioBlackRock", "Mirae Asset", "JM Financial",
-    "Bank of India", "WhiteOak Capital", "Old Bridge", "Angel One", "360 ONE", "Capitalmind",
+    "Bank of India", "WhiteOak Capital", "Bajaj Finserv", "Kotak Mahindra", "PGIM India", "Zerodha CASE", "AlphaGrep",
+    "Carnelian", "Lakshya", "Monarch", "Old Bridge", "Angel One", "360 ONE", "Capitalmind",
     "Edelweiss", "Sundaram", "Shriram", "Quantum", "Bandhan", "Invesco", "Zerodha", "Abakkus",
     "Taurus", "Helios", "PPFAS", "Kotak", "Groww", "Samco", "Unifi", "Choice", "Union", "Trust",
     "TRUST", "Axis", "HDFC", "HSBC", "Tata", "Navi", "PGIM", "quant", "Quant", "DSP", "ITI",
@@ -51,8 +52,11 @@ _AMC_RULES = [
     # These names mean nothing but a fund house
     ("names a fund house", r"\b(?:PPFAS|Parag Parikh|Mirae Asset|Nippon India|WhiteOak|Canara Robeco|"
                            r"Mahindra Manulife|Franklin Templeton|JioBlackRock|Jio BlackRock)\b"),
-    ("names a fund house", r"(?:एसबीआई|एचडीएफसी|आईसीआईसीआई प्रूडेंशियल|एक्सिस|कोटक|निप्पॉन|टाटा|मोतीलाल ओसवाल)"
-                           r"\s+(?:म्यूचुअल फंड|एएमसी)"),
+    ("names a fund house", r"(?:एसबीआई|एचडीएफसी|आईसीआईसीआई(?: प्रूडेंशियल)?|एक्सिस|कोटक(?: महिंद्रा)?|निप्पॉन(?: इंडिया)?|टाटा|"
+                           r"मोतीलाल ओसवाल|मिराए एसेट|यूटीआई|आदित्य बिड़ला(?: सन लाइफ)?|डीएसपी|एलआईसी|एचएसबीसी|बंधन|"
+                           r"एडलवाइस|इन्वेस्को|क्वांट|क्वांटम|सुंदरम|यूनियन|बजाज फिनसर्व|पराग पारिख|फ्रैंकलिन(?: टेम्पलटन)?|"
+                           r"केनरा रोबेको|महिंद्रा मैन्युलाइफ|बड़ौदा बीएनपी परिबास|जियो ब्लैकरॉक|ग्रो|जेरोधा|नवी)"
+                           r"\s+(?:म्यूचुअल फंड|एएमसी|एसेट मैनेजमेंट)"),
 ]
 
 _FUND_KIND = (r"(?:(?:performing|mutual|equity|debt|large|mid|small|flexi|multi|cap|index|hybrid|sectoral|"
@@ -81,6 +85,8 @@ _RULES = [
      r"(?i)\b(?:(?:cap|asset|equity|debt|hybrid|sectoral|thematic|index|liquid) funds?|SIPs?)\b[^\n]{0,60}?"
      r"\b(?:(?:beat(?:s|ing|en)?|outperform\w*) (?:the )?(?:benchmark|index)|"
      r"(?:led|topped|delivered|returned|generated|posted|gave)\b[^\n]{0,30}?\d+(?:\.\d+)?\s?% returns)"),
+    ("fund performance comparison",
+     r"(?i)\b(?:NPS|pension funds?|mutual funds?)\b[^\n]{0,160}?\b(?:top performer|leads? (?:the )?(?:\d|one|three|five)[\w-]*[\s-]year)"),
     # --- views on a stock or an IPO
     ("stock or IPO view",
      r"(?i)['\"‘](?:buy|sell|hold|accumulate|reduce|outperform|underperform)['\"’]\s+(?:rating|call)|"
@@ -120,6 +126,15 @@ _RULES = [
     ("portfolio direction",
      r"क्या (?:आपको|निवेशकों को) (?:इसमें )?(?:निवेश करना|खरीदना|बेचना) चाहिए|(?:मुनाफ़?ा|लाभ) बुक|"
      r"पोर्टफोलियो की समीक्षा|(?:एलोकेशन|आवंटन) की समीक्षा"),
+    ("portfolio direction",
+     r"(?:निवेश|सब्सक्राइब) करना चाहिए|मुनाफा वसूल|होल्ड करते रहें"),
+    # an asset or a fund category, not only a stock: "you should buy gold", "switch to debt funds"
+    ("asset direction",
+     r"(?i)(?:\b(?:you|investors?|savers|retirees)\s+(?:should|must|need to|ought to)\s+(?:(?!not\b|never\b)\w+\s+)?|(?:^|[\n.!?:]\s*))"
+     r"(?:buy|sell|invest in|switch (?:in)?to|shift (?:in)?to|move (?:in)?to|exit|accumulate)\s+(?:more\s+|some\s+|into\s+)?"
+     r"(?:gold|silver|bonds?|equit(?:y|ies)|crypto\w*|bitcoin|etfs?|(?:gold|silver|debt|equity|hybrid|liquid|index|mutual|cap) (?:funds?|etfs?))\b"),
+    ("fund ranking or rating", r"(?:सर्वश्रेष्ठ|शीर्ष|सबसे अच्छे|टॉप)\s+(?:\d+\s+)?(?:म्यूचुअल |इक्विटी |डेट |इंडेक्स )?(?:फंड|एसआईपी)"),
+    ("stock or IPO view", r"लक्ष्य (?:भाव|मूल्य)|टारगेट प्राइस|खरीद रेटिंग|बिक्री की सलाह|ग्रे मार्केट प्रीमियम"),
     # --- indicative, projected or promised returns
     ("return promise or projection",
      r"(?i)\block(?:ing)?[\s-]+in\b[^.\n]{0,40}?\b(?:gains?|returns?|profits?)\b"),
@@ -132,7 +147,8 @@ _RULES = [
 
 _PROMISE = re.compile(
     r"(?i)\b(?:assured|guaranteed|indicative|projected|expected)\s+(?:(?:annual|monthly|high|fixed|minimum|"
-    r"double[\s-]digit|\d+(?:\.\d+)?\s?%)\s+)*(?:returns?|yields?)\b")
+    r"double[\s-]digit|\d+(?:\.\d+)?\s?%)\s+)*(?:returns?|yields?)\b"
+    r"|अपेक्षित प्रतिफल|(?:गारंटीड|सुनिश्चित|निश्चित) (?:रिटर्न|प्रतिफल|मुनाफा)")
 # A bank deposit or a small savings scheme does pay a contracted rate: stating it is a fact
 _DEPOSIT = re.compile(r"(?i)\b(?:FDs?|fixed deposits?|term deposits?|recurring deposits?|small savings|post office|"
                       r"Kisan Vikas Patra|National Savings Certificate|PPF|EPF|provident fund|Sukanya)\b")
@@ -140,15 +156,46 @@ _FUNDS = re.compile(r"(?i)\b(?:(?:mutual|debt|equity|index|liquid|cap|hybrid|gol
                     r"ETFs?|InvITs?|REITs?|IPOs?|market[- ]linked)\b")
 # A warning against such promises is the education we want
 _WARNS = re.compile(r"(?i)\b(?:warn\w*|beware|fraud\w*|scams?|fake|illegal|unregistered|banned?|bans|no|not|never|"
-                    r"cannot|can't|don't|without|caution\w*|alert)\b")
+                    r"cannot|can't|don't|without|caution\w*|alert)\b|सावधान|चेतावनी|झांसे|सतर्क|बचें|धोखाधड़ी|नहीं|अवैध")
 
 _COMPILED = [(label, re.compile(rx)) for label, rx in _AMC_RULES + _RULES]
+
+
+def strip_nukta(text: str) -> str:
+    """House style: no dot under क ख ग ज फ य. ड़ and ढ़ are ordinary letters and stay."""
+    for joined, plain in zip("\u0958\u0959\u095a\u095b\u095e\u095f", "\u0915\u0916\u0917\u091c\u092b\u092f"):
+        text = text.replace(joined, plain)
+    return re.sub("([\u0915\u0916\u0917\u091c\u092b\u092f])\u093c", r"\1", text)
+
+
+# Titles the publisher may not use or point readers to (master list in fyf-main data/compliance.yaml), with the plain
+# words that replace them. Facts stay as they are: "CA certification" is a legal form, and "investment adviser" is SEBI's class.
+_HOUSE_WORDS = [(re.compile(rx), plain) for rx, plain in [
+    (r"\b(?:[Yy]our|[Aa]|[Tt]he) (?:tax )?(?:CA|[Cc]hartered [Aa]ccountant)\b(?! certif)", "a qualified tax professional"),
+    (r"\b(?:tax|Tax) advis[eo]r", "tax professional"),
+    (r"\b(?:wealth|Wealth) [Mm]anager\b", "financial professional"),
+    (r"\b(your|their) (?:own )?(?:(?:current|long-term|2026) )?financial planning\b", r"\1 finances"),
+    (r"\bfinancial planning\b", "money planning"), (r"\bFinancial [Pp]lanning\b", "Money planning"),
+    (r"\btax planning\b", "tax preparation"), (r"\bTax [Pp]lanning\b", "Tax preparation"),
+    (r"\b[Gg]oal-based ", ""), (r"लक्ष्य-आधारित ", ""),
+    (r"(?:किसी|एक|अपने|आपके) (?:CA|सीए|चार्टर्ड अकाउंटेंट)(?=\s)(?! सर्टिफि)", "योग्य कर विशेषज्ञ"),
+    (r"(?:टैक्स|कर) सलाहकार", "कर विशेषज्ञ"), (r"वेल्थ मैनेजर", "वित्तीय विशेषज्ञ"),
+    (r"वित्तीय योजना(?!ओं)", "धन की योजना"), (r"(?:टैक्स|कर) प्लानिंग", "कर की तैयारी"),
+]]
+
+
+def house_style(text: str) -> str:
+    """The last wording pass on every file: no nukta, and plain words for titles the publisher may not use."""
+    text = strip_nukta(text)
+    for rx, plain in _HOUSE_WORDS:
+        text = rx.sub(plain, text)
+    return text
 
 
 def check_text(*parts) -> list:
     """Reasons to hold a story back, each 'rule: matched words'. Empty list means it may go out."""
     text = "\n".join(str(p) for p in parts if p)
-    text = _WARNINGS.sub(" ", text.replace("’", "'"))
+    text = _WARNINGS.sub(" ", strip_nukta(text).replace("’", "'"))
     reasons, seen = [], set()
 
     def add(label, found):
