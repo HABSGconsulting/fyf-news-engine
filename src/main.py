@@ -113,12 +113,12 @@ def main(dry_run: bool = False) -> None:
     queued_keys = {pending._key(i) for i in state["news"]}
     fresh_news = [i for i in fresh_news if pending._key(i) not in queued_keys]
     fresh_news, repeats = pending.drop_duplicates(fresh_news, state["recent_titles"])
-    news = pending.merge(state["news"], fresh_news)
+    news = filter_seen(pending.merge(state["news"], fresh_news))   # the queue too
     # How many headlines were read today, shown to readers next to how many were kept
     today = run_dt.strftime("%Y-%m-%d")
     read_before = state["edition"].get("read", 0) if state["edition"].get("day") == today else 0
     state["edition"] = {"day": today, "read": read_before + len(fresh_news) + len(repeats)}
-    policy = pending.merge(state["policy"], filter_seen(raw_policy))
+    policy = filter_seen(pending.merge(state["policy"], raw_policy))
     print(f"      {len(news)} news ({waiting[0]} queued, {len(repeats)} repeats dropped), "
           f"{len(policy)} policy ({waiting[1]} queued)")
 

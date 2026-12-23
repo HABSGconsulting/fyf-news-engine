@@ -194,3 +194,9 @@ def test_one_write_up_per_event():
                       "Svatantra Microfin and Sillverton Industries start trading on stock exchanges")
     assert not same_event("PNB launches 444-day FD with up to 7.45% interest",
                           "Bank of India launches 700-day FD at 7.80% interest")
+
+
+def test_a_score_alone_is_enough_for_a_skipped_policy_item():
+    from src.ai.schema import PolicyCard
+    card = PolicyCard.model_validate({"item_number": 0, "relevance_score": 2})
+    assert card.gate_action == "Skip entirely"

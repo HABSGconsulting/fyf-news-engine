@@ -433,6 +433,17 @@ class PolicyCard(BaseModel):
     def coerce_list_fields(cls, v):
         return v if isinstance(v, list) else []
 
+    @model_validator(mode="before")
+    @classmethod
+    def a_skipped_item_needs_only_its_score(cls, data):
+        """The model sends just a score for items it leaves out; that is a complete answer."""
+        score = data.get("relevance_score") if isinstance(data, dict) else None
+        if isinstance(score, int) and score < 6:
+            data = dict(data)
+            for name in ("ministry", "decision_type", "headline", "horizon"):
+                data[name] = data.get(name) or ""
+        return data
+
     @field_validator("source_url", "sentiment", mode="before")
     @classmethod
     def coerce_str_fields(cls, v):
