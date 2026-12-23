@@ -11,6 +11,7 @@ chains:
   score:   [gemini-3.5-flash-lite, gemini-3.1-flash-lite]
   content: [gemini-3.5-flash-lite, gemini-3.1-flash-lite]
   policy:  [gemini-3.5-flash-lite, gemini-3.1-flash-lite]
+  desk:    [gemini-3.5-flash-lite, gemini-3.1-flash-lite]   # private distributor notes
 
 rounds: 3                  # full passes through the list before giving up
 round_waits_sec: [20, 60]  # pause before round 2 and round 3

@@ -228,12 +228,8 @@ class ImpactPost(BaseModel):
     push_notify:        bool                    = False
     whatsapp_caption:   str                     = Field(default="")
 
-    # --- Pro fields — bilingual, advisor-facing ---
+    # --- Reader risk (distributor notes are written separately, see desk.py) ---
     behavioral_risk:           Optional[BehavioralRisk] = Field(default=None)
-    advisor_talking_point_en:  Optional[str]            = Field(default=None)
-    advisor_talking_point_hi:  Optional[str]            = Field(default=None)
-    advisor_opportunity_en:    Optional[str]            = Field(default=None)
-    advisor_opportunity_hi:    Optional[str]            = Field(default=None)
 
     # --- More Reads fields ---
     more_reads_title:     Optional[str] = Field(default=None)
@@ -374,11 +370,7 @@ class ImpactPost(BaseModel):
     def clear_pro_fields_if_not_actionable(self) -> "ImpactPost":
         """Pro fields only meaningful when actionability_score >= 1."""
         if self.actionability_score == 0:
-            self.behavioral_risk          = None
-            self.advisor_talking_point_en = None
-            self.advisor_talking_point_hi = None
-            self.advisor_opportunity_en   = None
-            self.advisor_opportunity_hi   = None
+            self.behavioral_risk = None
         return self
 
 

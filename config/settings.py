@@ -23,6 +23,7 @@ GEMINI_503_RETRY_DELAY  = 60
 # Two-pass pipeline settings
 NEWS_MAX_ITEMS_PER_CALL    = 25   # Max items sent to Pass 1 (scoring)
 NEWS_CONTENT_BATCH_SIZE    = 3    # Items per Pass 2 content call (~26% of 8192 output limit)
+DESK_BATCH_SIZE            = 5
 POLICY_BATCH_SIZE          = 6    # Releases per policy call
 POLICY_MAX_ITEMS_PER_RUN   = 18   # The rest wait in the queue
 

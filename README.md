@@ -90,3 +90,6 @@ python -m src.main --dry-run
 - **Health:** each entry in `data/run_log.json` has an `ai` block counting calls and errors by model.
 - **Tests:** `python -m pytest tests` runs the whole pipeline against a fake Gemini.
 - **Dry run:** `python -m src.main --dry-run` writes to `output/` and publishes nothing.
+- **Distributor notes:** written after publishing (`src/ai/desk.py`) and stored in KV as `desk:<story>`.
+  They are never written to the site repository. Retries wait in `data/pending.json`, which holds only
+  the published story text.

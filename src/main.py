@@ -5,6 +5,7 @@ An item is marked as seen only once it has been dealt with. Anything Gemini coul
 not process goes to data/pending.json and is tried first on the next run.
 A crash is logged and fails the workflow; a busy model does not.
 """
+import json
 import os
 import sys
 from datetime import datetime, timezone, timedelta
@@ -12,6 +13,8 @@ from datetime import datetime, timezone, timedelta
 from src.feeds.fetcher import fetch_all_feeds
 from src.store import pending
 from src.feeds.dedup import filter_seen, mark_seen, write_seen_hashes
+from src.ai.desk import run_desk_pass, story_facts
+from src.store import desk_store
 from src.ai.gemini_client import run_score_pass, run_content_pass, run_policy_batch, get_router
 from src.compilers.news_card import build_news_card, build_section_indexes
 from src.compilers.more_reads import build_more_reads
@@ -71,6 +74,16 @@ def _enrich_learn_links(qualifying: list) -> int:
     return matched
 
 
+def _story_id(files: dict) -> str:
+    """The last part of the story's web address, which the site uses to ask for its notes."""
+    path = next(p for p in files if not p.endswith(".hi.md"))
+    return os.path.basename(path)[:-3].lower()
+
+
+def _desk_entry(files: dict, title: str, lines: list, figures: list) -> dict:
+    return {"url": _story_id(files), "title": title, "facts": story_facts(title, lines, figures)}
+
+
 def main(dry_run: bool = False) -> None:
     run_dt    = datetime.now(IST)
     run_label = run_dt.strftime("%Y-%m-%dT%H:%M:%S+05:30")
@@ -102,6 +115,7 @@ def main(dry_run: bool = False) -> None:
         "items_detail": [], "policy_detail": [],
     }
     files: dict[str, str] = {}
+    desk: list = []
     done_hashes = list(mark_seen(repeats))
     news_queue = pending.to_queue(news_later, attempted=False)
     policy_queue = pending.to_queue(policy_later, attempted=False)
@@ -147,7 +161,12 @@ def main(dry_run: bool = False) -> None:
             log["learn_links_matched"] = _enrich_learn_links(posts)
             files.update(build_section_indexes(run_dt))
             for post in posts:
-                files.update(build_news_card(post, run_dt))
+                card_files = build_news_card(post, run_dt)
+                files.update(card_files)
+                c = post.content_en
+                desk.append(_desk_entry(card_files, c.headline, [
+                    c.what_happened, c.what_changes, c.who_affected, *c.key_points, c.why_it_matters,
+                ], c.key_figures))
         links = [MoreReadsItem(title=i["title"], url=i["url"], one_liner=i.get("summary", "")[:120],
                                category=Category.MACRO)
                  for i in more_reads if i.get("title") and i.get("url")]
@@ -169,7 +188,12 @@ def main(dry_run: bool = False) -> None:
             files.update(build_policy_section_index(run_dt))
             for card in publishing:
                 card.source_url = _normalise_source_url(card.source_url)
-                files.update(build_policy_card(card, run_dt))
+                card_files = build_policy_card(card, run_dt)
+                files.update(card_files)
+                desk.append(_desk_entry(card_files, card.headline, [
+                    f"{card.ministry}: {card.decision_type}", card.context_and_trigger,
+                    card.mechanism_of_impact, card.forward_outlook, *card.key_points,
+                ], card.key_figures))
             log["policy_published"] = len(publishing)
         done_hashes += mark_seen(done)
         policy_queue += pending.to_queue(left, attempted=True)
@@ -196,6 +220,25 @@ def main(dry_run: bool = False) -> None:
             publish_files(files, run_label)
         if done_hashes:
             write_seen_hashes(done_hashes)
+
+    # After publishing, so that a slow or busy model never holds up a story
+    desk = pending.merge(state["desk"], desk)
+    state["desk"] = []
+    if desk and (dry_run or desk_store.available()):
+        print(f"[DESK] Writing distributor notes for {len(desk)} stories...")
+        notes, unwritten_notes = run_desk_pass(desk)
+        if dry_run:
+            os.makedirs(os.path.join("output", "desk"), exist_ok=True)
+            for story, note in notes.items():
+                with open(os.path.join("output", "desk", f"{story}.json"), "w", encoding="utf-8") as f:
+                    json.dump(note, f, ensure_ascii=False, indent=1)
+        elif not desk_store.save(notes):
+            unwritten_notes = desk
+        state["desk"] = pending.to_queue(unwritten_notes, attempted=True)
+        log["desk_notes"] = len(notes)
+        log["ai"] = dict(router.stats)
+
+    if not dry_run:
         pending.save(state)
         write_run_log(log)
 

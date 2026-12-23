@@ -92,28 +92,6 @@ FOR EACH ITEM, PRODUCE:
      medium = clients may ask questions in next few days
      low    = unlikely to trigger client calls
 
-   advisor_talking_point_en: (actionability_score >= 1)
-     1-2 sentences. Copy-paste ready for WhatsApp/email to English-reading clients.
-     First-person advisor voice: "I wanted to flag...", "Good news for your portfolio..."
-     Calm, professional, specific to the event.
-
-   advisor_talking_point_hi: (actionability_score >= 1)
-     Identical content to advisor_talking_point_en but in natural Devanagari Hindi.
-     For Hindi-speaking MFDs and advisors in Tier 2/3 markets (UP, MP, Bihar, Rajasthan, etc.).
-     Write as a professional speaking to a client — warm and confident.
-     Same financial term preservation rules as Hindi rules above.
-
-   advisor_opportunity_en: (actionability_score >= 1)
-     1-2 sentences. How can an RIA/Wealth Manager use this news to grow AUM or deepen relationships?
-     Be specific to the event. Examples:
-       "Use this rate cut to pitch long-duration debt funds to HNI clients."
-       "Pitch Arbitrage Funds as a tax-efficient alternative to FDs."
-       "Proactively review all floating-rate loan clients for refinancing options."
-
-   advisor_opportunity_hi: (actionability_score >= 1)
-     Identical content to advisor_opportunity_en in natural Devanagari Hindi.
-     Same financial term preservation rules apply.
-
 4. FOR gate_action = "More Reads" items only:
    more_reads_title, more_reads_url, more_reads_one_liner
 
@@ -156,11 +134,7 @@ Return ONLY valid JSON:
       "push_notify": false,
       "event_series": null,
       "source_links": [],
-      "behavioral_risk": "medium",
-      "advisor_talking_point_en": "...",
-      "advisor_talking_point_hi": "...",
-      "advisor_opportunity_en": "...",
-      "advisor_opportunity_hi": "..."
+      "behavioral_risk": "medium"
     }
   ]
 }

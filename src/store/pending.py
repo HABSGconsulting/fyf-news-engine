@@ -9,7 +9,7 @@ import re
 from datetime import datetime, timedelta, timezone
 
 PATH = os.path.join("data", "pending.json")
-TTL_HOURS = {"news": 36, "policy": 96}
+TTL_HOURS = {"news": 36, "policy": 96, "desk": 48}
 MAX_ATTEMPTS = 8
 MAX_QUEUE = 150
 RECENT_HOURS = 72
@@ -25,7 +25,7 @@ def _age_hours(stamp: str) -> float:
 
 
 def load(path: str = PATH) -> dict:
-    state = {"news": [], "policy": [], "recent_titles": []}
+    state = {"news": [], "policy": [], "desk": [], "recent_titles": []}
     if os.path.exists(path):
         try:
             with open(path, encoding="utf-8") as f:

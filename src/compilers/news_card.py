@@ -155,10 +155,6 @@ key_figures_hi: {_yaml_obj_list([f.model_dump() for f in hi.key_figures] if hi e
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          {_yaml_str(br_val)}
-advisor_talking_point_en: {_yaml_str(post.advisor_talking_point_en)}
-advisor_talking_point_hi: {_yaml_str(post.advisor_talking_point_hi)}
-advisor_opportunity_en:   {_yaml_str(post.advisor_opportunity_en)}
-advisor_opportunity_hi:   {_yaml_str(post.advisor_opportunity_hi)}
 
 # ── DEEP DIVE ────────────────────────────────────────────────────────────────
 learn_links: {learn_links_yaml}

@@ -13,7 +13,7 @@ from src.feeds import article
 from src.store import pending
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-CONFIG = {"chains": {"score": ["a", "b"], "content": ["a", "b"], "policy": ["a", "b"]},
+CONFIG = {"chains": {"score": ["a", "b"], "content": ["a", "b"], "policy": ["a", "b"], "desk": ["a", "b"]},
           "rounds": 2, "round_waits_sec": [1], "run_budget_sec": 999}
 
 
@@ -38,11 +38,18 @@ def policy_row(i):
             "relevance_score": 2, "horizon": "Immediate"}
 
 
+def desk_row(i):
+    return {"item_number": i, "angle": "The part a headline reader misses.", "actions": [{"do": "Call them."}],
+            "message_en": "Rates are now 7.5%.", "message_hi": "अब 42% मिलेगा।"}
+
+
 def fake(down=()):
     def call(key, model, system, user, timeout):
         if model in down:
             raise RuntimeError("503 UNAVAILABLE")
         count = user.count("[ITEM ")
+        if "Mutual Fund Distributor" in system:
+            return json.dumps({"notes": [desk_row(i) for i in range(count)]})
         if "Release text" in user:
             return json.dumps({"evaluated_items": [policy_row(i) for i in range(count)]})
         if "pre-scored" in user:
@@ -60,7 +67,7 @@ def item(n, kind="news"):
 def run(tmp_path, monkeypatch):
     shutil.copytree(os.path.join(ROOT, "src", "ai", "prompts"), tmp_path / "src" / "ai" / "prompts")
     monkeypatch.chdir(tmp_path)
-    published, seen = {}, set()
+    published, seen, saved = {}, set(), {}
     monkeypatch.setattr(article.requests, "get", lambda *a, **k: (_ for _ in ()).throw(OSError("offline")))
     monkeypatch.setattr(pipeline, "filter_seen", lambda items: [i for i in items if i["url"] not in seen])
     monkeypatch.setattr(pipeline, "mark_seen", lambda items: [i["url"] for i in items])
@@ -68,6 +75,8 @@ def run(tmp_path, monkeypatch):
     monkeypatch.setattr(pipeline, "publish_files", lambda files, label: published.update(files))
     monkeypatch.setattr(pipeline, "get_learn_links", lambda *a: [])
     monkeypatch.setattr(Router, "check_models", lambda self: [])
+    monkeypatch.setattr(pipeline.desk_store, "available", lambda: True)
+    monkeypatch.setattr(pipeline.desk_store, "save", lambda notes: saved.update(notes) or True)
 
     def go(news, policy=(), down=()):
         published.clear()
@@ -78,6 +87,7 @@ def run(tmp_path, monkeypatch):
         with open("data/run_log.json") as f:
             return json.load(f)["runs"][-1], dict(published), router
 
+    go.saved = saved
     return go
 
 
@@ -121,3 +131,13 @@ def test_same_story_from_two_feeds_is_published_once(run):
     log, files, _ = run([item(1), twin])
     assert len(posts(files)) == 1 and log["repeats_dropped"] == 1
     assert not pending.same_story("RBI raises repo rate by 25 basis points", "RBI raises repo rate by 50 basis points")
+
+
+def test_distributor_notes_are_private_and_keyed_by_story(run):
+    log, files, _ = run([item(1)])
+    public = "".join(files.values())
+    assert "advisor" not in public and "headline reader misses" not in public
+    (story, note), = run.saved.items()
+    assert any(path.endswith(f"/{story}.md") for path in files)
+    assert note["message_en"] and note["message_hi"] == ""     # invented figure removed
+    assert log["desk_notes"] == 1
