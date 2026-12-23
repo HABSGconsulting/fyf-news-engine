@@ -477,20 +477,7 @@ class PolicyCard(BaseModel):
             raise ValueError("headline_hi required for relevance_score >= 6.")
         if self.relevance_score >= 8:
             self.materiality_flag = True
-        if self.materiality_flag:
-            if not self.materiality_reason or not self.materiality_reason.strip():
-                raise ValueError("materiality_reason required when materiality_flag is True.")
-            if not self.market_lens or not self.market_lens.strip():
-                raise ValueError("market_lens required when materiality_flag is True.")
-            if not self.materiality_reason_hi or not self.materiality_reason_hi.strip():
-                raise ValueError("materiality_reason_hi required when materiality_flag is True.")
-            if not self.market_lens_hi or not self.market_lens_hi.strip():
-                raise ValueError("market_lens_hi required when materiality_flag is True.")
-        else:
-            self.materiality_reason = None
-            self.materiality_reason_hi = None
-            self.market_lens = None
-            self.market_lens_hi = None
+        # materiality_reason and market_lens were analyst fields; family cards do without them
         return self
 
 

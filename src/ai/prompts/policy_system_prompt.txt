@@ -45,3 +45,12 @@ FIELD RULES
   gate_action        Always "". It is set from relevance_score.
 
 For items scoring 5 or less, leave the text fields null.
+
+EXACT KEYS for every item scoring 6 or more. All of them must be filled, the _hi ones in Hindi:
+  "item_number", "ministry", "decision_type", "headline", "headline_hi",
+  "context_and_trigger", "context_and_trigger_hi",
+  "mechanism_of_impact", "mechanism_of_impact_hi",
+  "forward_outlook", "forward_outlook_hi",
+  "key_points", "key_points_hi", "key_figures", "key_figures_hi",
+  "horizon", "sentiment", "personas_affected", "sectors_affected",
+  "relevance_score", "gate_action" 

@@ -15,7 +15,8 @@ STEP 1 — CLASSIFY content_type for each item:
                        → HARD SKIP. These never get published regardless of score.
 
   "soft_news"        — Market data, price moves, index milestones, flow data.
-                       Examples: Sensex hits 80k, FIIs bought ₹500cr, Nifty up 1.2%.
+                       Examples: Sensex hits 80k, FIIs bought ₹500cr, Nifty up 1.2%,
+                       one company's shares rising or falling, whatever the reason.
                        → Maximum gate is "More Reads". Never qualifies as Impact post.
 
   "regulatory_draft" — RBI draft guidelines, SEBI consultation papers, MCA discussion papers.
@@ -112,6 +113,14 @@ Return ONLY valid JSON in this exact format:
       "actionability_score": 2,
       "actionability_reasoning": "Advisors must update client EMI projections immediately.",
       "editorial_impact_score": 9,
+      "gate_action": "Impact post + Premium + Blog"
+    },
+    {
+      "index": 1,
+      "duplicate_of": 0,
+      "content_type": "news",
+      "reach_score": 2, "immediacy_score": 2, "materiality_score": 2, "surprise_score": 1,
+      "actionability_score": 2, "editorial_impact_score": 9,
       "gate_action": "Impact post + Premium + Blog"
     }
   ]

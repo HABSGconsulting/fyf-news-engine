@@ -77,10 +77,14 @@ def _enrich_learn_links(qualifying: list) -> int:
 def _score(news: list) -> dict:
     """Every headline of the run, scored in calls of NEWS_MAX_ITEMS_PER_CALL."""
     scores = {}
+    seen = list(_recent)
     for start in range(0, len(news), NEWS_MAX_ITEMS_PER_CALL):
-        reply = run_score_pass(news[start:start + NEWS_MAX_ITEMS_PER_CALL], _recent)
+        chunk = news[start:start + NEWS_MAX_ITEMS_PER_CALL]
+        reply = run_score_pass(chunk, seen)
         for s in (reply.scores if reply else []):
             scores[start + s.index] = s
+            if s.duplicate_of is None and s.editorial_impact_score > 5 and s.index < len(chunk):
+                seen.append({"title": chunk[s.index]["title"]})   # the next call knows of it
     return scores
 
 

@@ -175,3 +175,11 @@ def test_the_topic_reaches_the_page(run, monkeypatch):
     monkeypatch.setitem(globals(), "content_row", lambda i, **e: real(i, topic="tax"))
     _, files, _ = run([item(1)])
     assert front(posts(files)[0])["topic"] == "tax"
+
+
+def test_a_family_policy_card_needs_no_analyst_fields():
+    from src.ai.schema import PolicyCard
+    text = {k + h: "x" for k in ("context_and_trigger", "mechanism_of_impact", "forward_outlook") for h in ("", "_hi")}
+    card = PolicyCard.model_validate(dict(text, ministry="Reserve Bank of India", decision_type="Circular",
+                                          headline="x", headline_hi="x", horizon="Immediate", relevance_score=9))
+    assert card.gate_action == "Policy Desk"
