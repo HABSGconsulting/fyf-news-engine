@@ -1,16 +1,5 @@
 {
- "news": [
-  {
-   "title": "Sensex, Nifty seen opening flat; crude oil at $94 dents sentiment",
-   "url": "https://www.thehindubusinessline.com/markets/sensex-nifty-seen-opening-flat-crude-oil-at-94-dents-sentiment/article71847578.ece",
-   "summary": "The GIFT Nifty futures traded at 25,474 points ​at 7:48 am, indicating a flat start ⁠for the benchmark Nifty 50, which closed at 25,465.20 on Tuesday.",
-   "body": "The GIFT Nifty futures traded at 25,474 points ​at 7:48 am, indicating a flat start ⁠for the benchmark Nifty 50, which closed at 25,465.20 on Tuesday.",
-   "source": "BusinessLine Markets",
-   "feed_type": "news",
-   "queued_at": "2026-12-23T07:50:55.308296+00:00",
-   "attempts": 1
-  }
- ],
+ "news": [],
  "policy": [
   {
    "title": "ईपीएफओ ने राष्ट्रीय सामाजिक सुरक्षा कोष (एनएसएसएफ) यूगांडा के प्रतिनिधिमंडल के लिए बेंचमार्किंग और ज्ञान आदान-प्रदान कार्यक्रम की मेजबानी की",
@@ -20,17 +9,7 @@
    "source": "PIB Ministry of Finance",
    "feed_type": "policy",
    "queued_at": "2026-12-23T07:50:55.308300+00:00",
-   "attempts": 1
-  },
-  {
-   "title": "मुख्य श्रम आयुक्त (केन्द्रीय) ने श्रम संहिताओं के प्रभावी कार्यान्वयन और अनुपालन को मजबूत करने के लिए केन्द्रीय लोक निर्माण विभाग के साथ चर्चा की",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353613",
-   "summary": "",
-   "body": "",
-   "source": "PIB Ministry of Finance",
-   "feed_type": "policy",
-   "queued_at": "2026-12-23T07:50:55.308303+00:00",
-   "attempts": 1
+   "attempts": 2
   },
   {
    "title": "प्रधानमंत्री श्री नरेन्द्र मोदी ने किसान दिवस पर नागरिकों को शुभकामनाएं दीं, कृषि और जीवन के आधार माता पृथ्वी के प्रति श्रद्धा व्यक्त करते हुए संस्कृत सुभाषित साझा किया",
@@ -40,7 +19,7 @@
    "source": "PIB Ministry of Finance",
    "feed_type": "policy",
    "queued_at": "2026-12-23T07:50:55.308307+00:00",
-   "attempts": 1
+   "attempts": 2
   },
   {
    "title": "Appeal No. 7205 of 2026 filed by Nitin Goel",
@@ -50,7 +29,7 @@
    "source": "SEBI Press Releases",
    "feed_type": "policy",
    "queued_at": "2026-12-23T07:55:26.660534+00:00",
-   "attempts": 2
+   "attempts": 3
   },
   {
    "title": "Appeal No. 7204 of 2026 filed by Dharmesh Mukesh Sarwan",
@@ -60,7 +39,7 @@
    "source": "SEBI Press Releases",
    "feed_type": "policy",
    "queued_at": "2026-12-23T07:55:26.660539+00:00",
-   "attempts": 2
+   "attempts": 3
   },
   {
    "title": "Appeal No. 7203 of 2026 filed by Utkarsh Chheda",
@@ -70,7 +49,7 @@
    "source": "SEBI Press Releases",
    "feed_type": "policy",
    "queued_at": "2026-12-23T07:55:26.660543+00:00",
-   "attempts": 2
+   "attempts": 3
   },
   {
    "title": "RBI Issues Amendment Directions harmonising and consolidating Control Functions",
@@ -80,55 +59,40 @@
    "source": "RBI Press Releases",
    "feed_type": "policy",
    "queued_at": "2026-12-23T07:55:26.660550+00:00",
-   "attempts": 2
+   "attempts": 3
   },
   {
-   "title": "Reserve Bank of India (Non-Banking Financial Companies - Governance) Second Amendment Directions, 2026",
-   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13803&Mode=0",
-   "summary": "RBI/DOR/2026-27/347 DOR.GOV.REC.No.291/18.10.013/2026-27 December 22, 2026 Reserve Bank of India (Non-Banking Financial Companies - Governance) Second Amendment Directions, 2026 The Reserve Bank had issued the Reserve Bank of India (Non-Banking Financial Companies - Governance) Directions, 2025 on November 28, 2025 . 2. At present, the regulatory instructions with respect to control functions, viz. risk management, compliance and internal audit, are contained in various Directions. With a view t",
-   "body": "RBI/DOR/2026-27/347 DOR.GOV.REC.No.291/18.10.013/2026-27 December 22, 2026 Reserve Bank of India (Non-Banking Financial Companies - Governance) Second Amendment Directions, 2026 The Reserve Bank had issued the Reserve Bank of India (Non-Banking Financial Companies - Governance) Directions, 2025 on November 28, 2025 . 2. At present, the regulatory instructions with respect to control functions, viz. risk management, compliance and internal audit, are contained in various Directions. With a view to strengthening the governance framework and ensuring greater clarity, consistency and harmonisation in the instructions pertaining to these functions, it has been decided to review and consolidate them under these Directions. 3. Accordingly, in exercise of the powers conferred by Sections 45JA and 45L of the Reserve Bank of India Act, 1934, Sections 30A of National Housing Bank Act, 1987, Section 6 of Factoring Regulation Act, 2011, and all other provisions / laws enabling the Reserve Bank of India in this regard, the Reserve Bank being satisfied that it is necessary and expedient in the public interest so to do, hereby issues the Directions hereinafter specified. (1) These Directions shall be called the Reserve Bank of India (Non-Banking Financial Companies - Governance) Second Amendment Directions, 2026. (2) These Directions shall come into effect on April 1, 2027. (3) These Directions shall modify the Reserve Bank of India (Non-Banking Financial Companies - Governance) Directions, 2025 (hereinafter referred to as ‘the said Directions’) in the manner as specified hereinafter. (i) In sub-paragraph (3) of paragraph 3 of the said Directions, for the words and figures “7 to 15”, the words and figures “7 to 11, 12 to 15” shall be substituted. (ii) In sub-paragraph (4) of paragraph 3 of the said Directions, for the words and figures “7(2), 7(3), 8, 9, 16 to 18, 25 to 39”, the words and figures “7(3), 8, 9, 11A to 11J, 16 to 18A, 18H, 26 to 39” shall be substituted. (iii) In sub-paragraph (5) of paragraph 3 of the said Directions, for the words and figures “12 to 18, 25 to 40”, the words and figures “11A to 18A, 18H and 26 to 40” shall be substituted. (iv) After sub-paragraph (2) of paragraph 5 of the said Directions, the following shall be inserted, namely: - “(2a) ‘Compliance Risk’ means the risk of legal or regulatory sanctions, material financial loss, or loss to reputation an NBFC may suffer as a result of its failure to comply with laws of the land, regulations, rules, directions given by Reserve Bank, related self-regulatory organization standards, and codes of conduct applicable to its activities. (2b) ‘Control Functions’ means those functions that have a responsibility independent from business functions to provide objective assessment, reporting and/or assurance. This includes Risk Management Function, Compliance Function and Internal Audit Function.” (v) After sub-paragraph (4) of paragraph 5 of the said Directions, the following shall be inserted, namely: - “(4a) ‘Internal Control System’ means a set of rules and controls governing the NBFC’s organisational and operational structure, including reporting processes and functions for risk management, compliance and internal audit.” (vi) Sub-paragraph (2) of paragraph 7 of the said Directions shall be deleted. (vii) In paragraph 9 of the said Directions, after the words “An NBFC”, the words and figures “, other than a deposit accepting NBFC (NBFC-D), having total assets less than ₹5000 crore ",
-   "source": "RBI Notifications",
+   "title": "लोक सभा अध्यक्ष ने पूर्व प्रधानमंत्री चौधरी चरण सिंह को पुष्पांजलि अर्पित की",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353701",
+   "summary": "",
+   "body": "",
+   "source": "PIB Ministry of Finance",
    "feed_type": "policy",
-   "queued_at": "2026-12-23T07:55:26.660554+00:00",
-   "attempts": 2
-  },
-  {
-   "title": "Reserve Bank of India (Rural Co-operative Banks - Governance) Second Amendment Directions, 2026",
-   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13802&Mode=0",
-   "summary": "RBI/DOR/2026-27/346 DOR.GOV.REC.No.290/18.10.015/2026-27 December 22, 2026 Reserve Bank of India (Rural Co-operative Banks - Governance) Second Amendment Directions, 2026 The Reserve Bank had issued the Reserve Bank of India (Rural Co-operative Banks - Governance) Directions, 2025 on November 28, 2025 . 2. At present, the regulatory instructions with respect to control functions, viz. risk management, compliance and internal audit, are contained in various Directions. With a view to strengthenin",
-   "body": "RBI/DOR/2026-27/346 DOR.GOV.REC.No.290/18.10.015/2026-27 December 22, 2026 Reserve Bank of India (Rural Co-operative Banks - Governance) Second Amendment Directions, 2026 The Reserve Bank had issued the Reserve Bank of India (Rural Co-operative Banks - Governance) Directions, 2025 on November 28, 2025 . 2. At present, the regulatory instructions with respect to control functions, viz. risk management, compliance and internal audit, are contained in various Directions. With a view to strengthening the governance framework and ensuring greater clarity, consistency and harmonisation in the instructions pertaining to these functions, it has been decided to review and consolidate them under these Directions. 3. Accordingly, in exercise of the powers conferred by Section 35A read with Section 56 of the Banking Regulation Act, 1949, and all other provisions / laws enabling Reserve Bank of India in this regard, the Reserve Bank being satisfied that it is necessary and expedient in the public interest so to do, hereby issues the Directions hereinafter specified. (1) These Directions shall be called the Reserve Bank of India (Rural Co-operative Banks - Governance) Second Amendment Directions, 2026. (2) These Directions shall come into effect on July 1, 2027. (3) These Directions shall modify the Reserve Bank of India (Rural Co-operative Banks - Governance) Directions, 2025 (hereinafter referred to as ‘the said Directions’) in the manner as specified hereinafter. (i) After sub-paragraph (1) of paragraph 4 of the said Directions, the following shall be inserted, namely: - “(1a) ‘Compliance Risk’ means the risk of legal or regulatory sanctions, material financial loss, or loss to reputation an RCB may suffer as a result of its failure to comply with laws, regulations, rules, directions given by Reserve Bank, related self-regulatory organization standards, and codes of conduct applicable to its activities. (1b) ‘Control Functions’ means those functions that have a responsibility independent from business functions to provide objective assessment, reporting and / or assurance. This includes Risk Management Function, Compliance Function, and Internal Audit Function.” (ii) After sub-paragraph (2) of paragraph 4 of the said Directions, the following shall be inserted, namely: - “(3) ‘Internal Control System’ means a set of rules and controls governing the RCB’s organisational and operational structure, including reporting processes and functions for risk management, compliance, and internal audit. (4) ‘Senior Management’ means the bank’s core management team, excluding Board of Directors, comprising Managing Director / Chief Executive Officer / Whole-time Directors, by whatever name called, and personnel one level below them, including the functional heads.” (iii) In paragraph 9 of the said Directions, for the words, symbols and brackets “Applications in this regard shall be submitted to RBI through the PRAVAAH portal ( https://pravaah.rbi.org.in )”, the words, symbols and brackets “Applications in this regard, along with the requisite documents as indicated on the PRAVAAH portal ( https://pravaah.rbi.org.in ), shall be submitted to the RBI through the portal, at least four months before the expiry of tenure of the incumbent MD / CEO” shall be substituted. (iv) In paragraph 28 of the said Directions, after the words “an RCB”, the words and brackets “having total assets of ₹5000 crore or above (as per the audited balance sheet as on March 31 of the previo",
-   "source": "RBI Notifications",
-   "feed_type": "policy",
-   "queued_at": "2026-12-23T07:55:26.660558+00:00",
-   "attempts": 2
-  },
-  {
-   "title": "Reserve Bank of India (Urban Co-operative Banks - Governance) Second Amendment Directions, 2026",
-   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13801&Mode=0",
-   "summary": "RBI/DOR/2026-27/345 DOR.GOV.REC.No.289/18.10.014/2026-27 December 22, 2026 Reserve Bank of India (Urban Co-operative Banks - Governance) Second Amendment Directions, 2026 The Reserve Bank had issued the Reserve Bank of India (Urban Co-operative Banks - Governance) Directions, 2025 on November 28, 2025 . 2. At present, the regulatory instructions with respect to control functions, viz. risk management, compliance and internal audit, are contained in various Directions. With a view to strengthenin",
-   "body": "RBI/DOR/2026-27/345 DOR.GOV.REC.No.289/18.10.014/2026-27 December 22, 2026 Reserve Bank of India (Urban Co-operative Banks - Governance) Second Amendment Directions, 2026 The Reserve Bank had issued the Reserve Bank of India (Urban Co-operative Banks - Governance) Directions, 2025 on November 28, 2025 . 2. At present, the regulatory instructions with respect to control functions, viz. risk management, compliance and internal audit, are contained in various Directions. With a view to strengthening the governance framework and ensuring greater clarity, consistency and harmonisation in the instructions pertaining to these functions, it has been decided to review and consolidate them under these Directions. 3. Accordingly, in exercise of the powers conferred by Section 35A read with Section 56 of the Banking Regulation Act, 1949, and all other provisions / laws enabling Reserve Bank of India in this regard, the Reserve Bank being satisfied that it is necessary and expedient in the public interest so to do, hereby issues the Directions hereinafter specified. (1) These Directions shall be called the Reserve Bank of India (Urban Co-operative Banks - Governance) Second Amendment Directions, 2026. (2) These Directions shall come into effect on April 1, 2027. (3) These Directions shall modify the Reserve Bank of India (Urban Co-operative Banks - Governance) Directions, 2025 (hereinafter referred to as ‘the said Directions’) in the manner as specified hereinafter. (i) After sub-paragraph (1) of paragraph 4 of the said Directions, the following shall be inserted, namely: - “(1a) ‘Compliance Risk’ means the risk of legal or regulatory sanctions, material financial loss, or loss to reputation a UCB may suffer as a result of its failure to comply with laws, regulations, rules, directions given by Reserve Bank, related self-regulatory organization standards, and codes of conduct applicable to its activities. (1b) ‘Control Functions’ means those functions that have a responsibility independent from business functions to provide objective assessment, reporting and / or assurance. This includes Risk Management Function, Compliance Function, and Internal Audit Function.” (ii) After sub-paragraph (2) of paragraph 4 of the said Directions, the following shall be inserted, namely: - “(2a) ‘Internal Control System’ means a set of rules and controls governing the UCB’s organisational and operational structure, including reporting processes and functions for risk management, compliance, and internal audit.” (iii) After sub-paragraph (3) of paragraph 4 of the said Directions, the following shall be inserted, namely: - “(4) ‘Senior Management’ means the bank’s core management team, excluding Board of Directors, comprising Managing Director / Chief Executive Officer / Whole-time Directors, by whatever name called, and personnel one level below them, including the functional heads.” (iv) The title of Chapter-II, viz., “Constitution of Board and Appointment of Directors” shall be modified as “Constitution of Board and Appointment of Directors / Managing Director / Chief Executive Officer”. (v) After paragraph 8, the following shall be inserted, namely: - “8A. The appointment, reappointment, and termination of appointment of a Managing Director / Chief Executive Officer (MD / CEO) shall, in terms of Section 35B(1)(b) read with Section 56 of the Banking Regulation Act, 1949, require the previous approval of the RBI. However, UCBs having deposits less than ₹100 crore as",
-   "source": "RBI Notifications",
-   "feed_type": "policy",
-   "queued_at": "2026-12-23T07:55:26.660562+00:00",
-   "attempts": 2
-  }
- ],
- "desk": [
-  {
-   "url": "20261223-1329-svatantra-microfin-and-sillverton-industries-debut-on-the",
-   "title": "Svatantra Microfin and Sillverton Industries debut on the stock market",
-   "facts": "Svatantra Microfin and Sillverton Industries debut on the stock market\nSvatantra Microfin and Sillverton Industries have officially started trading on the stock exchanges. Svatantra Microfin opened at a price slightly higher than its offer price, while Sillverton Industries opened slightly lower than its offer price.\nSvatantra Microfin listed at a 2% premium, while Sillverton Industries listed at a 1.5% discount.\nInvestors who applied for these two IPOs.\nSvatantra Microfin IPO price was ₹110.\nSillverton Industries IPO price was ₹72.\nSvatantra Microfin was subscribed 2.31 times.\nSillverton Industries was subscribed over 7 times.\nThe listing price shows how the market values the company on its first day of public trading compared to the price you paid.\n₹112.10: Svatantra Microfin listing price on BSE\n₹70.90: Sillverton Industries listing price on BSE",
-   "queued_at": "2026-12-23T08:03:08.716899+00:00",
+   "queued_at": "2026-12-23T09:12:17.102673+00:00",
    "attempts": 1
   },
   {
-   "url": "20261223-1329-details-behind-the-svatantra-microfin-and-sillverton-industries",
-   "title": "Details behind the Svatantra Microfin and Sillverton Industries IPO listings",
-   "facts": "Details behind the Svatantra Microfin and Sillverton Industries IPO listings\nSvatantra Microfin raised funds to increase its capital base for future lending. Sillverton Industries plans to use its funds for sustainability projects, including a waste-to-energy plant and debt repayment.\nThe companies have now listed on the exchanges after raising funds through their respective IPOs.\nInvestors interested in the background of these companies.\nSvatantra Microfin raised ₹2,115 crore in total.\nSillverton Industries raised ₹425 crore in total.\nSvatantra Microfin IPO price band was ₹104-110.\nSillverton Industries IPO price band was ₹68-72.\nUnderstanding how a company plans to use the money raised helps you decide if it is a good long-term investment.\n₹10,200 crore: Svatantra Microfin valuation at upper price band\n₹2,000 crore: Sillverton Industries valuation at upper price band",
-   "queued_at": "2026-12-23T08:03:08.716922+00:00",
+   "title": "भारी उद्योग मंत्रालय (एमएचआई) ने ‘भारत में इलेक्ट्रिक पैसेंजर कारों के निर्माण को प्रोत्साहन देने की योजना’ (एसपीएमईपीसीआई) को अधिसूचित किया",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353685",
+   "summary": "",
+   "body": "",
+   "source": "PIB Ministry of Finance",
+   "feed_type": "policy",
+   "queued_at": "2026-12-23T09:12:17.102676+00:00",
+   "attempts": 1
+  },
+  {
+   "title": "उत्तर प्रदेश के गाजियाबाद में 22 दिसंबर को श्रम संहिताओं पर श्रम संवाद के अंतर्गत “जिला स्तरीय क्षमता निर्माण एवं जागरूकता कार्यक्रम” आयोजित किया गया",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2353679",
+   "summary": "",
+   "body": "",
+   "source": "PIB Ministry of Finance",
+   "feed_type": "policy",
+   "queued_at": "2026-12-23T09:12:17.102678+00:00",
    "attempts": 1
   }
  ],
+ "desk": [],
  "recent_titles": [
   {
    "title": "Gold, silver ETFs draw big money despite correction. What's in store for 2027?",
@@ -529,10 +493,176 @@
   {
    "title": "India gold price December 23: MCX gold rate in ₹1.23 lakh to ₹1.27 lakh range; should you buy as rupee tumbles?",
    "at": "2026-12-23T08:00:56.941666+00:00"
+  },
+  {
+   "title": "No new charges for your UPI payments for now",
+   "at": "2026-12-23T09:09:56.145587+00:00",
+   "headline": true
+  },
+  {
+   "title": "Indian Bank restores online banking services",
+   "at": "2026-12-23T09:09:56.145704+00:00",
+   "headline": true
+  },
+  {
+   "title": "Court sets aside refund order for Franklin Templeton",
+   "at": "2026-12-23T09:09:56.145723+00:00",
+   "headline": true
+  },
+  {
+   "title": "Over 20 crore demat accounts opened in India",
+   "at": "2026-12-23T09:09:56.145747+00:00",
+   "headline": true
+  },
+  {
+   "title": "Stock market holidays for 2027 announced",
+   "at": "2026-12-23T09:09:56.145773+00:00",
+   "headline": true
+  },
+  {
+   "title": "Government asks lenders to give time before auctioning gold",
+   "at": "2026-12-23T09:09:56.145804+00:00",
+   "headline": true
+  },
+  {
+   "title": "Sensex, Nifty seen opening flat; crude oil at $94 dents sentiment",
+   "at": "2026-12-23T09:09:56.145887+00:00"
+  },
+  {
+   "title": "FIIs withdraw over Rs 10,000 crore each from 6 sectors in CY26; power, oil and auto among them",
+   "at": "2026-12-23T09:09:56.145889+00:00"
+  },
+  {
+   "title": "Growth or capital protection? Where should mutual fund investors focus amid inflation, rates, trade deals and 2027 polls",
+   "at": "2026-12-23T09:09:56.145891+00:00"
+  },
+  {
+   "title": "Defence Mutual Funds returns comparison: HDFC Defence Fund vs Motilal Oswal Nifty India Defence and more - Check winner",
+   "at": "2026-12-23T09:09:56.145892+00:00"
+  },
+  {
+   "title": "Indian Bank restores internet banking",
+   "at": "2026-12-23T09:09:56.145893+00:00"
+  },
+  {
+   "title": "Franklin Templeton debt fund case: SAT sets aside SEBI's ₹512 crore refund order, reduces penalty",
+   "at": "2026-12-23T09:09:56.145895+00:00"
+  },
+  {
+   "title": "Gold, silver prices rise on MCX after sharp fall: Can the recovery sustain",
+   "at": "2026-12-23T09:09:56.145896+00:00"
+  },
+  {
+   "title": "Indian Bank restores internet banking after security maintenance; here's what happened",
+   "at": "2026-12-23T09:09:56.145915+00:00"
+  },
+  {
+   "title": "Textile PLI Scheme Gets Just Two Applications In Round 4 Despite Relaxed Rules",
+   "at": "2026-12-23T09:09:56.145916+00:00"
+  },
+  {
+   "title": "Swara Baby Products Share Price Pops 10% As Q2 Profit Jumps 31% QoQ",
+   "at": "2026-12-23T09:09:56.145917+00:00"
+  },
+  {
+   "title": "Budget 2027: Holding Gold Or Silver ETFs? How One Customs Duty Change Could Move Your Returns Overnight",
+   "at": "2026-12-23T09:09:56.145918+00:00"
+  },
+  {
+   "title": "Hubtown Shares Tank 20%, Company Denies ED Raids And Search Reports",
+   "at": "2026-12-23T09:09:56.145919+00:00"
+  },
+  {
+   "title": "Breathtaking View: Vande Bharat Express Glides Through Snow-Covered Tracks In Anantnag, Kashmir | Videos",
+   "at": "2026-12-23T09:09:56.145920+00:00"
+  },
+  {
+   "title": "How AI Cyberattack Fears Led To Xerox's 70% Rally In Just Two Days",
+   "at": "2026-12-23T09:09:56.145921+00:00"
+  },
+  {
+   "title": "Budget 2027: What AI, GCCs And Data Centres Want From The FM",
+   "at": "2026-12-23T09:09:56.145922+00:00"
+  },
+  {
+   "title": "Stock Market Today Live: Nifty 50 Near 25,460, Sensex Recovers 556 Points From Day's Low",
+   "at": "2026-12-23T09:09:56.145923+00:00"
+  },
+  {
+   "title": "Who Is Tarun Chhabra? Ex-Nokia India Head Appointed BSNL Chairman",
+   "at": "2026-12-23T09:09:56.145925+00:00"
+  },
+  {
+   "title": "Gold Rate Today In Bhubaneswar, December 23: Check 24K, 22K And 18K Gold Prices In Odisha Cities",
+   "at": "2026-12-23T09:09:56.145926+00:00"
+  },
+  {
+   "title": "Suzlon Energy shares rebound from 52-week low, but down 40% in 2026 | Should you buy the dip or wait for turnaround?",
+   "at": "2026-12-23T09:09:56.145927+00:00"
+  },
+  {
+   "title": "Indian Oil dividend 2026: Good news for IOC shareholders! PSU stock declares ₹3/share payout | Check record date",
+   "at": "2026-12-23T09:09:56.145928+00:00"
+  },
+  {
+   "title": "Bank of Maharashtra shares recover 6% after cyber-attack scare. Can the PSU bank stock extend its 6-year winning streak?",
+   "at": "2026-12-23T09:09:56.145930+00:00"
+  },
+  {
+   "title": "Dividend stock alert! Last chance to buy shares for cash reward! Check record date, dividend amount, yield and history",
+   "at": "2026-12-23T09:09:56.145932+00:00"
+  },
+  {
+   "title": "Waaree Energies: What’s ailing the stock besides the dimming solar subsidy scheme?",
+   "at": "2026-12-23T09:09:56.145933+00:00"
+  },
+  {
+   "title": "Stock to buy: Down 11% in 3 months, AU Small Finance Bank is Jefferies' preferred midcap banking pick, sees 32% upside",
+   "at": "2026-12-23T09:09:56.145934+00:00"
+  },
+  {
+   "title": "IT stocks weigh on Sensex, Nifty; Rupee nears 93",
+   "at": "2026-12-23T09:09:56.145935+00:00"
+  },
+  {
+   "title": "SEBI eyes mid-2027 for completing corporate bond tokenisation pilot",
+   "at": "2026-12-23T09:09:56.145936+00:00"
+  },
+  {
+   "title": "Today’s Gold Rate in India: Gold prices up in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur",
+   "at": "2026-12-23T09:09:56.145937+00:00"
+  },
+  {
+   "title": "Today’s Gold Rate in India: Gold prices up in Delhi, Mumbai, Kolkata, Chennai, Bengaluru",
+   "at": "2026-12-23T09:09:56.145939+00:00"
+  },
+  {
+   "title": "UPI MDR rollout date: Finance Ministry updates Rajya Sabha on proposed merchant charges – here's what to know",
+   "at": "2026-12-23T09:09:56.145940+00:00"
+  },
+  {
+   "title": "Indian Bank restores netbanking services",
+   "at": "2026-12-23T09:09:56.145941+00:00"
+  },
+  {
+   "title": "India court sets aside order for Franklin Templeton to refund ₹500 crore to investors",
+   "at": "2026-12-23T09:09:56.145942+00:00"
+  },
+  {
+   "title": "CDSL crosses 20 crore demat accounts; India's total nears 25 crore milestone",
+   "at": "2026-12-23T09:09:56.145943+00:00"
+  },
+  {
+   "title": "Stock Market Holidays 2027: NSE, BSE Release Full List, Markets Shut On 10 Weekdays",
+   "at": "2026-12-23T09:09:56.145945+00:00"
+  },
+  {
+   "title": "Muthoot, Manappuram, IIFL Finance: Gold loan shares rally post yesterday's dip post FM Sitharaman's gold auction remarks",
+   "at": "2026-12-23T09:09:56.145945+00:00"
   }
  ],
  "edition": {
   "day": "2026-12-23",
-  "read": 108
+  "read": 146
  }
 }

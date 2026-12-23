@@ -1,107 +1,6 @@
 {
   "runs": [
     {
-      "run_id": "2026-11-02T13:52:26.296381+05:30",
-      "status": "ok",
-      "posts_published": 5,
-      "policy_published": 1,
-      "items_seen": 25,
-      "items_evaluated": 5,
-      "items_skipped": 10,
-      "views_filtered": 5,
-      "more_reads": 5,
-      "learn_links_matched": 0,
-      "policy_seen": 9,
-      "policy_evaluated": 4,
-      "policy_skipped": 3,
-      "items_detail": [
-        {
-          "title": "Dixon Technologies revenue jumps 47%, but margins face pressure",
-          "score": 5,
-          "gate": "Impact post",
-          "content_type": "news",
-          "persona": "long_term_investor",
-          "category": "performance",
-          "actionability": 1,
-          "behavioral_risk": "medium"
-        },
-        {
-          "title": "SEBI proposes removing LTCG tax for foreign investors",
-          "score": 9,
-          "gate": "Impact post + Premium + Blog",
-          "content_type": "regulatory_draft",
-          "persona": "mutual_fund_investor",
-          "category": "regulatory",
-          "actionability": 2,
-          "behavioral_risk": "low"
-        },
-        {
-          "title": "Falling crude oil prices boost Indian bond market sentiment",
-          "score": 5,
-          "gate": "Impact post",
-          "content_type": "news",
-          "persona": "fixed_income_investor",
-          "category": "macro",
-          "actionability": 1,
-          "behavioral_risk": "low"
-        },
-        {
-          "title": "Reliance Industries surges 7.5% following strong Q2 earnings report",
-          "score": 6,
-          "gate": "Impact post",
-          "content_type": "news",
-          "persona": "long_term_investor",
-          "category": "performance",
-          "actionability": 1,
-          "behavioral_risk": "medium"
-        },
-        {
-          "title": "Vedant Poly Fabs SME IPO opens today with 16% GMP",
-          "score": 5,
-          "gate": "Impact post",
-          "content_type": "news",
-          "persona": "new_investor",
-          "category": "product",
-          "actionability": 1,
-          "behavioral_risk": "medium"
-        }
-      ],
-      "policy_detail": [
-        {
-          "title": "Air Force schools adopt digital safety program for students",
-          "score": 2,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Defence",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        },
-        {
-          "title": "DPIIT implements Special Campaign 4.0 for institutionalizing cleanliness and reducing pendency",
-          "score": 2,
-          "gate": "Skip entirely",
-          "ministry": "DPIIT",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        },
-        {
-          "title": "Ministry of Defence signs contract for 8 Next Generation Offshore Patrol Vessels for Indian Navy",
-          "score": 7,
-          "gate": "Policy Desk",
-          "ministry": "Ministry of Defence",
-          "horizon": "Structural (3-5Y+)",
-          "material": false
-        },
-        {
-          "title": "Report on production and dispatch growth from captive and commercial coal mines",
-          "score": 4,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Coal",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        }
-      ]
-    },
-    {
       "run_id": "2026-11-02T17:11:30.507428+05:30",
       "status": "gemini_failed",
       "posts_published": 0,
@@ -29175,6 +29074,129 @@
         "call gemini-3.1-flash-lite": 6
       },
       "desk_notes": 7
+    },
+    {
+      "run_id": "2026-12-23T14:42:47.741741+05:30",
+      "status": "gemini_partial",
+      "posts_published": 6,
+      "policy_published": 4,
+      "items_seen": 34,
+      "items_evaluated": 6,
+      "items_skipped": 20,
+      "views_filtered": 8,
+      "learn_links_matched": 0,
+      "policy_seen": 13,
+      "policy_evaluated": 4,
+      "policy_skipped": 0,
+      "repeats_dropped": 5,
+      "items_detail": [
+        {
+          "title": "No new charges for your UPI payments for now",
+          "score": 9,
+          "gate": "Impact post + Premium + Blog",
+          "content_type": "news",
+          "persona": "new_investor",
+          "category": "regulatory",
+          "actionability": 1,
+          "behavioral_risk": "medium"
+        },
+        {
+          "title": "Indian Bank restores online banking services",
+          "score": 8,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "retail_borrower",
+          "category": "product",
+          "actionability": 1,
+          "behavioral_risk": "medium"
+        },
+        {
+          "title": "Court sets aside refund order for Franklin Templeton",
+          "score": 8,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "mutual_fund_investor",
+          "category": "regulatory",
+          "actionability": 1,
+          "behavioral_risk": "low"
+        },
+        {
+          "title": "Over 20 crore demat accounts opened in India",
+          "score": 6,
+          "gate": "Impact post",
+          "content_type": "news",
+          "persona": "new_investor",
+          "category": "behavioral",
+          "actionability": 0,
+          "behavioral_risk": null
+        },
+        {
+          "title": "Stock market holidays for 2027 announced",
+          "score": 6,
+          "gate": "Impact post",
+          "content_type": "news",
+          "persona": "active_trader",
+          "category": "regulatory",
+          "actionability": 1,
+          "behavioral_risk": "low"
+        },
+        {
+          "title": "Government asks lenders to give time before auctioning gold",
+          "score": 9,
+          "gate": "Impact post + Premium + Blog",
+          "content_type": "news",
+          "persona": "retail_borrower",
+          "category": null,
+          "actionability": 1,
+          "behavioral_risk": "medium"
+        }
+      ],
+      "policy_detail": [
+        {
+          "title": "New labour codes implementation discussed for construction workers and contractors",
+          "score": 6,
+          "gate": "Policy Desk",
+          "ministry": "Ministry of Labour and Employment",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "New governance rules for NBFCs to strengthen internal control and compliance functions",
+          "score": 7,
+          "gate": "Policy Desk",
+          "ministry": "Reserve Bank of India",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "New governance and control function rules for Rural Co-operative Banks",
+          "score": 7,
+          "gate": "Policy Desk",
+          "ministry": "Reserve Bank of India",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "Updated governance and control function requirements for Urban Co-operative Banks",
+          "score": 7,
+          "gate": "Policy Desk",
+          "ministry": "Reserve Bank of India",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        }
+      ],
+      "queued_news": 0,
+      "queued_policy": 9,
+      "ai": {
+        "call gemini-3.5-flash-lite": 9,
+        "503 gemini-3.5-flash-lite": 4,
+        "call gemini-3.1-flash-lite": 15,
+        "timeout gemini-3.1-flash-lite": 1,
+        "bad_reply gemini-3.1-flash-lite": 6,
+        "bad_reply gemini-3.5-flash-lite": 4,
+        "gave_up policy": 1
+      },
+      "desk_notes": 12
     }
   ]
 }
