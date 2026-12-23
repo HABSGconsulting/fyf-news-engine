@@ -22,10 +22,10 @@ from src.git.publisher import publish_files
 from src.logs.run_log import write_run_log
 from src.ai.schema import ImpactPost
 from src.learn.matcher import get_learn_links
-from config.settings import (NEWS_MAX_ITEMS_PER_CALL, POLICY_MAX_ITEMS_PER_RUN,
-                             MAX_IMPACT_POSTS_PER_DAY, MAX_IMPACT_POSTS_PER_RUN, MUST_PUBLISH_SCORE)
+from config.settings import NEWS_MAX_ITEMS_PER_CALL, NEWS_MAX_ITEMS_PER_RUN, POLICY_MAX_ITEMS_PER_RUN
 
 IST = timezone(timedelta(hours=5, minutes=30))
+_recent: list = []          # headlines already dealt with, shown to the scorer
 
 
 def _normalise_source_url(url: str) -> str:
@@ -74,13 +74,14 @@ def _enrich_learn_links(qualifying: list) -> int:
     return matched
 
 
-def _room(qualifying: list, score_map: dict, published_today: int) -> tuple:
-    """(to write now, left out). The strongest stories first, within the day's and run's limits."""
-    score = lambda item: score_map[item["_pass1_index"]].editorial_impact_score
-    room = max(0, min(MAX_IMPACT_POSTS_PER_RUN, MAX_IMPACT_POSTS_PER_DAY - published_today))
-    ranked = sorted(qualifying, key=score, reverse=True)
-    chosen = [item for n, item in enumerate(ranked) if n < room or score(item) >= MUST_PUBLISH_SCORE]
-    return chosen, [item for item in ranked if item not in chosen]
+def _score(news: list) -> dict:
+    """Every headline of the run, scored in calls of NEWS_MAX_ITEMS_PER_CALL."""
+    scores = {}
+    for start in range(0, len(news), NEWS_MAX_ITEMS_PER_CALL):
+        reply = run_score_pass(news[start:start + NEWS_MAX_ITEMS_PER_CALL], _recent)
+        for s in (reply.scores if reply else []):
+            scores[start + s.index] = s
+    return scores
 
 
 def _story_id(files: dict) -> str:
@@ -112,20 +113,18 @@ def main(dry_run: bool = False) -> None:
     # How many headlines were read today, shown to readers next to how many were kept
     today = run_dt.strftime("%Y-%m-%d")
     read_before = state["edition"].get("read", 0) if state["edition"].get("day") == today else 0
-    published_today = state["edition"].get("published", 0) if state["edition"].get("day") == today else 0
-    state["edition"] = {"day": today, "read": read_before + len(fresh_news) + len(repeats),
-                        "published": published_today}
+    state["edition"] = {"day": today, "read": read_before + len(fresh_news) + len(repeats)}
     policy = pending.merge(state["policy"], filter_seen(raw_policy))
     print(f"      {len(news)} news ({waiting[0]} queued, {len(repeats)} repeats dropped), "
           f"{len(policy)} policy ({waiting[1]} queued)")
 
-    news, news_later = news[:NEWS_MAX_ITEMS_PER_CALL], news[NEWS_MAX_ITEMS_PER_CALL:]
+    news, news_later = news[:NEWS_MAX_ITEMS_PER_RUN], news[NEWS_MAX_ITEMS_PER_RUN:]
     policy, policy_later = policy[:POLICY_MAX_ITEMS_PER_RUN], policy[POLICY_MAX_ITEMS_PER_RUN:]
 
     log = {
         "status": "ok", "posts_published": 0, "policy_published": 0,
         "items_seen": len(news), "items_evaluated": 0, "items_skipped": 0, "views_filtered": 0,
-        "left_out": 0, "learn_links_matched": 0, "policy_seen": len(policy),
+        "learn_links_matched": 0, "policy_seen": len(policy),
         "policy_evaluated": 0, "policy_skipped": 0, "repeats_dropped": len(repeats),
         "items_detail": [], "policy_detail": [],
     }
@@ -144,8 +143,8 @@ def main(dry_run: bool = False) -> None:
         for i, item in enumerate(news):
             item["_pass1_index"] = i
         print("[3/5] Scoring news...")
-        scores = run_score_pass(news, state["recent_titles"])
-        score_map = {s.index: s for s in scores.scores} if scores else {}
+        _recent[:] = state["recent_titles"]
+        score_map = _score(news)
 
         qualifying, finished, unscored = [], [], []
         for i, item in enumerate(news):
@@ -162,11 +161,7 @@ def main(dry_run: bool = False) -> None:
             else:
                 qualifying.append(item)
 
-        qualifying, left_out = _room(qualifying, score_map, published_today)
-        finished += left_out
-        log["left_out"] = len(left_out)
         posts, written, unwritten = run_content_pass(qualifying, score_map) if qualifying else ([], [], [])
-        state["edition"]["published"] += len(posts)
         done_hashes += mark_seen(finished + written)
         pending.remember(state, finished + written)
         news_queue += pending.to_queue(unscored + unwritten, attempted=True)
@@ -254,7 +249,7 @@ def main(dry_run: bool = False) -> None:
         write_run_log(log)
 
     print(f"\n=== Done. {log['posts_published']} news posts, {log['policy_published']} policy cards, "
-          f"{log['left_out']} left out, {len(news_queue) + len(policy_queue)} queued. "
+          f"{len(news_queue) + len(policy_queue)} queued. "
           f"Status: {log['status']} ===")
 
 

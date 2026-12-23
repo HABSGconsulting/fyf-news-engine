@@ -214,7 +214,7 @@ class ImpactPost(BaseModel):
     @field_validator("topic", mode="before")
     @classmethod
     def coerce_topic(cls, v):
-        return v if v in ("loans", "savings", "tax", "investing", "rules") else ""
+        return v if v in ("loans", "savings", "tax", "investing", "ipo", "policy", "rules") else ""
 
     # --- Pass 2 content fields ---
     sentiment:          Optional[Sentiment]     = Field(default=None)

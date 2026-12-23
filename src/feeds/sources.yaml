@@ -41,6 +41,36 @@ sources:
     feed_type: news
     tags: [mutual_funds]
 
+  - name: Economic Times IPOs
+    url: https://economictimes.indiatimes.com/markets/ipos/fpos/rssfeeds/2146842.cms
+    priority: high
+    feed_type: news
+    tags: [ipo]
+
+  - name: CNBC-TV18 Personal Finance
+    url: https://www.cnbctv18.com/commonfeeds/v1/cne/rss/personal-finance.xml
+    priority: high
+    feed_type: news
+    tags: [personal_finance, tax]
+
+  - name: NDTV Profit
+    url: https://feeds.feedburner.com/ndtvprofit-latest
+    priority: high
+    feed_type: news
+    tags: [markets, economy]
+
+  - name: Mint Markets
+    url: https://www.livemint.com/rss/markets
+    priority: high
+    feed_type: news
+    tags: [markets, ipo]
+
+  - name: BusinessLine Markets
+    url: https://www.thehindubusinessline.com/markets/feeder/default.rss
+    priority: high
+    feed_type: news
+    tags: [markets, ipo]
+
   # -----------------------------------------------------------------------
   # REGULATORY / POLICY FEEDS  (feed_type: policy)
   # These use PolicyCard schema. Freshness: 7-day bootstrap, then 24h.

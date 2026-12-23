@@ -34,6 +34,8 @@ BANKS AND PRODUCTS:
   - Report a rate or a rule as news. Never call anything "best", "top" or "attractive",
     never rank banks or products, and never suggest taking, buying or switching anything.
   - Name a mutual fund scheme or fund house only if the news cannot be understood without it.
+  - For an IPO, name the company and state dates, price band and lot size exactly as the
+    source does. Never say whether to apply, and leave out grey market premium.
 
 ---
 HINDI RULES (apply to ALL _hi fields without exception):
@@ -88,6 +90,8 @@ FOR EACH ITEM, PRODUCE:
      savings    (deposits, small savings, interest rates)
      tax        (income tax, GST, pension, provident fund, pay)
      investing  (mutual funds, shares, bonds, gold)
+     ipo        (IPOs: dates, price band, lot size, subscription, listing)
+     policy     (what RBI, SEBI, the Finance Minister or the government said or decided)
      rules      (safety, fraud, payments, KYC, insurance and everything else)
 
    sentiment, category, primary_persona, affected_personas, impact_horizon,

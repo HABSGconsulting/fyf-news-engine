@@ -122,8 +122,8 @@ def test_unknown_labels_and_invented_figures(run):
 
 
 def test_overflow_is_queued_not_dropped(run):
-    log, _, _ = run([item(n) for n in range(30)])
-    assert log["items_seen"] == 25 and log["queued_news"] == 5
+    log, _, _ = run([item(n) for n in range(70)])
+    assert log["items_seen"] == 60 and log["queued_news"] == 10
 
 
 def test_same_story_from_two_feeds_is_published_once(run):
@@ -151,12 +151,9 @@ def test_headlines_read_today_are_counted_and_published(run):
     assert json.loads(files[path])["read"] == 3
 
 
-def test_only_the_strongest_fit_the_day(run):
-    log, files, _ = run([item(n) for n in range(5)])
-    assert log["posts_published"] == 3 and log["left_out"] == 2 and log["queued_news"] == 0
-    for _ in range(3):
-        log, _, _ = run([item(n) for n in range(100 + 10 * _, 105 + 10 * _)])
-    assert log["posts_published"] == 1          # ten a day
+def test_every_good_story_is_published(run):
+    log, _, _ = run([item(n) for n in range(40)])
+    assert log["posts_published"] == 40 and log["queued_news"] == 0
 
 
 def test_a_marked_repeat_and_a_score_of_five_are_left_out(run, monkeypatch):

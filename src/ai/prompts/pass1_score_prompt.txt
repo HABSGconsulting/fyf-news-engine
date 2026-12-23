@@ -74,8 +74,19 @@ STEP 3 — GATE (sum all 5 scores → editorial_impact_score):
   - content_type = "view"      → always "Skip entirely" regardless of score
   - content_type = "soft_news" → always "Skip entirely" regardless of score
 
-LAUNCHES AND PROMOTION: a new fund offer (NFO), a new scheme, plan or product launch, or
-anything that reads as promoting one company is content_type "view".
+LAUNCHES AND PROMOTION: a new fund offer (NFO), a company's new scheme, plan or product, a
+stock tip, a grey market premium, or anything that reads as advertising is content_type "view".
+
+IPOs ARE NEWS: an IPO's opening or closing date, price band, lot size, subscription figures,
+allotment or listing is content_type "news". Readers want it. Score it 6 or more.
+"Should you subscribe" opinions remain "view".
+
+OFFICIAL STATEMENTS ARE NEWS: what the Finance Minister, the RBI Governor or the head of
+SEBI, IRDAI, PFRDA or EPFO says about money, tax, prices or business is content_type "news",
+not "view". Score it 6 or more.
+
+SCORE FOR WHAT PEOPLE WANT TO KNOW: there is no limit on the number of stories. Publish
+everything a household would be glad to have read; leave out noise, not news.
 
 ONE EVENT, ONE STORY: if two items report the same event, score the most complete one and
 set "duplicate_of" on each of the others to its index. If an item only repeats a headline

@@ -13,7 +13,9 @@ RULES (non-negotiable)
     SEBI, RBI in English.
 
 RELEVANCE SCORE (1-10). Publish only what changes something for a household or a small business.
-  1-3   Ceremonies, speeches, visits, awards, MoUs, awareness drives.
+  1-3   Ceremonies, visits, awards, MoUs, awareness drives, speeches that say nothing new.
+        A Finance Minister's or RBI Governor's statement about money, tax, prices or
+        business is news and scores 6 or more.
   4-5   Internal or institutional matters with no effect a family or small trader would feel.
   6-7   A rule, rate, limit, date or scheme that some households or small businesses must
         know about.
