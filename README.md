@@ -81,3 +81,12 @@ python -m src.main --dry-run
 1. Read [`CONTRIBUTING.md`](./CONTRIBUTING.md) — especially the schema atomicity rule
 2. Run `python -c "import src.main"` after every change to `schema.py`
 3. Use a feature branch for any change to `schema.py`, `gemini_client.py`, `main.py`, or compilers
+
+## Resilience (December 2026)
+
+- **Models:** listed in `config/models.yaml`. A 503, 429 or retired model moves straight to the next entry.
+- **Keys:** `GEMINI_API_KEY` to `GEMINI_API_KEY_4`. Extra keys add quota only if they belong to other Google projects.
+- **Nothing is lost:** unprocessed items wait in `data/pending.json` and go first on the next run.
+- **Health:** each entry in `data/run_log.json` has an `ai` block counting calls and errors by model.
+- **Tests:** `python -m pytest tests` runs the whole pipeline against a fake Gemini.
+- **Dry run:** `python -m src.main --dry-run` writes to `output/` and publishes nothing.

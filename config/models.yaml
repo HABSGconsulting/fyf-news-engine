@@ -1,0 +1,18 @@
+# Which Gemini models to try, in order. When Google retires a model, edit this file only.
+# On 503 / 429 / "not found" the router moves to the next entry at once; it waits only
+# after every model and key in the list has failed.
+#
+# Free-tier limits (Google AI Studio, December 2026):
+#   gemini-3.5-flash-lite  15 a minute, 500 a day
+#   gemini-3.1-flash-lite  15 a minute, 500 a day  (earliest shutdown 7 May 2027)
+#   gemini-3.8-flash        5 a minute,  20 a day  (to try it for policy, add it first
+#                                                   under "policy" after one test call)
+chains:
+  score:   [gemini-3.5-flash-lite, gemini-3.1-flash-lite]
+  content: [gemini-3.5-flash-lite, gemini-3.1-flash-lite]
+  policy:  [gemini-3.5-flash-lite, gemini-3.1-flash-lite]
+
+rounds: 3                  # full passes through the list before giving up
+round_waits_sec: [20, 60]  # pause before round 2 and round 3
+request_timeout_sec: 90
+run_budget_sec: 840        # stop retrying after this; unfinished items are queued

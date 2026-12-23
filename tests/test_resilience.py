@@ -1,0 +1,123 @@
+"""Runs the whole pipeline with a fake Gemini. No network, no keys.  python -m pytest tests"""
+import json
+import os
+import shutil
+
+import pytest
+import yaml
+
+from src import main as pipeline
+from src.ai import gemini_client
+from src.ai.router import Router
+from src.feeds import article
+from src.store import pending
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+CONFIG = {"chains": {"score": ["a", "b"], "content": ["a", "b"], "policy": ["a", "b"]},
+          "rounds": 2, "round_waits_sec": [1], "run_budget_sec": 999}
+
+
+def score_row(i):
+    row = {"index": i, "content_type": "news", "editorial_impact_score": 7, "gate_action": "Impact post + Premium"}
+    for name, value in [("reach", 2), ("immediacy", 2), ("materiality", 2), ("surprise", 0), ("actionability", 1)]:
+        row |= {f"{name}_score": value, f"{name}_reasoning": "x"}
+    return row
+
+
+def content_row(i, **extra):
+    text = {"headline": f"Story number {i} headline", "who_affected": "You.", "what_changes": "Rate is 7.5% now.",
+            "action_to_consider": "Read it.", "what_happened": "Something happened.", "key_points": ["From 1 May."],
+            "key_figures": [{"value": "7.5%", "label": "rate"}, {"value": "99%", "label": "invented"}]}
+    return {"item_number": i, "content_en": text, "content_hi": dict(text), "sentiment": "positive",
+            "category": "product", "primary_persona": "new_investor", "impact_horizon": "short_term",
+            "event_series": "SOMETHING_NEW", **extra}
+
+
+def policy_row(i):
+    return {"item_number": i, "ministry": "SEBI", "decision_type": "Circular", "headline": f"Decision {i}",
+            "relevance_score": 2, "horizon": "Immediate"}
+
+
+def fake(down=()):
+    def call(key, model, system, user, timeout):
+        if model in down:
+            raise RuntimeError("503 UNAVAILABLE")
+        count = user.count("[ITEM ")
+        if "Release text" in user:
+            return json.dumps({"evaluated_items": [policy_row(i) for i in range(count)]})
+        if "pre-scored" in user:
+            return json.dumps({"evaluated_items": [content_row(i) for i in range(count)]})
+        return json.dumps({"scores": [score_row(i) for i in range(count)]})
+    return call
+
+
+def item(n, kind="news"):
+    return {"title": f"Unique headline {n} about topic{n} and subject{n} matter{n}", "url": f"https://x.test/{n}",
+            "summary": "The rate is 7.5% from 1 May.", "source": "Test", "feed_type": kind}
+
+
+@pytest.fixture
+def run(tmp_path, monkeypatch):
+    shutil.copytree(os.path.join(ROOT, "src", "ai", "prompts"), tmp_path / "src" / "ai" / "prompts")
+    monkeypatch.chdir(tmp_path)
+    published, seen = {}, set()
+    monkeypatch.setattr(article.requests, "get", lambda *a, **k: (_ for _ in ()).throw(OSError("offline")))
+    monkeypatch.setattr(pipeline, "filter_seen", lambda items: [i for i in items if i["url"] not in seen])
+    monkeypatch.setattr(pipeline, "mark_seen", lambda items: [i["url"] for i in items])
+    monkeypatch.setattr(pipeline, "write_seen_hashes", lambda hashes: seen.update(hashes))
+    monkeypatch.setattr(pipeline, "publish_files", lambda files, label: published.update(files))
+    monkeypatch.setattr(pipeline, "get_learn_links", lambda *a: [])
+    monkeypatch.setattr(Router, "check_models", lambda self: [])
+
+    def go(news, policy=(), down=()):
+        published.clear()
+        router = Router(config=CONFIG, keys=["k1"], call=fake(down), sleep=lambda s: None)
+        monkeypatch.setattr(gemini_client, "_router", router)
+        monkeypatch.setattr(pipeline, "fetch_all_feeds", lambda: ([dict(i) for i in news], [dict(i) for i in policy]))
+        pipeline.main()
+        with open("data/run_log.json") as f:
+            return json.load(f)["runs"][-1], dict(published), router
+
+    return go
+
+
+def posts(files):
+    return [v for k, v in files.items() if k.startswith("content/news") and "_index" not in k]
+
+
+def front(text):
+    return yaml.safe_load(text.split("---")[1])
+
+
+def test_busy_first_model_falls_over_without_waiting(run):
+    log, files, router = run([item(1), item(2)], down={"a"})
+    assert log["posts_published"] == 2 and log["status"] == "ok"
+    assert router.stats["503 a"] == 1          # tried once, then used last
+
+
+def test_total_outage_queues_and_next_run_publishes(run):
+    log, files, _ = run([item(1), item(2)], [item(9, "policy")], down={"a", "b"})
+    assert log["status"] == "gemini_failed" and not files
+    assert log["queued_news"] == 2 and log["queued_policy"] == 1
+    log, files, _ = run([], [])                # the feed no longer has them
+    assert log["posts_published"] == 2 and log["queued_news"] == 0 and log["policy_evaluated"] == 1
+
+
+def test_unknown_labels_and_invented_figures(run):
+    log, files, _ = run([item(1)])
+    meta = front(posts(files)[0])
+    assert meta["primary_persona"] == "new_investor"          # what the site filters on
+    assert [f["value"] for f in meta["key_figures_en"]] == ["7.5%"]
+    assert meta["key_points_en"] == ["From 1 May."] and meta["what_happened_en"]
+
+
+def test_overflow_is_queued_not_dropped(run):
+    log, _, _ = run([item(n) for n in range(30)])
+    assert log["items_seen"] == 25 and log["queued_news"] == 5
+
+
+def test_same_story_from_two_feeds_is_published_once(run):
+    twin = item(1) | {"url": "https://y.test/1"}
+    log, files, _ = run([item(1), twin])
+    assert len(posts(files)) == 1 and log["repeats_dropped"] == 1
+    assert not pending.same_story("RBI raises repo rate by 25 basis points", "RBI raises repo rate by 50 basis points")

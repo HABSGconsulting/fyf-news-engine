@@ -115,11 +115,37 @@ class ScoreOutput(BaseModel):
 # Pass 2 — Full content (only for qualifying items)
 # ---------------------------------------------------------------------------
 
+class Figure(BaseModel):
+    """One number the reader should not miss, e.g. value "7.80%", label "top FD rate"."""
+    value: str
+    label: str
+
+
+def _clean_points(v) -> list:
+    return [str(p).strip() for p in v if isinstance(p, str) and p.strip()][:5] if isinstance(v, list) else []
+
+
+def _clean_figures(v) -> list:
+    if not isinstance(v, list):
+        return []
+    return [f for f in v if isinstance(f, (dict, Figure))
+            and (isinstance(f, Figure) or (str(f.get("value") or "").strip() and str(f.get("label") or "").strip()))][:3]
+
+
 class ImpactContent(BaseModel):
     headline:           str
     who_affected:       str
     what_changes:       str
     action_to_consider: str
+    # The full story. Optional, so a reply without them is still publishable.
+    what_happened:      str = ""
+    why_it_matters:     str = ""
+    key_points:         list[str] = Field(default_factory=list)
+    key_figures:        list[Figure] = Field(default_factory=list)
+
+    _points = field_validator("key_points", mode="before")(lambda cls, v: _clean_points(v))
+    _figures = field_validator("key_figures", mode="before")(lambda cls, v: _clean_figures(v))
+    _texts = field_validator("what_happened", "why_it_matters", mode="before")(lambda cls, v: v if isinstance(v, str) else "")
 
 
 class LearnLink(BaseModel):
@@ -247,7 +273,18 @@ class ImpactPost(BaseModel):
     @field_validator("affected_personas", mode="before")
     @classmethod
     def coerce_affected_personas(cls, v):
-        return v if isinstance(v, list) else []
+        valid = {p.value for p in Persona}
+        return [p for p in v if p in valid] if isinstance(v, list) else []
+
+    # An unexpected label must never cost us the story: blank it instead.
+    @field_validator("event_series", "sentiment", "category", "primary_persona",
+                     "impact_horizon", "behavioral_risk", mode="before")
+    @classmethod
+    def coerce_unknown_labels(cls, v, info):
+        enum = {"event_series": EventSeries, "sentiment": Sentiment, "category": Category,
+                "primary_persona": Persona, "impact_horizon": ImpactHorizon,
+                "behavioral_risk": BehavioralRisk}[info.field_name]
+        return v if v in {e.value for e in enum} else None
 
     @field_validator("shareable", mode="before")
     @classmethod
@@ -314,10 +351,14 @@ class ImpactPost(BaseModel):
         cat     = self.category.value
         horizon = self.impact_horizon.value
         if (horizon, cat) in _HARD_BLOCKS:
-            raise ValueError(
-                f"Logical mismatch: category '{cat}' cannot have impact_horizon '{horizon}'. "
-                "Review both fields and correct the less certain one."
-            )
+            # Correct the horizon rather than reject the story
+            fixed = "short_term" if horizon == "immediate" else "medium_term"
+            self.validation_warnings.append({
+                "field": "impact_horizon", "category": cat, "horizon": horizon,
+                "flag": "horizon_corrected", "note": f"changed to {fixed}",
+            })
+            self.impact_horizon = ImpactHorizon(fixed)
+            return self
         flag_note = _SOFT_FLAGS.get((horizon, cat))
         if flag_note:
             self.validation_warnings.append({
@@ -382,6 +423,13 @@ class PolicyCard(BaseModel):
     sentiment: str = Field(default="neutral")
     source_url: str = Field(default="")
     gate_action: str = Field(default="")
+    key_points: List[str] = Field(default_factory=list)
+    key_points_hi: List[str] = Field(default_factory=list)
+    key_figures: List[Figure] = Field(default_factory=list)
+    key_figures_hi: List[Figure] = Field(default_factory=list)
+
+    _points = field_validator("key_points", "key_points_hi", mode="before")(lambda cls, v: _clean_points(v))
+    _figures = field_validator("key_figures", "key_figures_hi", mode="before")(lambda cls, v: _clean_figures(v))
 
     @field_validator("personas_affected", "sectors_affected", mode="before")
     @classmethod

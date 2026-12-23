@@ -1,140 +1,122 @@
 """Fetch and normalize RSS feed items.
 
 Freshness rules:
-  feed_type: news   -> (now - last_run_time) + 30 min buffer
-                       Falls back to 2.5h if last_run.txt is missing or unreadable.
-  feed_type: policy -> 7-day window on first run (no .flag file),
-                       24-hour window on all subsequent runs.
+  news   -> since the last run plus 30 minutes, and never less than 6 hours
+            (some publishers post items late; seen items are filtered out by KV)
+  policy -> last 72 hours (several government feeds give a date without a time)
 
-Bootstrap detection: if data/policy_bootstrapped.flag does not exist,
-this is the first policy run. After processing, main.py writes the flag.
+Items with no readable date count as new; KV remembers them for 30 days.
 """
-import feedparser
+import html
 import os
+import re
 from datetime import datetime, timezone, timedelta
-import yaml
 
-_BOOTSTRAP_FLAG       = "data/policy_bootstrapped.flag"
-_LAST_RUN_PATH        = "data/last_run.txt"
-_BOOTSTRAP_WINDOW_DAYS    = 7
-_STEADYSTATE_WINDOW_HOURS = 24
-_FALLBACK_NEWS_WINDOW_HRS = 2.5   # used when last_run.txt is absent
-_BUFFER_MINUTES           = 30    # always added on top of gap
+import feedparser
+import requests
+import yaml
+from dateutil import parser as date_parser
+
+IST = timezone(timedelta(hours=5, minutes=30))
+_LAST_RUN_PATH      = "data/last_run.txt"
+_POLICY_WINDOW_HRS  = 72
+_MIN_NEWS_WINDOW_HRS = 6
+_BUFFER_MINUTES     = 30
+_USER_AGENT         = "FYF-NewsEngine/1.0"
 
 
 def load_sources(sources_path: str = "src/feeds/sources.yaml") -> list[dict]:
-    with open(sources_path) as f:
+    with open(sources_path, encoding="utf-8") as f:
         return yaml.safe_load(f)["sources"]
 
 
-def is_policy_bootstrapped() -> bool:
-    return os.path.exists(_BOOTSTRAP_FLAG)
-
-
 def policy_freshness_cutoff() -> datetime:
-    now = datetime.now(timezone.utc)
-    if not is_policy_bootstrapped():
-        print(f"[FEED] Policy bootstrap mode: accepting items from last {_BOOTSTRAP_WINDOW_DAYS} days.")
-        return now - timedelta(days=_BOOTSTRAP_WINDOW_DAYS)
-    return now - timedelta(hours=_STEADYSTATE_WINDOW_HOURS)
+    return datetime.now(timezone.utc) - timedelta(hours=_POLICY_WINDOW_HRS)
 
 
 def news_freshness_cutoff() -> datetime:
-    """Cutoff = last run time - 30 min buffer.
-
-    Reads the ISO timestamp from the first line of data/last_run.txt.
-    Falls back to now - 2.5h if the file is missing or unparseable.
-    """
     now = datetime.now(timezone.utc)
-    fallback = now - timedelta(hours=_FALLBACK_NEWS_WINDOW_HRS)
+    cutoff = now - timedelta(hours=_MIN_NEWS_WINDOW_HRS)
+    if os.path.exists(_LAST_RUN_PATH):
+        try:
+            with open(_LAST_RUN_PATH) as f:
+                last = datetime.fromisoformat(f.readline().strip())
+            if last.tzinfo is None:
+                last = last.replace(tzinfo=timezone.utc)
+            cutoff = min(cutoff, last - timedelta(minutes=_BUFFER_MINUTES))
+        except Exception as e:
+            print(f"[FEED] Could not parse last_run.txt ({e})")
+    return cutoff
 
-    if not os.path.exists(_LAST_RUN_PATH):
-        print(f"[FEED] last_run.txt not found — using {_FALLBACK_NEWS_WINDOW_HRS}h fallback window.")
-        return fallback
 
-    try:
-        with open(_LAST_RUN_PATH) as f:
-            raw = f.readline().strip()
-        last_run_dt = datetime.fromisoformat(raw)
-        if last_run_dt.tzinfo is None:
-            last_run_dt = last_run_dt.replace(tzinfo=timezone.utc)
-        else:
-            last_run_dt = last_run_dt.astimezone(timezone.utc)
-
-        gap = now - last_run_dt
-        window = gap + timedelta(minutes=_BUFFER_MINUTES)
-        cutoff = now - window
-        gap_mins = int(gap.total_seconds() / 60)
-        window_mins = int(window.total_seconds() / 60)
-        print(f"[FEED] Last run was {gap_mins}m ago — news freshness window: {window_mins}m (gap + 30m buffer).")
-        return cutoff
-
-    except Exception as e:
-        print(f"[FEED] Could not parse last_run.txt ({e}) — using {_FALLBACK_NEWS_WINDOW_HRS}h fallback window.")
-        return fallback
+def clean_text(value: str) -> str:
+    return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", value or ""))).strip()
 
 
 def fetch_feed(source: dict) -> list[dict]:
     """Fetch one RSS feed and return normalized items."""
     url = source["url"]
     feed_type = source.get("feed_type", "news")
-
     try:
-        feed = feedparser.parse(url, request_headers={"User-Agent": "FYF-NewsEngine/1.0"})
+        response = requests.get(url, headers={"User-Agent": _USER_AGENT}, timeout=30)
+        response.raise_for_status()
+        feed = feedparser.parse(response.content)
+        if not feed.entries:
+            print(f"::warning::Feed returned no entries: {source['name']}")
+            return []
         cutoff = policy_freshness_cutoff() if feed_type == "policy" else news_freshness_cutoff()
+        exclude = [re.compile(p, re.I) for p in source.get("exclude_titles", [])]
 
         items = []
-        dropped = 0
         for entry in feed.entries:
+            title = clean_text(entry.get("title", ""))
+            if not title or any(p.search(title) for p in exclude):
+                continue
             published = _parse_date(entry)
-            if cutoff and published < cutoff:
-                dropped += 1
+            if published < cutoff:
                 continue
             items.append({
-                "title":     entry.get("title", "").strip(),
+                "title":     title,
                 "url":       entry.get("link", ""),
-                "summary":   entry.get("summary", entry.get("description", ""))[:500],
-                "source":    feed.feed.get("title", url),
+                "summary":   clean_text(entry.get("summary", entry.get("description", "")))[:500],
+                "body":      clean_text(entry.get("summary", entry.get("description", "")))[:3500],
+                "source":    source["name"],
                 "published": published,
                 "feed_type": feed_type,
             })
-
-        if dropped:
-            print(f"[FEED] {source['name']}: {dropped} stale {feed_type} items dropped (outside freshness window).")
         return items
 
     except Exception as e:
-        print(f"[WARN] Failed to fetch {url}: {e}")
+        print(f"::warning::Failed to fetch {source['name']}: {e}")
         return []
 
 
 def fetch_all_feeds(sources_path: str = "src/feeds/sources.yaml") -> tuple[list[dict], list[dict]]:
     """Fetch all sources and return (news_items, policy_items) separately."""
-    sources = load_sources(sources_path)
     news_items: list[dict] = []
     policy_items: list[dict] = []
-
-    for source in sources:
+    for source in load_sources(sources_path):
         items = fetch_feed(source)
         feed_type = source.get("feed_type", "news")
         print(f"[FEED] {source['name']} ({feed_type}): {len(items)} items")
-        if feed_type == "policy":
-            policy_items.extend(items)
-        else:
-            news_items.extend(items)
-
+        (policy_items if feed_type == "policy" else news_items).extend(items)
     print(f"[FEED] Total: {len(news_items)} news, {len(policy_items)} policy items")
     return news_items, policy_items
 
 
-def write_bootstrap_flag() -> None:
-    os.makedirs("data", exist_ok=True)
-    with open(_BOOTSTRAP_FLAG, "w") as f:
-        f.write(datetime.now(timezone.utc).isoformat())
-    print("[FEED] Policy bootstrap flag written — switching to 24h steady-state from next run.")
-
-
 def _parse_date(entry) -> datetime:
-    if hasattr(entry, "published_parsed") and entry.published_parsed:
+    if getattr(entry, "published_parsed", None):
         return datetime(*entry.published_parsed[:6], tzinfo=timezone.utc)
+    raw = entry.get("published", "")
+    if raw:
+        try:
+            # SEBI writes "22 Dec, 2026 +0530"; RBI omits the zone (it means IST)
+            parsed = date_parser.parse(raw.replace(",", " "), fuzzy=True)
+            if parsed.tzinfo is None:
+                parsed = parsed.replace(tzinfo=IST)
+            if parsed.hour == 0 and parsed.minute == 0:
+                parsed = parsed.replace(hour=23, minute=59)  # date only
+            return parsed.astimezone(timezone.utc)
+        except (ValueError, OverflowError):
+            pass
     return datetime.now(timezone.utc)

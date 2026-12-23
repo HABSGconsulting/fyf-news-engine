@@ -18,7 +18,7 @@ _CF_ACCOUNT_ID = os.environ.get("CF_KV_ACCOUNT_ID", "")
 _CF_NAMESPACE_ID = os.environ.get("CF_KV_NAMESPACE_ID", "")
 _CF_API_TOKEN = os.environ.get("CF_KV_API_TOKEN", "")
 _KV_BASE = "https://api.cloudflare.com/client/v4/accounts/{account}/storage/kv/namespaces/{ns}"
-_TTL_SECONDS = 48 * 3600  # 48 hours — KV auto-expires keys
+_TTL_SECONDS = 30 * 24 * 3600  # 30 days: undated government items stay in feeds for weeks
 
 
 def _kv_available() -> bool:

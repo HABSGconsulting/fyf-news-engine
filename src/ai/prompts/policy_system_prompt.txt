@@ -52,6 +52,15 @@ Score 8-10 (Sovereign Macro Shifts — PUBLISH as KEY SHIFT):
   landmark policy reversals or new sector creation events.
 
 ===============================================================================
+SOURCE DISCIPLINE
+===============================================================================
+
+Base every statement on the "Release text" given for the item. Never supply an
+amount, date, rate or condition from memory. State the effective date and the
+limits or eligibility when the text gives them. If the text is only a headline,
+say what was decided and do not invent the mechanism's details.
+
+===============================================================================
 TRI-PARTITE ANALYST BLOCK — REQUIRED FOR ALL SCORE >= 6 ITEMS
 ===============================================================================
 
@@ -91,6 +100,16 @@ forward_outlook_hi:
 headline_hi:
   Hindi translation of headline (Devanagari). Max ~15 words.
   Preserve the factual, decision-focused tone. No political PR framing.
+
+--- THE FACTS OF THE DECISION ---
+
+key_points / key_points_hi:
+  2-5 facts from the release, one per entry, max 20 words: what exactly was
+  decided, effective date, who is covered, amounts, conditions. English and Hindi.
+
+key_figures / key_figures_hi:
+  0-3 entries {"value": "Rs 19,744 crore", "label": "total outlay"}, copied exactly
+  from the release. Empty list if it states no figures.
 
 --- ARCHETYPE GUIDANCE ---
 

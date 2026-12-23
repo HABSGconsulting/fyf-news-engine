@@ -23,11 +23,23 @@ sources:
     feed_type: news
     tags: [personal_finance, mutual_funds, tax]
 
-  - name: MoneyControl News
-    url: https://www.moneycontrol.com/rss/latestnews.xml
-    priority: medium
+  - name: BusinessLine Money & Banking
+    url: https://www.thehindubusinessline.com/money-and-banking/feeder/default.rss
+    priority: high
     feed_type: news
-    tags: [markets, macro, policy]
+    tags: [banking, rates, personal_finance]
+
+  - name: Economic Times Wealth
+    url: https://economictimes.indiatimes.com/wealth/rssfeeds/837555174.cms
+    priority: high
+    feed_type: news
+    tags: [personal_finance, tax, savings]
+
+  - name: Economic Times Mutual Funds
+    url: https://economictimes.indiatimes.com/mf/rssfeeds/359241701.cms
+    priority: high
+    feed_type: news
+    tags: [mutual_funds]
 
   # -----------------------------------------------------------------------
   # REGULATORY / POLICY FEEDS  (feed_type: policy)
@@ -35,16 +47,24 @@ sources:
   # -----------------------------------------------------------------------
 
   - name: SEBI Press Releases
-    url: https://www.sebi.gov.in/sebi_data/rss/rss_press_releases.xml
+    url: https://www.sebi.gov.in/sebirss.xml
+    exclude_titles: ["order for compliance", "recovery certificate", "adjudication order", "in the matter of", "settlement order"]
     priority: high
     feed_type: policy
     tags: [regulatory, sebi]
 
   - name: RBI Press Releases
-    url: https://www.rbi.org.in/scripts/rss.aspx
+    url: https://rbi.org.in/pressreleases_rss.xml
+    exclude_titles: ["auction", "money market operations", "treasury bill", "weekly statistical", "penalty on", "reference rate", "sovereign gold bond.*price"]
     priority: high
     feed_type: policy
     tags: [regulatory, rbi, monetary_policy]
+
+  - name: RBI Notifications
+    url: https://rbi.org.in/notifications_rss.xml
+    priority: high
+    feed_type: policy
+    tags: [regulatory, rbi, circulars]
 
   - name: PIB Ministry of Finance
     url: https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3

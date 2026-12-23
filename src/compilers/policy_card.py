@@ -8,6 +8,7 @@ Slug:         kebab-case from headline, truncated to 60 chars, date-prefixed.
 One EN + one HI file per PolicyCard that passes the Policy Desk gate (relevance_score >= 6).
 EN file uses English text fields. HI file uses *_hi translated text fields.
 """
+import json
 import re
 from datetime import datetime, timezone, timedelta
 from typing import Optional
@@ -34,6 +35,17 @@ def _escape(text: Optional[str]) -> str:
     if not text:
         return ""
     return text.replace('"', "'").replace('\n', ' ').strip()
+
+
+def _add_facts(lines: list, points: list, figures: list) -> None:
+    if points:
+        lines.append("key_points:")
+        lines.extend(f"  - {json.dumps(p, ensure_ascii=False)}" for p in points)
+    if figures:
+        lines.append("key_figures:")
+        for f in figures:
+            lines.append(f"  - value: {json.dumps(f.value, ensure_ascii=False)}")
+            lines.append(f"    label: {json.dumps(f.label, ensure_ascii=False)}")
 
 
 def _build_frontmatter_en(
@@ -64,6 +76,8 @@ def _build_frontmatter_en(
         "sectors_affected:",
         _format_list(sectors_display),
     ]
+
+    _add_facts(lines, card.key_points, card.key_figures)
 
     if card.materiality_reason:
         lines.append(f'materiality_reason: "{_escape(card.materiality_reason)}"')
@@ -102,6 +116,8 @@ def _build_frontmatter_hi(
         "sectors_affected:",
         _format_list(sectors_display),
     ]
+
+    _add_facts(lines, card.key_points_hi or card.key_points, card.key_figures_hi or card.key_figures)
 
     if card.materiality_reason_hi or card.materiality_reason:
         lines.append(f'materiality_reason: "{_escape(card.materiality_reason_hi or card.materiality_reason)}"')

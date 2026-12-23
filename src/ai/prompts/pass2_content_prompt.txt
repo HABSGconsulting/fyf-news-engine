@@ -20,6 +20,14 @@ VALID IMPACT HORIZON: immediate | short_term | medium_term | long_term | structu
 VALID CONCEPT DIFFICULTY: beginner | intermediate | advanced
 
 ---
+FACTS (non-negotiable):
+  - Use only what the "Source text" says. Never supply a figure, date, rate or
+    condition from memory. If the source gives no figure, write none.
+  - Readers lose out when a condition is missing. Always carry over the effective
+    date or deadline, who qualifies, and any limit or exception that the source states.
+  - Copy each item's number into item_number.
+
+---
 HINDI RULES (apply to ALL _hi fields without exception):
   - Write in natural Devanagari Hindi. No Hinglish. No romanised Hindi.
   - Keep these terms in English even within Hindi text:
@@ -42,7 +50,25 @@ FOR EACH ITEM, PRODUCE:
 
    who_affected:       1 sentence. Name the persona explicitly. Max 20 words.
 
-   what_changes:       1 sentence. MUST include a specific number, metric, or percentage. Max 30 words.
+   what_changes:       1-2 sentences, max 50 words. The change itself, with its figures,
+                       effective date or deadline, and eligibility, as stated in the source.
+
+   what_happened:      The core story in 2-4 short sentences: who decided or did what,
+                       when, and what was true before. A reader who reads only this
+                       must understand the whole event. Not a teaser.
+
+   key_points:         2-5 facts the reader needs and the other fields do not already
+                       say: dates and deadlines, who qualifies, limits, exceptions,
+                       steps to follow. One fact per entry, max 20 words each.
+
+   key_figures:        0-3 numbers that carry the story, each {"value": "7.80%",
+                       "label": "highest rate, super senior citizens"}. Copy the value
+                       exactly as the source writes it. Empty list if there are none.
+
+   why_it_matters:     1-2 sentences on the practical consequence for this reader.
+                       No forecasts and no advice to buy, sell or switch.
+
+   Say each thing once. Substance, not length: no filler and no repetition.
 
    action_to_consider: 1 sentence. Concrete, non-advisory action. Direct.
                        If persona is mutual_fund_investor + short/immediate horizon:
@@ -101,6 +127,7 @@ Return ONLY valid JSON:
 {
   "evaluated_items": [
     {
+      "item_number": 0,
       "reach_score": <from Pass 1>,
       "reach_reasoning": "<from Pass 1>",
       "immediacy_score": <from Pass 1>,
@@ -121,8 +148,10 @@ Return ONLY valid JSON:
       "impact_horizon": "...",
       "concepts": [...],
       "concept_difficulty": "...",
-      "content_en": {"headline": "...", "who_affected": "...", "what_changes": "...", "action_to_consider": "..."},
-      "content_hi": {"headline": "...", "who_affected": "...", "what_changes": "...", "action_to_consider": "..."},
+      "content_en": {"headline": "...", "who_affected": "...", "what_changes": "...", "action_to_consider": "...",
+                     "what_happened": "...", "key_points": ["..."], "key_figures": [{"value": "...", "label": "..."}], "why_it_matters": "..."},
+      "content_hi": {"headline": "...", "who_affected": "...", "what_changes": "...", "action_to_consider": "...",
+                     "what_happened": "...", "key_points": ["..."], "key_figures": [{"value": "...", "label": "..."}], "why_it_matters": "..."},
       "whatsapp_caption": "...",
       "push_notify": false,
       "event_series": null,

@@ -7,9 +7,11 @@ Hugo template handles rendering logic — Python never writes Markdown headings.
 One file per post (slug.md). No separate .hi.md file.
 Hugo i18n reads language from the `language` front-matter key and _en/_hi fields.
 """
+import json
 from datetime import datetime, timezone, timedelta
 from src.ai.schema import ImpactPost
-from config.mappings import CATEGORY_LABEL, PERSONA_LABEL, HORIZON_LABEL
+from config.mappings import CATEGORY_LABEL, HORIZON_LABEL
+from src.ai.persona_map import PERSONA_UI_LABEL
 from config.settings import IMPACT_SCORE_PREMIUM_THRESHOLD, NEWS_CONTENT_PATH
 
 IST = timezone(timedelta(hours=5, minutes=30))
@@ -37,13 +39,14 @@ def _yaml_str(v) -> str:
     """Safely quote a string for YAML — escapes inner double quotes."""
     if v is None:
         return '""'
-    return '"' + str(v).replace('"', '\\"') + '"'
+    # A JSON string is a valid YAML string, including backslashes and newlines
+    return json.dumps(str(v), ensure_ascii=False)
 
 
 def _yaml_list(items: list, indent: int = 2) -> str:
     """Render a list as YAML block sequence."""
     if not items:
-        return "[]"
+        return " []"
     pad = " " * indent
     return "\n" + "\n".join(f"{pad}- {_yaml_str(i)}" for i in items)
 
@@ -51,7 +54,7 @@ def _yaml_list(items: list, indent: int = 2) -> str:
 def _yaml_obj_list(items: list[dict], indent: int = 2) -> str:
     """Render a list of dicts as YAML block sequence."""
     if not items:
-        return "[]"
+        return " []"
     lines = []
     pad = " " * indent
     for obj in items:
@@ -87,7 +90,6 @@ def build_news_card(post: ImpactPost, run_dt: datetime | None = None) -> dict[st
     br_val        = post.behavioral_risk.value if post.behavioral_risk else ""
 
     category_label = CATEGORY_LABEL.get(category_val, category_val)
-    persona_label  = PERSONA_LABEL.get(persona_val, persona_val)
     horizon_label  = HORIZON_LABEL.get(horizon_val, horizon_val)
     premium        = post.editorial_impact_score >= IMPACT_SCORE_PREMIUM_THRESHOLD
 
@@ -97,7 +99,7 @@ def build_news_card(post: ImpactPost, run_dt: datetime | None = None) -> dict[st
 
     # Personas
     affected_yaml = _yaml_list(
-        [PERSONA_LABEL.get(p.value, p.value) for p in post.affected_personas]
+        [PERSONA_UI_LABEL.get(p.value, p.value) for p in post.affected_personas]
     )
 
     # Concepts
@@ -124,7 +126,7 @@ content_type:    {_yaml_str(ct_val)}
 category:        {_yaml_str(category_label)}
 sentiment:       {_yaml_str(sentiment_val)}
 impact_horizon:  {_yaml_str(horizon_label)}
-primary_persona: {_yaml_str(persona_label)}
+primary_persona: {_yaml_str(persona_val)}
 affected_personas:{affected_yaml}
 concepts:{concepts_yaml}
 concept_difficulty: {_yaml_str(post.concept_difficulty)}
@@ -140,6 +142,16 @@ what_changes_en:    {_yaml_str(en.what_changes if en else "")}
 what_changes_hi:    {_yaml_str(hi.what_changes if hi else "")}
 action_command_en:  {_yaml_str(en.action_to_consider if en else "")}
 action_command_hi:  {_yaml_str(hi.action_to_consider if hi else "")}
+
+# ── THE STORY ───────────────────────────────────────────────────────────────
+what_happened_en:   {_yaml_str(en.what_happened if en else "")}
+what_happened_hi:   {_yaml_str(hi.what_happened if hi else "")}
+why_it_matters_en:  {_yaml_str(en.why_it_matters if en else "")}
+why_it_matters_hi:  {_yaml_str(hi.why_it_matters if hi else "")}
+key_points_en: {_yaml_list(en.key_points if en else [])}
+key_points_hi: {_yaml_list(hi.key_points if hi else [])}
+key_figures_en: {_yaml_obj_list([f.model_dump() for f in en.key_figures] if en else [])}
+key_figures_hi: {_yaml_obj_list([f.model_dump() for f in hi.key_figures] if hi else [])}
 
 # ── PRO LENS ─────────────────────────────────────────────────────────────────
 behavioral_risk:          {_yaml_str(br_val)}
