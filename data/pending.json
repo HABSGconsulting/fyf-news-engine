@@ -1,15 +1,7 @@
 {
  "news": [],
  "policy": [],
- "desk": [
-  {
-   "url": "20261224-0111-water-supply-to-be-shut-for-12-hours",
-   "title": "Water supply to be shut for 12 hours in Navi Mumbai",
-   "facts": "Water supply to be shut for 12 hours in Navi Mumbai\nThe local authority has announced a 12-hour water supply shutdown. This is scheduled for December 28. Ten areas in Navi Mumbai will be affected by this maintenance work.\nWater supply will be stopped for 12 hours on December 28.\nResidents living in 10 specific areas of Navi Mumbai.\nShutdown date: December 28\nDuration: 12 hours\nAffected: 10 areas in Navi Mumbai\nYou will need to manage your household water usage carefully during this period.\n12: hours of water supply shutdown",
-   "queued_at": "2026-12-23T19:43:06.851271+00:00",
-   "attempts": 1
-  }
- ],
+ "desk": [],
  "recent_titles": [
   {
    "title": "Gold, silver ETFs draw big money despite correction. What's in store for 2027?",
@@ -1627,10 +1619,22 @@
   {
    "title": "Upcoming IPO: Shriram Food Industry’s public issue launch date, price band, shares listing and key details",
    "at": "2026-12-23T19:42:58.178813+00:00"
+  },
+  {
+   "title": "MUFG Sees US Two-Year Yield at 3.75% in 2027 on Fed Rate Cuts",
+   "at": "2026-12-23T20:53:46.579741+00:00"
+  },
+  {
+   "title": "Copper Slips as Traders Weigh Uncertainty Over US Chip Curbs",
+   "at": "2026-12-23T20:53:46.579744+00:00"
+  },
+  {
+   "title": "Arabica coffee surges amid forecast for dry, hot weather in Brazil",
+   "at": "2026-12-23T20:53:46.579750+00:00"
   }
  ],
  "edition": {
   "day": "2026-12-24",
-  "read": 21
+  "read": 24
  }
 }
