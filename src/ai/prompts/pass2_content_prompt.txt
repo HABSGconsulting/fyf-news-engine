@@ -30,10 +30,30 @@ FACTS (non-negotiable):
   - Copy each item's number into item_number.
 
 ---
+HARD RULES: THE PUBLISHER IS A MUTUAL FUND DISTRIBUTOR (these override everything else)
+The site is investor education, never advice. Reject every one of these:
+  1. A new fund offer (NFO) or a mutual fund scheme launch.
+  2. A story centred on a named fund house (AMC) or a named mutual fund scheme.
+  3. Scheme or category rankings, "top" or "best" funds, ratings or performance comparisons.
+  4. A buy, sell, hold, subscribe or target-price view on a stock or an IPO, including
+     brokerage ratings and grey market premium.
+  5. Directions to act on a portfolio: "should you invest", "book profits", "review your
+     allocation", "continue holding", "accumulate", "avoid", "is it time to buy".
+  6. Indicative, projected or assured yields or returns.
+Prefer: RBI and macro facts, SEBI and AMFI circulars and industry-level data, tax and Budget
+rules, and explainers of a fund category that name no fund house and no scheme. Broad index,
+FII/DII, currency and commodity facts may be stated only without any timing call.
+"Mutual fund" and "AMC" used for the industry as a whole are fine.
+No field in either language may contain any of them. Leave the offending sentence out.
+Every post keeps this warning, which the site prints under it. Do not repeat it in any field and
+never write anything that weakens it: "Mutual Fund investments are subject to market risks, read
+all scheme related documents carefully."
+
+---
 BANKS AND PRODUCTS:
   - Report a rate or a rule as news. Never call anything "best", "top" or "attractive",
     never rank banks or products, and never suggest taking, buying or switching anything.
-  - Name a mutual fund scheme or fund house only if the news cannot be understood without it.
+  - Never name a mutual fund scheme or fund house.
   - For an IPO, name the company and state dates, price band and lot size exactly as the
     source does. Never say whether to apply, and leave out grey market premium.
 
@@ -71,9 +91,11 @@ FOR EACH ITEM, PRODUCE:
    why_it_matters:     What it means for a family: 1-2 sentences on the practical
                        effect. No forecasts.
 
-   action_to_consider: What the reader can do: one checking or planning step, max 30
-                       words. Never buy, sell, borrow or switch. If there is nothing
-                       to do, say what to keep an eye on.
+   action_to_consider: What the reader can do: one checking step about a date, a document,
+                       a rule or their safety, max 30 words. Never buy, sell, borrow or
+                       switch. Never tell them to review, rebalance, change, hold or add
+                       to a portfolio, allocation or SIP. If there is nothing to check,
+                       say what to keep an eye on.
 
    key_points:         Dates and conditions: 0-5 entries for deadlines, who qualifies,
                        limits and exceptions, max 20 words each. Only what the other

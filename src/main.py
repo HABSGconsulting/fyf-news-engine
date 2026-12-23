@@ -18,6 +18,8 @@ from src.store import desk_store
 from src.ai.gemini_client import run_score_pass, run_content_pass, run_policy_batch, get_router, _gate
 from src.compilers.news_card import build_news_card, build_section_indexes
 from src.compilers.policy_card import build_policy_card, build_policy_section_index
+from src.compliance.filter import quarantine
+from src.store import quarantine_store
 from src.git.publisher import publish_files
 from src.logs.run_log import write_run_log
 from src.ai.schema import ImpactPost
@@ -92,6 +94,21 @@ def _story_id(files: dict) -> str:
     """The last part of the story's web address, which the site uses to ask for its notes."""
     path = next(p for p in files if not p.endswith(".hi.md"))
     return os.path.basename(path)[:-3].lower()
+
+
+def _record_held(held: list, log: dict) -> None:
+    """Name every held story in the run log and the Actions run summary. Never fails the run."""
+    log["quarantined"] = [{k: h[k] for k in ("title", "reasons", "source", "story")} for h in held]
+    lines = [f"Held back by the compliance filter: {len(held)}"]
+    for h in held:
+        kind = "policy_published" if any("/policy/" in p for p in h["drafts"]) else "posts_published"
+        log[kind] -= 1
+        lines.append(f"- {h['title']} ({'; '.join(h['reasons'])})")
+        print(f"::warning::Held by compliance filter: {h['title'][:100]} ({'; '.join(h['reasons'])})")
+    summary = os.environ.get("GITHUB_STEP_SUMMARY")
+    if summary:
+        with open(summary, "a", encoding="utf-8") as f:
+            f.write("\n".join(lines) + "\n")
 
 
 def _desk_entry(files: dict, title: str, lines: list, figures: list) -> dict:
@@ -218,6 +235,16 @@ def main(dry_run: bool = False) -> None:
     state["news"], state["policy"] = news_queue, policy_queue
     log["queued_news"], log["queued_policy"] = len(news_queue), len(policy_queue)
     log["ai"] = dict(router.stats)
+
+    # ------------------------------------------------------------- compliance
+    # The last step before anything is written to the site
+    files, held = quarantine(files)
+    if held:
+        _record_held(held, log)
+        stopped = {h["story"].lower() for h in held}
+        desk = [d for d in desk if d["url"] not in stopped]
+        if not dry_run:
+            quarantine_store.save(held, run_label)
 
     if dry_run:
         for path, content in files.items():
