@@ -1,98 +1,6 @@
 {
- "news": [
-  {
-   "title": "Fintech stocks end lower as UPI MDR remains deferred",
-   "url": "https://www.thehindubusinessline.com/markets/stock-markets/fintech-shares-slide-as-upi-mdr-stays-on-hold/article71852225.ece",
-   "summary": "The proposed charges would apply to merchants and banks, affect about 4% of merchant transactions and remain barred from consumer pass-through",
-   "body": "The proposed charges would apply to merchants and banks, affect about 4% of merchant transactions and remain barred from consumer pass-through",
-   "source": "BusinessLine Markets",
-   "feed_type": "news",
-   "queued_at": "2026-12-24T15:07:53.603079+00:00",
-   "attempts": 0
-  },
-  {
-   "title": "Broker’s Call: Coromandel International (Buy)",
-   "url": "https://www.thehindubusinessline.com/markets/brokers-call-coromandel-international-buy/article71852369.ece",
-   "summary": "PL Capital",
-   "body": "PL Capital",
-   "source": "BusinessLine Markets",
-   "feed_type": "news",
-   "queued_at": "2026-12-24T15:07:53.603105+00:00",
-   "attempts": 0
-  },
-  {
-   "title": "Broker’s Call: Honasa Consumer (Buy)",
-   "url": "https://www.thehindubusinessline.com/markets/brokers-call-honasa-consumer-buy/article71852340.ece",
-   "summary": "Elara Securities",
-   "body": "Elara Securities",
-   "source": "BusinessLine Markets",
-   "feed_type": "news",
-   "queued_at": "2026-12-24T15:07:53.603110+00:00",
-   "attempts": 0
-  },
-  {
-   "title": "TVS Motor completes acquisition of 100% equity shares in STPL Trading and Services Pvt Ltd",
-   "url": "https://www.thehindubusinessline.com/markets/tvs-motor-completes-acquisition-of-100-equity-shares-in-stpl-trading-and-services-pvt-ltd/article71852730.ece",
-   "summary": "The transaction featured prominently in the ongoing family assets dispute case between Venu Srinivasan and his daughter Lakshmi Venu.",
-   "body": "The transaction featured prominently in the ongoing family assets dispute case between Venu Srinivasan and his daughter Lakshmi Venu.",
-   "source": "BusinessLine Markets",
-   "feed_type": "news",
-   "queued_at": "2026-12-24T15:07:53.603114+00:00",
-   "attempts": 0
-  }
- ],
- "policy": [
-  {
-   "title": "लद्दाख में एकलव्य मॉडल आवासीय विद्यालयों को आरंभ करना",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354936",
-   "summary": "",
-   "body": "",
-   "source": "PIB Ministry of Finance",
-   "feed_type": "policy",
-   "queued_at": "2026-12-24T15:07:53.603119+00:00",
-   "attempts": 0
-  },
-  {
-   "title": "पश्चिम बंगाल में एकलव्य मॉडल आवासीय विद्यालयों की स्थापना",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354948",
-   "summary": "",
-   "body": "",
-   "source": "PIB Ministry of Finance",
-   "feed_type": "policy",
-   "queued_at": "2026-12-24T15:07:53.603123+00:00",
-   "attempts": 0
-  },
-  {
-   "title": "नवंबर 2026 में भारतीय इस्पात उद्योग का प्रदर्शन तेज़ी से बढ़ा",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354898",
-   "summary": "",
-   "body": "",
-   "source": "PIB Ministry of Finance",
-   "feed_type": "policy",
-   "queued_at": "2026-12-24T15:07:53.603128+00:00",
-   "attempts": 0
-  },
-  {
-   "title": "आश्रम स्कूलों का कार्यकरण",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354940",
-   "summary": "",
-   "body": "",
-   "source": "PIB Ministry of Finance",
-   "feed_type": "policy",
-   "queued_at": "2026-12-24T15:07:53.603133+00:00",
-   "attempts": 0
-  },
-  {
-   "title": "“वन धन विकास केंद्र”",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354947",
-   "summary": "",
-   "body": "",
-   "source": "PIB Ministry of Finance",
-   "feed_type": "policy",
-   "queued_at": "2026-12-24T15:07:53.603136+00:00",
-   "attempts": 0
-  }
- ],
+ "news": [],
+ "policy": [],
  "desk": [],
  "recent_titles": [
   {
@@ -3179,10 +3087,126 @@
   {
    "title": "Baanganga Gold, Vardaan Biotech secure SEBI's nod to launch IPOs",
    "at": "2026-12-24T15:11:27.722389+00:00"
+  },
+  {
+   "title": "One-time chance to report missed foreign assets before year-end",
+   "at": "2026-12-24T16:52:53.122110+00:00",
+   "headline": true
+  },
+  {
+   "title": "RBI urges banks to boost safety awareness for digital payments",
+   "at": "2026-12-24T16:52:53.122476+00:00",
+   "headline": true
+  },
+  {
+   "title": "Nine highway toll plazas now offer barrier-less travel",
+   "at": "2026-12-24T16:52:53.122795+00:00",
+   "headline": true
+  },
+  {
+   "title": "Rajasthan social security pension to increase in 2027",
+   "at": "2026-12-24T16:52:53.123085+00:00",
+   "headline": true
+  },
+  {
+   "title": "Fintech stocks end lower as UPI MDR remains deferred",
+   "at": "2026-12-24T16:52:53.123414+00:00"
+  },
+  {
+   "title": "Broker’s Call: Coromandel International (Buy)",
+   "at": "2026-12-24T16:52:53.123415+00:00"
+  },
+  {
+   "title": "Broker’s Call: Honasa Consumer (Buy)",
+   "at": "2026-12-24T16:52:53.123416+00:00"
+  },
+  {
+   "title": "TVS Motor completes acquisition of 100% equity shares in STPL Trading and Services Pvt Ltd",
+   "at": "2026-12-24T16:52:53.123417+00:00"
+  },
+  {
+   "title": "Sebi proposes extending automated trading restrictions to all UPSI events",
+   "at": "2026-12-24T16:52:53.123418+00:00"
+  },
+  {
+   "title": "US stocks rise on trade optimism, megacap gains ahead of Christmas",
+   "at": "2026-12-24T16:52:53.123420+00:00"
+  },
+  {
+   "title": "Private capex poised to gain momentum on strong corporate balance sheets: RBI Bulletin",
+   "at": "2026-12-24T16:52:53.123421+00:00"
+  },
+  {
+   "title": "Centre’s fiscal deficit widens on higher subsidy spending in H1 FY27: RBI",
+   "at": "2026-12-24T16:52:53.123422+00:00"
+  },
+  {
+   "title": "The money supply-inflation link weakens after the shift to inflation targeting: RBI",
+   "at": "2026-12-24T16:52:53.123423+00:00"
+  },
+  {
+   "title": "'Big Short’ Michael Burry, Who Called The 2008 Housing Crash, Now Bets On A Housebuilder",
+   "at": "2026-12-24T16:52:53.123425+00:00"
+  },
+  {
+   "title": "Shin Bet Warns Israelis: Iran May Be Approaching Citizens To Instigate Violence At Protests",
+   "at": "2026-12-24T16:52:53.123426+00:00"
+  },
+  {
+   "title": "Karnataka Tiger Attack: 85-Year-Old Man Killed, Villagers Demand Wild Animal Be Captured",
+   "at": "2026-12-24T16:52:53.123427+00:00"
+  },
+  {
+   "title": "Budget 2027: Will Tourism Get A Push? Hotel And Travel Stocks To Watch",
+   "at": "2026-12-24T16:52:53.123427+00:00"
+  },
+  {
+   "title": "Battery-As-A-Service Explained: Does A Lower EV Price Mean Lower Ownership Costs?",
+   "at": "2026-12-24T16:52:53.123428+00:00"
+  },
+  {
+   "title": "What Led Singapore Police To Shoot Indian Bus Driver After Long Highway Standoff?",
+   "at": "2026-12-24T16:52:53.123429+00:00"
+  },
+  {
+   "title": "Rs 100 For Every Day Of Delay: RBI Consolidates Rules On Failed UPI, ATM, IMPS Transactions. Check Details",
+   "at": "2026-12-24T16:52:53.123430+00:00"
+  },
+  {
+   "title": "US Markets: Xerox shares jump 172% in 6 sessions! What's behind this explosive rally in Nasdaq stock? Explained",
+   "at": "2026-12-24T16:52:53.123431+00:00"
+  },
+  {
+   "title": "RBI sells $23.8 billion net in spot forex market in October",
+   "at": "2026-12-24T16:52:53.123432+00:00"
+  },
+  {
+   "title": "Metal company stocks outperform Nifty on better prospects",
+   "at": "2026-12-24T16:52:53.123432+00:00"
+  },
+  {
+   "title": "Missed foreign assets in ITR? FAST-DS 2026 offers one-time disclosure relief before the 31 December deadline",
+   "at": "2026-12-24T16:52:53.123433+00:00"
+  },
+  {
+   "title": "Rising payment fraud: RBI asks banks, non-banks to run campaigns on safe digital payments",
+   "at": "2026-12-24T16:52:53.123434+00:00"
+  },
+  {
+   "title": "No More Stopping At These 9 Highway Toll Plazas As India Rolls Out Barrier-Less Tolling",
+   "at": "2026-12-24T16:52:53.123435+00:00"
+  },
+  {
+   "title": "Rajasthan Raises Monthly Social Security Pensions By Rs 100 From January 2027",
+   "at": "2026-12-24T16:52:53.123436+00:00"
+  },
+  {
+   "title": "BIS denies certifying AI gold-testing device GoldSense for purity checks; maker issues clarification",
+   "at": "2026-12-24T16:52:53.123437+00:00"
   }
  ],
  "edition": {
   "day": "2026-12-24",
-  "read": 350
+  "read": 372
  }
 }
