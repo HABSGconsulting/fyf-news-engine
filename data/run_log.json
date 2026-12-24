@@ -1,34 +1,6 @@
 {
   "runs": [
     {
-      "run_id": "2026-11-04T07:12:08.217288+05:30",
-      "status": "ok",
-      "posts_published": 1,
-      "policy_published": 0,
-      "items_seen": 10,
-      "items_evaluated": 1,
-      "items_skipped": 5,
-      "views_filtered": 3,
-      "more_reads": 1,
-      "learn_links_matched": 0,
-      "policy_seen": 0,
-      "policy_evaluated": 0,
-      "policy_skipped": 0,
-      "items_detail": [
-        {
-          "title": "SEBI penalizes brokers for Axis Mutual Fund front-running case",
-          "score": 8,
-          "gate": "Impact post + Premium",
-          "content_type": "news",
-          "persona": "mutual_fund_investor",
-          "category": "regulatory",
-          "actionability": 1,
-          "behavioral_risk": "low"
-        }
-      ],
-      "policy_detail": []
-    },
-    {
       "run_id": "2026-11-04T08:49:37.209290+05:30",
       "status": "ok",
       "posts_published": 0,
@@ -30629,6 +30601,71 @@
         "call gemini-3.1-flash-lite": 4
       },
       "desk_notes": 3
+    },
+    {
+      "run_id": "2026-12-25T01:10:42.040763+05:30",
+      "status": "ok",
+      "posts_published": 4,
+      "policy_published": 0,
+      "items_seen": 14,
+      "items_evaluated": 4,
+      "items_skipped": 10,
+      "views_filtered": 0,
+      "learn_links_matched": 0,
+      "policy_seen": 0,
+      "policy_evaluated": 0,
+      "policy_skipped": 0,
+      "repeats_dropped": 1,
+      "items_detail": [
+        {
+          "title": "New provident fund rules change wage ceilings and withdrawal limits",
+          "score": 8,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "salaried_taxpayer",
+          "category": "regulatory",
+          "actionability": 1,
+          "behavioral_risk": "medium"
+        },
+        {
+          "title": "Why family financial protection may need term insurance for homemakers",
+          "score": 8,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "new_investor",
+          "category": "behavioral",
+          "actionability": 2,
+          "behavioral_risk": "low"
+        },
+        {
+          "title": "SpiceJet asked to vacate offices at government-run airports",
+          "score": 6,
+          "gate": "Impact post",
+          "content_type": "news",
+          "persona": "long_term_investor",
+          "category": "macro",
+          "actionability": 1,
+          "behavioral_risk": "low"
+        },
+        {
+          "title": "Your online safety may improve as government seeks feedback on new rules",
+          "score": 6,
+          "gate": "Impact post",
+          "content_type": "regulatory_draft",
+          "persona": "new_investor",
+          "category": "regulatory",
+          "actionability": 1,
+          "behavioral_risk": "low"
+        }
+      ],
+      "policy_detail": [],
+      "queued_news": 0,
+      "queued_policy": 0,
+      "ai": {
+        "call gemini-3.5-flash-lite": 5,
+        "bad_reply gemini-3.5-flash-lite": 1
+      },
+      "desk_notes": 4
     }
   ]
 }
