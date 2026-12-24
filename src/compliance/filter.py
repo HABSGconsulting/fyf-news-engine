@@ -2,7 +2,8 @@
 
 The publisher is an AMFI-registered Mutual Fund Distributor, so the site carries investor
 education only. A story is held back if what a reader would see names a fund house or
-scheme, mentions a new fund offer, ranks funds, gives a view on a stock or IPO, tells the
+scheme, mentions a new fund offer, ranks funds, gives a view on a stock or IPO, is about one
+company's shares or a public issue, tells the
 reader what to do with their money, or promises a return.
 
 "Mutual Fund" and "AMC" on their own are never a reason: the mandatory risk warning and
@@ -169,6 +170,68 @@ def check_text(*parts) -> list:
 
 
 # ---------------------------------------------------------------------------
+# Headlines about one company's shares or a public issue (24 December 2026): the
+# desk is for mutual fund education, so these stay off the site. Only the
+# headline is judged, and a regulator changing its rules still goes out.
+# ---------------------------------------------------------------------------
+
+_PUBLIC_ISSUE = (
+    r"(?i)\b(?:IPOs?|QIP|OFS|offer[- ]for[- ]sale|public (?:issues?|offers?|offerings?|share sale)|price band|"
+    r"anchor (?:book|investors?)|rights issues?|bonus (?:issues?|shares?)|(?:share )?buy[- ]?backs?|stock splits?|"
+    r"ex[- ](?:date|dividend|bonus)|SME (?:IPO|issue)|listing (?:gains?|premium|day)|stock market debuts?|"
+    r"debuts? on (?:the )?(?:stock )?(?:markets?|exchanges?)|start trading on (?:the )?(?:stock )?exchanges|"
+    r"record date|shareholders? (?:need to know|should (?:know|watch))|shares? list(?:s|ed)?\b|upcoming share offering)"
+    r"|आईपीओ|बायबैक|प्राइस बैंड|सार्वजनिक निर्गम|बोनस (?:शेयर|इश्यू)|राइट्स इश्यू|स्टॉक स्प्लिट"
+)
+_DIVIDEND = (
+    r"(?i)(?:\b(?:declares?|announces?|last (?:day|chance)|record date)\b[^\n]{0,60}?\bdividends?\b"
+    r"|\bdividends?\b[^\n]{0,40}?(?:per share|record date|(?:Rs|Re|₹) ?\d)|(?:Rs|₹) ?\d+/share\b)"
+)
+_MOVES = (r"(?:drop|fall|surg|jump|plung|rall|slid|slump|gain|ris|hit|tank|crash|soar|climb|sink|dip|rebound|zoom|"
+          r"declin|tumbl|correct|shar(?:es|e) react|react)\w*")
+# Words that make "shares" mean a market or a sector, not one company
+_NOT_A_COMPANY = (r"(?:Indian|Asian|US|U\.S\.|Global|World|European|Chinese|Japanese|Bank|Banking|IT|Metal|Auto|"
+                  r"Pharma|PSU|Small|Mid|Large|Smallcap|Midcap|Largecap|Market|Tech|FMCG|Energy|Realty|Defence|Broker|"
+                  r"City|Gas|Foreign|Listed|Unlisted|Physical|Unpaid|Promoter|Your|These|Some|Telecom|Sugar|Steel)")
+_COMPANY_SHARES = (
+    rf"\b(?!{_NOT_A_COMPANY}\b)[A-Z][A-Za-z0-9&.'-]*(?:\s+[A-Z][A-Za-z0-9&.'-]*){{0,3}}\s+"
+    rf"(?:[Ss]hares?|[Ss]tock)\s+(?:price\s+)?(?:{_MOVES}|in focus|face|under pressure|hit|down|up\s+\d)"
+    r"|[;:,]\s*(?:the\s+)?(?:stock|shares|stocks(?=\s+react))\s+(?i:" + _MOVES + r")"
+    r"|\b(?i:shares of)\s+(?!" + _NOT_A_COMPANY + r"\b)[A-Z]"
+    r"|(?i:\b(?:block|bulk) deals?\b)"
+    r"|(?i:\b(?:trims?|offloads?|sells?|strengthens?)\b[^\n]{0,30}?\bstakes?\b)"
+    r"|\b(?!" + _NOT_A_COMPANY + r"\b)[A-Z][\w&.'-]*\s+(?i:shares|stock)\s+[^\n]{0,10}?\d+(?:\.\d+)?\s?%"
+    r"|(?i:\b(?:last chance|buy)\b[^\n]{0,60}?\b(?:shares|stocks?)\b[^\n]{0,30}?\b(?:dividends?|bonus|split)\b)"
+    r"|(?<!Nifty )(?i:\b\d+\+? (?:[\w-]+ )?stocks\b)"
+    r"|\b(?:Tata|Vedanta|Adani|Reliance|Bajaj)(?: group)? stocks\b"
+    r"|\b(?!(?:Sensex|Nifty|Rupee|Gold|Silver|Oil|Crude|Bitcoin|Market|Markets|India|Index)\b)"
+    r"[A-Z][a-z]+(?:\s+[A-Z][\w&.'-]*){0,3}\s+(?:rallies|surges)\s+\d+(?:\.\d+)?\s?%"
+)
+# A regulator changing its own rules is policy news, even when the rules are about share issues
+_RULE_CHANGE = re.compile(
+    r"^(?:New\s+)?(?:SEBI|Sebi|RBI|IRDAI|CBDT|सेबी)\b(?!.*(?i:\b(?:bans?|bars?|approv\w*|nod|gets?|penalt\w+ on)\b))")
+# A government or central bank buying back its own bonds is not a company story
+_BOND_BUYBACK = re.compile(r"(?i)\b(?:bond|g-sec|gilt|treasury)\b[^\n]*buy[- ]?back|buy[- ]?back[^\n]*\b(?:bond|g-sec|gilt)s?\b")
+_HEADLINE_RULES = [
+    ("public issue of one company", re.compile(_PUBLIC_ISSUE)),
+    ("one company's shares", re.compile(_DIVIDEND)),
+    ("one company's shares", re.compile(_COMPANY_SHARES)),
+]
+
+
+def check_headline(title: str) -> list:
+    """Reasons to hold back a story whose headline is about one company's shares or a public issue."""
+    title = " ".join(str(title or "").replace("’", "'").split())
+    if not title or _RULE_CHANGE.search(title) or _BOND_BUYBACK.search(title):
+        return []
+    for label, rx in _HEADLINE_RULES:
+        match = rx.search(title)
+        if match:
+            return [f"{label}: {match.group(0).strip()[:80]}"]
+    return []
+
+
+# ---------------------------------------------------------------------------
 # A finished post file
 # ---------------------------------------------------------------------------
 
@@ -213,7 +276,14 @@ def split_post(content: str) -> tuple:
 def check_post(content: str) -> list:
     meta, body = split_post(content)
     parts = [s for name in _SHOWN for s in _strings(meta.get(name))]
-    return check_text(*parts, body)
+    reasons = check_text(*parts, body)
+    # The Hindi headline of a rule change says the same thing, so it is not judged on its own
+    if not _RULE_CHANGE.search(" ".join(str(meta.get("title") or "").split())):
+        for name in ("title", "title_hi", "headline"):
+            found = check_headline(meta.get(name))
+            if found:
+                return reasons + [r for r in found if r not in reasons]
+    return reasons
 
 
 # ---------------------------------------------------------------------------
