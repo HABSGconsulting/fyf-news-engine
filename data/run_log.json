@@ -1,34 +1,6 @@
 {
   "runs": [
     {
-      "run_id": "2026-11-04T00:10:30.424143+05:30",
-      "status": "ok",
-      "posts_published": 1,
-      "policy_published": 0,
-      "items_seen": 4,
-      "items_evaluated": 1,
-      "items_skipped": 1,
-      "views_filtered": 1,
-      "more_reads": 1,
-      "learn_links_matched": 0,
-      "policy_seen": 0,
-      "policy_evaluated": 0,
-      "policy_skipped": 0,
-      "items_detail": [
-        {
-          "title": "PNB and Canara Bank update FD rates: Check your new earnings",
-          "score": 8,
-          "gate": "Impact post + Premium",
-          "content_type": "news",
-          "persona": "fixed_income_investor",
-          "category": "product",
-          "actionability": 1,
-          "behavioral_risk": "low"
-        }
-      ],
-      "policy_detail": []
-    },
-    {
       "run_id": "2026-11-04T01:46:32.462726+05:30",
       "status": "ok",
       "posts_published": 0,
@@ -30198,6 +30170,258 @@
         "bad_reply gemini-3.5-flash-lite": 1
       },
       "desk_notes": 19
+    },
+    {
+      "run_id": "2026-12-24T20:43:02.528735+05:30",
+      "status": "ok",
+      "posts_published": 6,
+      "policy_published": 6,
+      "items_seen": 60,
+      "items_evaluated": 6,
+      "items_skipped": 34,
+      "views_filtered": 17,
+      "learn_links_matched": 0,
+      "policy_seen": 18,
+      "policy_evaluated": 18,
+      "policy_skipped": 12,
+      "repeats_dropped": 5,
+      "items_detail": [
+        {
+          "title": "Government warns that some gold testing gadgets are not reliable",
+          "score": 8,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "long_term_investor",
+          "category": "regulatory",
+          "actionability": 1,
+          "behavioral_risk": "medium"
+        },
+        {
+          "title": "Track your FDs, shares, and mutual funds in one statement",
+          "score": 9,
+          "gate": "Impact post + Premium + Blog",
+          "content_type": "news",
+          "persona": "mutual_fund_investor",
+          "category": "product",
+          "actionability": 2,
+          "behavioral_risk": "low"
+        },
+        {
+          "title": "Get automatic compensation if your digital payment fails",
+          "score": 10,
+          "gate": "Impact post + Premium + Blog",
+          "content_type": "news",
+          "persona": "new_investor",
+          "category": "regulatory",
+          "actionability": 2,
+          "behavioral_risk": "low"
+        },
+        {
+          "title": "New RBI rules ensure faster resolution for failed digital payments",
+          "score": 9,
+          "gate": "Impact post + Premium + Blog",
+          "content_type": "news",
+          "persona": "new_investor",
+          "category": "regulatory",
+          "actionability": 1,
+          "behavioral_risk": "low"
+        },
+        {
+          "title": "Understanding when gifts become taxable for your family",
+          "score": 7,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "salaried_taxpayer",
+          "category": "taxation",
+          "actionability": 1,
+          "behavioral_risk": "low"
+        },
+        {
+          "title": "Two companies receive regulatory approval for upcoming IPOs",
+          "score": 7,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "new_investor",
+          "category": null,
+          "actionability": 1,
+          "behavioral_risk": "low"
+        }
+      ],
+      "policy_detail": [
+        {
+          "title": "",
+          "score": 2,
+          "effect": "",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "Cabinet approves two new railway lines in Odisha under public-private partnership",
+          "score": 7,
+          "effect": "institution",
+          "gate": "Policy Desk",
+          "ministry": "Ministry of Railways",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "Cabinet approves 6-laning of Hyderabad-Vijayawada section on NH-65",
+          "score": 7,
+          "effect": "pays",
+          "gate": "Policy Desk",
+          "ministry": "Ministry of Road Transport and Highways",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "",
+          "score": 2,
+          "effect": "",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "RBI releases December 2026 Bulletin with economic and policy insights",
+          "score": 8,
+          "effect": "pays",
+          "gate": "Policy Desk",
+          "ministry": "Reserve Bank of India",
+          "horizon": "Immediate",
+          "material": true
+        },
+        {
+          "title": "",
+          "score": 1,
+          "effect": "",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "",
+          "score": 2,
+          "effect": "",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "Government ensures steady LPG supply and maintains subsidy for eligible households",
+          "score": 8,
+          "effect": "pays",
+          "gate": "Policy Desk",
+          "ministry": "Ministry of Petroleum and Natural Gas",
+          "horizon": "Immediate",
+          "material": true
+        },
+        {
+          "title": "",
+          "score": 2,
+          "effect": "",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "",
+          "score": 3,
+          "effect": "",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "",
+          "score": 3,
+          "effect": "",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "",
+          "score": 3,
+          "effect": "",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "",
+          "score": 2,
+          "effect": "",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "Government seeks public feedback on new online safety and security consultation paper",
+          "score": 7,
+          "effect": "must_do",
+          "gate": "Policy Desk",
+          "ministry": "Ministry of Electronics and Information Technology",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "",
+          "score": 3,
+          "effect": "",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "Cashless treatment available for road accident victims at designated hospitals",
+          "score": 8,
+          "effect": "entitled",
+          "gate": "Policy Desk",
+          "ministry": "Ministry of Road Transport and Highways",
+          "horizon": "Immediate",
+          "material": true
+        },
+        {
+          "title": "",
+          "score": 3,
+          "effect": "",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "",
+          "score": 2,
+          "effect": "",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        }
+      ],
+      "queued_news": 4,
+      "queued_policy": 5,
+      "ai": {
+        "call gemini-3.5-flash-lite": 4,
+        "bad_reply gemini-3.5-flash-lite": 1,
+        "503 gemini-3.5-flash-lite": 1,
+        "call gemini-3.1-flash-lite": 12,
+        "timeout gemini-3.1-flash-lite": 1,
+        "503 gemini-3.1-flash-lite": 1
+      },
+      "desk_notes": 12
     }
   ]
 }

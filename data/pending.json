@@ -1,195 +1,95 @@
 {
  "news": [
   {
-   "title": "Beating all odds! Nifty Pharma rallies over 38% in 2026, emerges as top sectoral performer: Will the gains hold in 2027?",
-   "url": "https://www.livemint.com/market/stock-market-news/beating-all-odds-nifty-pharma-rallies-over-38-in-2026-emerges-as-top-sectoral-performer-will-the-gains-hold-in-2027-11798111395886.html",
-   "summary": "India’s pharmaceutical sector has surged in 2026, supported by stronger domestic demand, steady US generics pricing and defensive investor interest. Kotak Institutional Equities sees continued domestic growth and a major CDMO opportunity.&nbsp;",
-   "body": "India’s pharmaceutical sector has surged in 2026, supported by stronger domestic demand, steady US generics pricing and defensive investor interest. Kotak Institutional Equities sees continued domestic growth and a major CDMO opportunity.&nbsp;",
-   "source": "Mint Markets",
-   "feed_type": "news",
-   "queued_at": "2026-12-24T12:48:43.434117+00:00",
-   "attempts": 0
-  },
-  {
-   "title": "Stock split: Up to 1000% return in 3 yrs! 2 multibagger stocks to split before 2026 ends - Do you own? Check record date",
-   "url": "https://www.livemint.com/market/stock-market-news/stock-split-up-to-1000-return-in-3-yrs-2-multibagger-stocks-to-split-before-2026-ends-do-you-own-check-record-date-11798109318045.html",
-   "summary": "SC Agrotech and Hypersoft Technologies have announced stock splits, with record dates of December 29 and 30, 2026, respectively. SC Agrotech’s split is 10:1, while Hypersoft’s is 1:5. Investors must hold the shares by the applicable record date to qualify.",
-   "body": "SC Agrotech and Hypersoft Technologies have announced stock splits, with record dates of December 29 and 30, 2026, respectively. SC Agrotech’s split is 10:1, while Hypersoft’s is 1:5. Investors must hold the shares by the applicable record date to qualify.",
-   "source": "Mint Markets",
-   "feed_type": "news",
-   "queued_at": "2026-12-24T12:48:43.434141+00:00",
-   "attempts": 0
-  },
-  {
-   "title": "Gold financier stocks under pressure: Muthoot Finance, Manappuram, IIFL fall up to 35% in 2026; buy or sell?",
-   "url": "https://www.livemint.com/market/stock-market-news/gold-financier-stocks-under-pressure-muthoot-finance-manappuram-iifl-fall-up-to-35-in-2026-buy-or-sell-11798108776144.html",
-   "summary": "Gold financier stocks, including Muthoot Finance, Manappuram Finance and IIFL Finance, have fallen up to 35% in 2026 amid weakness in gold prices. Should investors use the recent correction to buy these stocks, or is it better to wait?",
-   "body": "Gold financier stocks, including Muthoot Finance, Manappuram Finance and IIFL Finance, have fallen up to 35% in 2026 amid weakness in gold prices. Should investors use the recent correction to buy these stocks, or is it better to wait?",
-   "source": "Mint Markets",
-   "feed_type": "news",
-   "queued_at": "2026-12-24T12:48:43.434145+00:00",
-   "attempts": 0
-  },
-  {
-   "title": "800% rally in 7 years! Why is Motilal Oswal betting on this multibagger stock with 20% upside? Key growth triggers",
-   "url": "https://www.livemint.com/market/stock-market-news/800-rally-in-7-years-why-is-motilal-oswal-betting-on-this-multibagger-stock-with-20-upside-key-growth-triggers-11798108842688.html",
-   "summary": "Motilal Oswal initiated coverage of Poly Medicure with a Buy rating and a ₹2,360 target, citing international sales recovery, product launches and acquisitions. It expects revenue to grow 21% annually through FY29, with cardiology, orthopaedics and dialysis offering additional opportunities.",
-   "body": "Motilal Oswal initiated coverage of Poly Medicure with a Buy rating and a ₹2,360 target, citing international sales recovery, product launches and acquisitions. It expects revenue to grow 21% annually through FY29, with cardiology, orthopaedics and dialysis offering additional opportunities.",
-   "source": "Mint Markets",
-   "feed_type": "news",
-   "queued_at": "2026-12-24T12:48:43.434148+00:00",
-   "attempts": 0
-  },
-  {
-   "title": "Double Dhamaka! Shukra Medtech announces bonus issue and dividend payout; stock rockets 250% in 2026",
-   "url": "https://www.livemint.com/market/stock-market-news/double-dhamaka-shukra-medtech-announces-bonus-issue-and-dividend-payout-stock-rockets-250-in-2026-11798109472803.html",
-   "summary": "Shukra Medtech bonus issue, dividend: The board Shukra Medtech has announced a bonus issue in the ratio of 1:1. The record date for bonus is yet to be announced. Additionally, Shukra Medtech has also declared an interim dividend of Re 0.50 per share and set January 11 as the record date.",
-   "body": "Shukra Medtech bonus issue, dividend: The board Shukra Medtech has announced a bonus issue in the ratio of 1:1. The record date for bonus is yet to be announced. Additionally, Shukra Medtech has also declared an interim dividend of Re 0.50 per share and set January 11 as the record date.",
-   "source": "Mint Markets",
-   "feed_type": "news",
-   "queued_at": "2026-12-24T12:48:43.434151+00:00",
-   "attempts": 0
-  },
-  {
-   "title": "Gadgets to detect rhenium in gold not reliable; GoldSense not approved by BIS: Govt",
-   "url": "https://www.thehindubusinessline.com/markets/gold/gadgets-to-detect-rhenium-in-gold-not-reliable-goldsense-not-approved-by-bis-govt/article71852393.ece",
-   "summary": "Government says BIS-tested methods, not GoldSense, will reliably detect rhenium adulteration; upgrades to labs and new tech to be rolled out in three months",
-   "body": "Government says BIS-tested methods, not GoldSense, will reliably detect rhenium adulteration; upgrades to labs and new tech to be rolled out in three months",
+   "title": "Fintech stocks end lower as UPI MDR remains deferred",
+   "url": "https://www.thehindubusinessline.com/markets/stock-markets/fintech-shares-slide-as-upi-mdr-stays-on-hold/article71852225.ece",
+   "summary": "The proposed charges would apply to merchants and banks, affect about 4% of merchant transactions and remain barred from consumer pass-through",
+   "body": "The proposed charges would apply to merchants and banks, affect about 4% of merchant transactions and remain barred from consumer pass-through",
    "source": "BusinessLine Markets",
    "feed_type": "news",
-   "queued_at": "2026-12-24T12:48:43.434154+00:00",
+   "queued_at": "2026-12-24T15:07:53.603079+00:00",
    "attempts": 0
   },
   {
-   "title": "Nifty, Sensex fall 1% as selling hits IT, FMCG before Christmas",
-   "url": "https://www.thehindubusinessline.com/markets/nifty-sensex-fall-1-as-selling-hits-it-fmcg-before-christmas/article71852498.ece",
-   "summary": "The Nifty fell 245.60 to 25,280.40 and the Sensex dropped 786.13 to 82,179.20 on weekly expiry. For the week, Nifty down 1.74% and Sensex 1,513 points",
-   "body": "The Nifty fell 245.60 to 25,280.40 and the Sensex dropped 786.13 to 82,179.20 on weekly expiry. For the week, Nifty down 1.74% and Sensex 1,513 points",
+   "title": "Broker’s Call: Coromandel International (Buy)",
+   "url": "https://www.thehindubusinessline.com/markets/brokers-call-coromandel-international-buy/article71852369.ece",
+   "summary": "PL Capital",
+   "body": "PL Capital",
    "source": "BusinessLine Markets",
    "feed_type": "news",
-   "queued_at": "2026-12-24T12:48:43.434156+00:00",
+   "queued_at": "2026-12-24T15:07:53.603105+00:00",
    "attempts": 0
   },
   {
-   "title": "UJIN Pharma shares end with 9% listing gains",
-   "url": "https://www.thehindubusinessline.com/markets/ujin-pharma-shares-end-with-9-listing-gains/article71852474.ece",
-   "summary": "The ₹293 crore IPO drew 9.69 times subscription, with NII bids at 16.35 times and retail demand at 4.16 times",
-   "body": "The ₹293 crore IPO drew 9.69 times subscription, with NII bids at 16.35 times and retail demand at 4.16 times",
+   "title": "Broker’s Call: Honasa Consumer (Buy)",
+   "url": "https://www.thehindubusinessline.com/markets/brokers-call-honasa-consumer-buy/article71852340.ece",
+   "summary": "Elara Securities",
+   "body": "Elara Securities",
    "source": "BusinessLine Markets",
    "feed_type": "news",
-   "queued_at": "2026-12-24T12:48:43.434161+00:00",
+   "queued_at": "2026-12-24T15:07:53.603110+00:00",
    "attempts": 0
   },
   {
-   "title": "Carlsberg India shares close 18.54% higher; brokerages initiate coverage with buy calls",
-   "url": "https://www.thehindubusinessline.com/markets/carlsberg-india-shares-close-1854-higher-brokerages-initiate-coverage-with-buy-calls/article71852416.ece",
-   "summary": "The shares listed at ₹510 on the BSE and ₹509 on the NSE. They subsequently settled at ₹503.80 on both exchanges",
-   "body": "The shares listed at ₹510 on the BSE and ₹509 on the NSE. They subsequently settled at ₹503.80 on both exchanges",
+   "title": "TVS Motor completes acquisition of 100% equity shares in STPL Trading and Services Pvt Ltd",
+   "url": "https://www.thehindubusinessline.com/markets/tvs-motor-completes-acquisition-of-100-equity-shares-in-stpl-trading-and-services-pvt-ltd/article71852730.ece",
+   "summary": "The transaction featured prominently in the ongoing family assets dispute case between Venu Srinivasan and his daughter Lakshmi Venu.",
+   "body": "The transaction featured prominently in the ongoing family assets dispute case between Venu Srinivasan and his daughter Lakshmi Venu.",
    "source": "BusinessLine Markets",
    "feed_type": "news",
-   "queued_at": "2026-12-24T12:48:43.434164+00:00",
+   "queued_at": "2026-12-24T15:07:53.603114+00:00",
    "attempts": 0
-  },
-  {
-   "title": "Hotel Polo Towers share price ends 10% below IPO price on debut day",
-   "url": "https://www.thehindubusinessline.com/markets/hotel-polo-towers-share-price-ends-10-below-ipo-price-on-debut-day/article71852484.ece",
-   "summary": "The ₹418 crore IPO drew 1.09 times subscription, led by qualified institutional buyers, while retail investors subscribed to just 0.35 times",
-   "body": "The ₹418 crore IPO drew 1.09 times subscription, led by qualified institutional buyers, while retail investors subscribed to just 0.35 times",
-   "source": "BusinessLine Markets",
-   "feed_type": "news",
-   "queued_at": "2026-12-24T12:48:43.434168+00:00",
-   "attempts": 0
-  },
-  {
-   "title": "Sensex today | Stock Market Highlights: Sensex drops 786 points, Nifty sheds 246; broader market sees more losers than gainers",
-   "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-24th-december-2026/article71849509.ece",
-   "summary": "Sensex, Nifty, Share Prices Highlights: Persistent inflation concerns, elevated US bond yields and weakness in IT and FMCG stocks triggered broad-based selling across domestic equity markets.",
-   "body": "Sensex, Nifty, Share Prices Highlights: Persistent inflation concerns, elevated US bond yields and weakness in IT and FMCG stocks triggered broad-based selling across domestic equity markets.",
-   "source": "BusinessLine Markets",
-   "feed_type": "news",
-   "queued_at": "2026-12-24T12:48:43.434170+00:00",
-   "attempts": 0
-  },
-  {
-   "title": "Rupee falls 21 paise to close at 93.00 against US dollar",
-   "url": "https://www.thehindubusinessline.com/markets/forex/rupee-falls-21-paise-to-close-at-9300-against-us-dollar/article71852453.ece",
-   "summary": "The rupee opened at 92.81 per USD in the interbank market, trading from a high of 92.71 to a low of 93.00",
-   "body": "The rupee opened at 92.81 per USD in the interbank market, trading from a high of 92.71 to a low of 93.00",
-   "source": "BusinessLine Markets",
-   "feed_type": "news",
-   "queued_at": "2026-12-24T12:48:43.434172+00:00",
-   "attempts": 0
-  },
-  {
-   "title": "Carlsberg Share Price Highlights: Shares settle with 18.5% listing gains",
-   "url": "https://www.thehindubusinessline.com/markets/carlsberg-share-price-carlsberg-ipo-listing-live-updates-dec-24/article71848268.ece",
-   "summary": "Carlsberg IPO listing today, Carlsberg share price live updates: Stay tuned to businessline for more updates",
-   "body": "Carlsberg IPO listing today, Carlsberg share price live updates: Stay tuned to businessline for more updates",
-   "source": "BusinessLine Markets",
-   "feed_type": "news",
-   "queued_at": "2026-12-24T12:48:43.434174+00:00",
-   "attempts": 0
-  },
-  {
-   "title": "APPL Containers stock settles 19% above ₹819 IPO price",
-   "url": "https://www.thehindubusinessline.com/markets/stock-markets/appl-containers-stock-settles-19-above-819-ipo-price/article71852441.ece",
-   "summary": "The stock listed at ₹865 on the BSE, a 5.62% premium over the IPO issue price of ₹819. On the NSE, the shares began trading at ₹850, marking a premium of 3.79%",
-   "body": "The stock listed at ₹865 on the BSE, a 5.62% premium over the IPO issue price of ₹819. On the NSE, the shares began trading at ₹850, marking a premium of 3.79%",
-   "source": "BusinessLine Markets",
-   "feed_type": "news",
-   "queued_at": "2026-12-24T12:48:43.434177+00:00",
-   "attempts": 0
-  },
-  {
-   "title": "Safe Harbour Stays, AI Policy Next: Vaishnaw’s Big Message To Tech Platforms",
-   "url": "https://www.ndtvprofit.com/technology/safe-harbour-stays-ai-policy-next-vaishnaw-s-big-message-to-tech-platforms-12508620#publisher=newsstand",
-   "summary": "India is considering stricter obligations for social media platforms, VPN providers and AI services.",
-   "body": "India is considering stricter obligations for social media platforms, VPN providers and AI services.",
-   "source": "NDTV Profit",
-   "feed_type": "news",
-   "queued_at": "2026-12-24T12:50:14.971164+00:00",
-   "attempts": 1
   }
  ],
  "policy": [
   {
-   "title": "पर्यावरण, वन और जलवायु परिवर्तन मंत्रालय",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354835",
+   "title": "लद्दाख में एकलव्य मॉडल आवासीय विद्यालयों को आरंभ करना",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354936",
    "summary": "",
    "body": "",
    "source": "PIB Ministry of Finance",
    "feed_type": "policy",
-   "queued_at": "2026-12-24T12:48:43.434181+00:00",
+   "queued_at": "2026-12-24T15:07:53.603119+00:00",
    "attempts": 0
   },
   {
-   "title": "केंद्रीय मंत्रिमंडल ने सार्वजनिक-निजी भागीदारी (हाइब्रिड एन्युइटी मॉडल) के तहत ओडिशा में दो नई रेल लाइनों को मंजूरी दी, भारतीय रेल के मौजूदा नेटवर्क में लगभग 163 किलोमीटर की वृद्धि होगी",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354698",
+   "title": "पश्चिम बंगाल में एकलव्य मॉडल आवासीय विद्यालयों की स्थापना",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354948",
    "summary": "",
    "body": "",
    "source": "PIB Ministry of Finance",
    "feed_type": "policy",
-   "queued_at": "2026-12-24T12:48:43.434183+00:00",
+   "queued_at": "2026-12-24T15:07:53.603123+00:00",
    "attempts": 0
   },
   {
-   "title": "मंत्रिमंडल ने तेलंगाना और आंध्र प्रदेश राज्यों में NH-65 के हैदराबाद-विजयवाड़ा खंड (कुल लंबाई 226.30 किमी) को BOT (टोल) मोड पर 6-लेन बनाने की मंजूरी दी, कुल पूंजीगत लागत 10,287.08 करोड़ रुपये",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354761",
+   "title": "नवंबर 2026 में भारतीय इस्पात उद्योग का प्रदर्शन तेज़ी से बढ़ा",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354898",
    "summary": "",
    "body": "",
    "source": "PIB Ministry of Finance",
    "feed_type": "policy",
-   "queued_at": "2026-12-24T12:48:43.434185+00:00",
+   "queued_at": "2026-12-24T15:07:53.603128+00:00",
    "attempts": 0
   },
   {
-   "title": "मंत्रिमंडल ने तेलंगाना और आंध्र प्रदेश राज्यों में NH-65 के हैदराबाद-विजयवाड़ा खंड (कुल लंबाई 226.30 किमी) को BOT (टोल) मोड पर 6-लेन बनाने की मंजूरी दी, कुल पूंजीगत लागत 10,287.08 करोड़ रुपये",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354758",
+   "title": "आश्रम स्कूलों का कार्यकरण",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354940",
    "summary": "",
    "body": "",
    "source": "PIB Ministry of Finance",
    "feed_type": "policy",
-   "queued_at": "2026-12-24T12:48:43.434187+00:00",
+   "queued_at": "2026-12-24T15:07:53.603133+00:00",
+   "attempts": 0
+  },
+  {
+   "title": "“वन धन विकास केंद्र”",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2354947",
+   "summary": "",
+   "body": "",
+   "source": "PIB Ministry of Finance",
+   "feed_type": "policy",
+   "queued_at": "2026-12-24T15:07:53.603136+00:00",
    "attempts": 0
   }
  ],
@@ -3009,10 +2909,280 @@
   {
    "title": "Big GST Decision Coming In January? Officers' Panel May Recommend Changes On Input Tax Credit",
    "at": "2026-12-24T12:50:14.971159+00:00"
+  },
+  {
+   "title": "Government warns that some gold testing gadgets are not reliable",
+   "at": "2026-12-24T15:11:27.718642+00:00",
+   "headline": true
+  },
+  {
+   "title": "Track your FDs, shares, and mutual funds in one statement",
+   "at": "2026-12-24T15:11:27.719186+00:00",
+   "headline": true
+  },
+  {
+   "title": "Get automatic compensation if your digital payment fails",
+   "at": "2026-12-24T15:11:27.720258+00:00",
+   "headline": true
+  },
+  {
+   "title": "New RBI rules ensure faster resolution for failed digital payments",
+   "at": "2026-12-24T15:11:27.720837+00:00",
+   "headline": true
+  },
+  {
+   "title": "Understanding when gifts become taxable for your family",
+   "at": "2026-12-24T15:11:27.721618+00:00",
+   "headline": true
+  },
+  {
+   "title": "Two companies receive regulatory approval for upcoming IPOs",
+   "at": "2026-12-24T15:11:27.722142+00:00",
+   "headline": true
+  },
+  {
+   "title": "Beating all odds! Nifty Pharma rallies over 38% in 2026, emerges as top sectoral performer: Will the gains hold in 2027?",
+   "at": "2026-12-24T15:11:27.722306+00:00"
+  },
+  {
+   "title": "Stock split: Up to 1000% return in 3 yrs! 2 multibagger stocks to split before 2026 ends - Do you own? Check record date",
+   "at": "2026-12-24T15:11:27.722308+00:00"
+  },
+  {
+   "title": "Gold financier stocks under pressure: Muthoot Finance, Manappuram, IIFL fall up to 35% in 2026; buy or sell?",
+   "at": "2026-12-24T15:11:27.722310+00:00"
+  },
+  {
+   "title": "800% rally in 7 years! Why is Motilal Oswal betting on this multibagger stock with 20% upside? Key growth triggers",
+   "at": "2026-12-24T15:11:27.722311+00:00"
+  },
+  {
+   "title": "Double Dhamaka! Shukra Medtech announces bonus issue and dividend payout; stock rockets 250% in 2026",
+   "at": "2026-12-24T15:11:27.722313+00:00"
+  },
+  {
+   "title": "Nifty, Sensex fall 1% as selling hits IT, FMCG before Christmas",
+   "at": "2026-12-24T15:11:27.722315+00:00"
+  },
+  {
+   "title": "UJIN Pharma shares end with 9% listing gains",
+   "at": "2026-12-24T15:11:27.722316+00:00"
+  },
+  {
+   "title": "Carlsberg India shares close 18.54% higher; brokerages initiate coverage with buy calls",
+   "at": "2026-12-24T15:11:27.722318+00:00"
+  },
+  {
+   "title": "Hotel Polo Towers share price ends 10% below IPO price on debut day",
+   "at": "2026-12-24T15:11:27.722319+00:00"
+  },
+  {
+   "title": "Sensex today | Stock Market Highlights: Sensex drops 786 points, Nifty sheds 246; broader market sees more losers than gainers",
+   "at": "2026-12-24T15:11:27.722320+00:00"
+  },
+  {
+   "title": "Rupee falls 21 paise to close at 93.00 against US dollar",
+   "at": "2026-12-24T15:11:27.722322+00:00"
+  },
+  {
+   "title": "Carlsberg Share Price Highlights: Shares settle with 18.5% listing gains",
+   "at": "2026-12-24T15:11:27.722323+00:00"
+  },
+  {
+   "title": "APPL Containers stock settles 19% above ₹819 IPO price",
+   "at": "2026-12-24T15:11:27.722324+00:00"
+  },
+  {
+   "title": "Safe Harbour Stays, AI Policy Next: Vaishnaw’s Big Message To Tech Platforms",
+   "at": "2026-12-24T15:11:27.722326+00:00"
+  },
+  {
+   "title": "US stocks open higher as US-China trade truce brings Christmas cheer",
+   "at": "2026-12-24T15:11:27.722327+00:00"
+  },
+  {
+   "title": "US Stock Market live: Wall Street opens higher as US-China trade truce extension lifts sentiment",
+   "at": "2026-12-24T15:11:27.722328+00:00"
+  },
+  {
+   "title": "GQG's Big India U-Turn: From Rs 37,000 Crore Bet to Heavy Selling",
+   "at": "2026-12-24T15:11:27.722330+00:00"
+  },
+  {
+   "title": "Oil prices, corporate flows push rupee to sharpest weekly fall in sixteen",
+   "at": "2026-12-24T15:11:27.722331+00:00"
+  },
+  {
+   "title": "Gold prices face fresh pressure as Fed rate hike bets rise: Should Indian investors buy, hold or wait?",
+   "at": "2026-12-24T15:11:27.722332+00:00"
+  },
+  {
+   "title": "₹19,133 monthly outgo? Indian MBBS student's expenses reveal cost of living beyond college in Kyrgyzstan | Video",
+   "at": "2026-12-24T15:11:27.722334+00:00"
+  },
+  {
+   "title": "India's top pension fund shifts investment strategy as bond yields turn attractive",
+   "at": "2026-12-24T15:11:27.722335+00:00"
+  },
+  {
+   "title": "Planning to invest in fixed deposits in the New Year? Which bank offers the highest interest rates?",
+   "at": "2026-12-24T15:11:27.722336+00:00"
+  },
+  {
+   "title": "US Stock Market Today: Nasdaq Up 0.6%, Dow Jumps 160 Points At Open As Investors Bet On Santa Rally",
+   "at": "2026-12-24T15:11:27.722337+00:00"
+  },
+  {
+   "title": "AI That Improves Itself? Why India's Consultation Paper Flags 'Emergent' AI Risks",
+   "at": "2026-12-24T15:11:27.722339+00:00"
+  },
+  {
+   "title": "Should India’s AI Safety Institute Get Powers To Test AI Models Before Launch? Govt Seeks Views",
+   "at": "2026-12-24T15:11:27.722340+00:00"
+  },
+  {
+   "title": "Gulf Of Oman Attack: 2 Indian Sailors Missing After Projectile Hits Oil Tanker",
+   "at": "2026-12-24T15:11:27.722341+00:00"
+  },
+  {
+   "title": "AI Deciding Your Loan Or Job? India Wants Safeguards For 'Consequential' AI Decisions",
+   "at": "2026-12-24T15:11:27.722343+00:00"
+  },
+  {
+   "title": "SEBI Flags Lapses In Sundaram-Clayton's Company Secretary Appointment, Could Seek His Removal",
+   "at": "2026-12-24T15:11:27.722344+00:00"
+  },
+  {
+   "title": "Smoke Fills Passenger Plane Cabin, Flight Returns To Airport 18 Minutes After Take-Off",
+   "at": "2026-12-24T15:11:27.722345+00:00"
+  },
+  {
+   "title": "Harry Potter and the Philosopher's Stone Release: Plot, Cast; When, Where To Watch Season 1 Episodes 1, 2?",
+   "at": "2026-12-24T15:11:27.722346+00:00"
+  },
+  {
+   "title": "'Some Nudes Have Been Leaked': Badshah's Reaction To Samay Raina On Koffee With Karan 9 Is Unexpected",
+   "at": "2026-12-24T15:11:27.722347+00:00"
+  },
+  {
+   "title": "India's Property Market Heads Into 2027 On Firm Ground",
+   "at": "2026-12-24T15:11:27.722349+00:00"
+  },
+  {
+   "title": "From 'K-K-K-Kiran' To 'Darr Nahi, Dehshat Hoon': Shah Rukh Khan's Darr Legacy Comes Full Circle With King",
+   "at": "2026-12-24T15:11:27.722350+00:00"
+  },
+  {
+   "title": "Funds For Women's Cash Scheme But Not Pensions? Why High Court Stayed Two Punjab Schemes Ahead Of Polls",
+   "at": "2026-12-24T15:11:27.722351+00:00"
+  },
+  {
+   "title": "Spotify Down On Christmas Eve: Users In India, UK, US Say Music Cuts Off Within Seconds",
+   "at": "2026-12-24T15:11:27.722353+00:00"
+  },
+  {
+   "title": "Claude's Web Traffic Jumps 508%, Gemini Grows 353% As ChatGPT Loses Market Share: Study",
+   "at": "2026-12-24T15:11:27.722354+00:00"
+  },
+  {
+   "title": "Samsung’s Top India Executive Summoned In Tax Evasion Probe Over OLED TV Parts: Report",
+   "at": "2026-12-24T15:11:27.722356+00:00"
+  },
+  {
+   "title": "No AI Law Yet, But Rules For AI Agents On Cards: 7 Key Ideas In MeitY's Consultation Paper",
+   "at": "2026-12-24T15:11:27.722357+00:00"
+  },
+  {
+   "title": "Captain Smit Machchhar Recalls Flydubai Cockpit Attack, Says He Is Grateful For Support",
+   "at": "2026-12-24T15:11:27.722359+00:00"
+  },
+  {
+   "title": "Cyient DLM shares up 124% in 2026; firm cuts FY27 growth outlook, lowers margin guidance: What’s behind cautious stance?",
+   "at": "2026-12-24T15:11:27.722360+00:00"
+  },
+  {
+   "title": "500% return in 5 years: BEL bags ₹1034 crore order in less than 2 weeks- Buy Navratna defence PSU stock? Target price",
+   "at": "2026-12-24T15:11:27.722361+00:00"
+  },
+  {
+   "title": "Pulse of the Street: Benchmarks extend weekly losses as foreign investors turn sellers",
+   "at": "2026-12-24T15:11:27.722363+00:00"
+  },
+  {
+   "title": "GMDC share price today: Shares surge 7.5% on massive volume spike, snap 3-week losing streak. What triggered rally?",
+   "at": "2026-12-24T15:11:27.722364+00:00"
+  },
+  {
+   "title": "CDSL hits 20 crore demat accounts milestone; what does it mean for investors and should you buy its stock?",
+   "at": "2026-12-24T15:11:27.722365+00:00"
+  },
+  {
+   "title": "Dividend kings: Coal India, NMDC, NALCO or Hindustan Zinc - which metal and mining stock paid the most in 2026?",
+   "at": "2026-12-24T15:11:27.722367+00:00"
+  },
+  {
+   "title": "ER&D firm Quest Global files papers for ₹10,766-crore IPO",
+   "at": "2026-12-24T15:11:27.722368+00:00"
+  },
+  {
+   "title": "Mahogany Singapore sells ₹186-crore stake in TVS Supply Chain Solutions through bulk deal",
+   "at": "2026-12-24T15:11:27.722370+00:00"
+  },
+  {
+   "title": "SEBI proposes wider automated trading curbs to prevent insider trading",
+   "at": "2026-12-24T15:11:27.722371+00:00"
+  },
+  {
+   "title": "South India tea output set for a sharper decline in Q1 2027 amid dry spell",
+   "at": "2026-12-24T15:11:27.722373+00:00"
+  },
+  {
+   "title": "SEBI proposes wider trading restrictions ahead of mergers, acquisitions, fundraising",
+   "at": "2026-12-24T15:11:27.722374+00:00"
+  },
+  {
+   "title": "SEBI’s FPI disclosure rollback unlikely to undo past forced exits",
+   "at": "2026-12-24T15:11:27.722375+00:00"
+  },
+  {
+   "title": "Gadgets to detect rhenium in gold not reliable; GoldSense not approved by BIS: Govt",
+   "at": "2026-12-24T15:11:27.722377+00:00"
+  },
+  {
+   "title": "Bank FDs, shares and mutual funds in one statement: How to check all your investments online with CDSL’s new facility",
+   "at": "2026-12-24T15:11:27.722378+00:00"
+  },
+  {
+   "title": "CM Kamal Yojana: Over 3 crore apply for ₹20,000 aid; here’s why your name may be missing and how to fix it",
+   "at": "2026-12-24T15:11:27.722380+00:00"
+  },
+  {
+   "title": "Bank holiday tomorrow, 25 December: SBI, HDFC Bank, ICICI branches shut across India; check when banks will reopen",
+   "at": "2026-12-24T15:11:27.722381+00:00"
+  },
+  {
+   "title": "Failed UPI transactions: RBI mandates ₹100 compensation for every day of delay",
+   "at": "2026-12-24T15:11:27.722383+00:00"
+  },
+  {
+   "title": "RBI asks banks, non-banks to resolve failed digital transactions within prescribed turn around time; sets compensation at ₹100/ day to customers for delay",
+   "at": "2026-12-24T15:11:27.722384+00:00"
+  },
+  {
+   "title": "Madras High Court quashes tax demands on Tamilnad Mercantile Bank and Karur Vysya Bank",
+   "at": "2026-12-24T15:11:27.722386+00:00"
+  },
+  {
+   "title": "Budget 2027: When Does A Gift Become Taxable? The Rs 50,000 Rule Explained",
+   "at": "2026-12-24T15:11:27.722388+00:00"
+  },
+  {
+   "title": "Baanganga Gold, Vardaan Biotech secure SEBI's nod to launch IPOs",
+   "at": "2026-12-24T15:11:27.722389+00:00"
   }
  ],
  "edition": {
   "day": "2026-12-24",
-  "read": 299
+  "read": 350
  }
 }
