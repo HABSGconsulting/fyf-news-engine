@@ -1,15 +1,6 @@
 {
   "runs": [
     {
-      "run_id": "2026-11-04T02:45:29.735435+05:30",
-      "status": "skipped",
-      "posts_published": 0,
-      "policy_published": 0,
-      "items_seen": 0,
-      "items_skipped": 0,
-      "more_reads": 0
-    },
-    {
       "run_id": "2026-11-04T07:12:08.217288+05:30",
       "status": "ok",
       "posts_published": 1,
@@ -30572,6 +30563,72 @@
         "call gemini-3.1-flash-lite": 5
       },
       "desk_notes": 5
+    },
+    {
+      "run_id": "2026-12-24T23:27:35.245187+05:30",
+      "status": "ok",
+      "posts_published": 3,
+      "policy_published": 0,
+      "items_seen": 15,
+      "items_evaluated": 3,
+      "items_skipped": 9,
+      "views_filtered": 2,
+      "learn_links_matched": 0,
+      "policy_seen": 1,
+      "policy_evaluated": 1,
+      "policy_skipped": 1,
+      "repeats_dropped": 3,
+      "items_detail": [
+        {
+          "title": "Check your bank account for any unknown transactions",
+          "score": 9,
+          "gate": "Impact post + Premium + Blog",
+          "content_type": "news",
+          "persona": "retail_borrower",
+          "category": "regulatory",
+          "actionability": 2,
+          "behavioral_risk": "high"
+        },
+        {
+          "title": "Stay alert as banks report cyber security concerns",
+          "score": 10,
+          "gate": "Impact post + Premium + Blog",
+          "content_type": "news",
+          "persona": "retail_borrower",
+          "category": "regulatory",
+          "actionability": 2,
+          "behavioral_risk": "medium"
+        },
+        {
+          "title": "Delhi to Haridwar travel time to reduce soon",
+          "score": 8,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "retail_borrower",
+          "category": "macro",
+          "actionability": 1,
+          "behavioral_risk": "low"
+        }
+      ],
+      "policy_detail": [
+        {
+          "title": "",
+          "score": 1,
+          "effect": "none",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        }
+      ],
+      "queued_news": 0,
+      "queued_policy": 0,
+      "ai": {
+        "call gemini-3.5-flash-lite": 3,
+        "503 gemini-3.5-flash-lite": 2,
+        "call gemini-3.1-flash-lite": 4
+      },
+      "desk_notes": 3
     }
   ]
 }
