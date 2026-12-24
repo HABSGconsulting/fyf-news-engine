@@ -4,7 +4,7 @@ import json
 import pytest
 import yaml
 
-from src.compliance.filter import check_post, check_text, quarantine
+from src.compliance.filter import check_headline, check_post, check_text, quarantine
 from tests import test_resilience as pipeline_tests
 
 run = pipeline_tests.run          # the same fake pipeline
@@ -145,3 +145,34 @@ def test_every_story_prompt_carries_the_hard_rules(name):
     with open(f"src/ai/prompts/{name}", encoding="utf-8") as f:
         prompt = f.read()
     assert "HARD RULES" in prompt and "book profits" in prompt and "assured yields or returns" in prompt
+
+
+@pytest.mark.parametrize("title", [
+    "Tata Motors shares slide 10% after JLR guidance cut",
+    "NSE IPO draws strong interest with Rs 6,746 crore anchor book",
+    "Xtranet Technologies IPO opens July 23: Price band set at Rs 120-127",
+    "Emami announces Rs 282 crore share buyback at 29% premium",
+    "Last chance to buy TCS shares for Rs 12 dividend",
+    "Zee Entertainment gets SAT relief; stock jumps 8%",
+    "एनएसई का आईपीओ खुला",
+])
+def test_company_and_issue_headlines_are_held(title):
+    assert check_headline(title), title
+
+
+@pytest.mark.parametrize("title", [
+    "SEBI eases IPO rules: More flexibility for companies until March 2027",
+    "Auto stocks slide as September sales data misses expectations",
+    "US bond market volatility: What the surprise buyback means for you",
+    "CCI approves acquisition of shares in Romsons Group by Jongsong Investments",
+    "Half of Nifty 500 stocks down in 2026; time to pivot?",
+    "APEDA launches scheme for FPOs and FPCs",
+    "RBI holds repo rate steady",
+])
+def test_market_and_rule_headlines_pass(title):
+    assert not check_headline(title), title
+
+
+def test_a_rule_change_passes_with_its_hindi_headline():
+    post = "---\ntitle: 'SEBI eases IPO rules'\ntitle_hi: 'आईपीओ नियम आसान'\n---\nBody\n"
+    assert check_post(post) == []

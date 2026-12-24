@@ -2,6 +2,7 @@
 from datetime import datetime, timezone
 from src.ai.schema import MoreReadsItem
 from config.settings import MORE_READS_DATA_PATH
+from src.compliance.filter import check_headline
 
 
 def _ys(v) -> str:
@@ -23,10 +24,12 @@ def build_more_reads(items: list[MoreReadsItem], run_dt: datetime | None = None)
 
     lines = ["items:"]
     for item in items:
+        if check_headline(item.title):      # one company's shares or a public issue
+            continue
         lines.append(f"  - title: {_ys(item.title)}")
         lines.append(f"    url: {_ys(item.url)}")
         lines.append(f"    one_liner: {_ys(item.one_liner)}")
         lines.append(f"    category: {_ys(item.category.value)}")
 
-    content = "\n".join(lines) + "\n"
+    content = ("\n".join(lines) if len(lines) > 1 else "items: []") + "\n"
     return rel_path, content
