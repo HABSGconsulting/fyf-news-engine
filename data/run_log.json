@@ -1,72 +1,6 @@
 {
   "runs": [
     {
-      "run_id": "2026-11-05T14:03:16.282128+05:30",
-      "status": "ok",
-      "posts_published": 0,
-      "policy_published": 2,
-      "items_seen": 25,
-      "items_evaluated": 0,
-      "items_skipped": 15,
-      "views_filtered": 2,
-      "more_reads": 5,
-      "learn_links_matched": 0,
-      "policy_seen": 6,
-      "policy_evaluated": 6,
-      "policy_skipped": 4,
-      "items_detail": [],
-      "policy_detail": [
-        {
-          "title": "NHRC intervention leads to establishment of gender-neutral cells in Hyderabad Central Prison.",
-          "score": 2,
-          "gate": "Skip entirely",
-          "ministry": "National Human Rights Commission",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        },
-        {
-          "title": "Prime Minister shares Sanskrit Subhashitam on truth and knowledge.",
-          "score": 1,
-          "gate": "Skip entirely",
-          "ministry": "Prime Minister's Office",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        },
-        {
-          "title": "Joint initiative by Rural Development and Animal Husbandry departments to strengthen livestock infrastructure.",
-          "score": 6,
-          "gate": "Policy Desk",
-          "ministry": "Ministry of Rural Development",
-          "horizon": "Cyclical (1-3Y)",
-          "material": false
-        },
-        {
-          "title": "Fourth Conference of Mining Ministers scheduled for November 2026 in Goa.",
-          "score": 2,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Mines",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        },
-        {
-          "title": "Guidelines released for identification of India's Other Effective Area-Based Conservation Measures (I-OECM).",
-          "score": 6,
-          "gate": "Policy Desk",
-          "ministry": "Ministry of Environment, Forest and Climate Change",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        },
-        {
-          "title": "IICA signs MoU with IAMC to promote alternative dispute resolution for Ease of Doing Business.",
-          "score": 4,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Corporate Affairs",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        }
-      ]
-    },
-    {
       "run_id": "2026-11-05T17:00:37.293065+05:30",
       "status": "ok",
       "posts_published": 0,
@@ -30928,6 +30862,26 @@
         "call gemini-3.5-flash-lite": 3
       },
       "desk_notes": 1
+    },
+    {
+      "run_id": "2026-12-26T02:21:40.887996+05:30",
+      "status": "skipped",
+      "posts_published": 0,
+      "policy_published": 0,
+      "items_seen": 0,
+      "items_evaluated": 0,
+      "items_skipped": 0,
+      "views_filtered": 0,
+      "learn_links_matched": 0,
+      "policy_seen": 0,
+      "policy_evaluated": 0,
+      "policy_skipped": 0,
+      "repeats_dropped": 0,
+      "items_detail": [],
+      "policy_detail": [],
+      "queued_news": 0,
+      "queued_policy": 0,
+      "ai": {}
     }
   ]
 }
