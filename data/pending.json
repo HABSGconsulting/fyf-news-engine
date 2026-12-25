@@ -1,5 +1,26 @@
 {
- "news": [],
+ "news": [
+  {
+   "title": "Hero MotoCorp, Maruti Suzuki, M&M, Tata Motors: Auto Sales Surge 19% In December, But Rural Demand Remains A Concern, Say Analysts",
+   "url": "https://www.ndtvprofit.com/markets/december-auto-sales-hero-motocorp-maruti-suzuki-m-m-tata-motors-auto-sales-surge-19-percent-in-december-but-rural-demand-remains-a-concern-say-analyst-12511334#publisher=newsstand",
+   "summary": "Auto sales December",
+   "body": "Auto sales December",
+   "source": "NDTV Profit",
+   "feed_type": "news",
+   "queued_at": "2026-12-25T08:09:33.509456+00:00",
+   "attempts": 1
+  },
+  {
+   "title": "'No Year-Round Airfare Caps Planned’: Government Says It Will Intervene When Needed",
+   "url": "https://www.ndtvprofit.com/economy/no-year-round-airfare-caps-planned-government-says-it-will-intervene-when-needed-12511027#publisher=newsstand",
+   "summary": "The government has clarified its position on airfare regulation in the Lok Sabha, saying it will step in when necessary but has no proposal to introduce year-round fare caps or restrict festival-season price increases.",
+   "body": "The government has clarified its position on airfare regulation in the Lok Sabha, saying it will step in when necessary but has no proposal to introduce year-round fare caps or restrict festival-season price increases.",
+   "source": "NDTV Profit",
+   "feed_type": "news",
+   "queued_at": "2026-12-25T08:09:33.509462+00:00",
+   "attempts": 1
+  }
+ ],
  "policy": [],
  "desk": [
   {
@@ -7,6 +28,13 @@
    "title": "Extra trains announced between Mumbai and Santragachi for December holidays",
    "facts": "Extra trains announced between Mumbai and Santragachi for December holidays\nCentral Railway announced special trains to manage holiday rush. Train number 01107 will leave Lokmanya Tilak Terminus at 8:20 p.m. on 25 December and 29 December.\nCentral Railway has announced extra holiday trains with specific departure dates and stops.\nPeople travelling between Mumbai and Santragachi during December.\nTrain number 01107 departs at 8:20 p.m.\nDeparture dates are 25 December and 29 December.\nProvides additional travel options during the busy holiday season.\n01107: train number\n8:20 p.m.: departure time",
    "queued_at": "2026-12-25T03:23:49.805899+00:00",
+   "attempts": 2
+  },
+  {
+   "url": "20261225-1338-sebi-invites-applications-for-184-officer-grade-a",
+   "title": "SEBI invites applications for 184 Officer Grade A posts",
+   "facts": "SEBI invites applications for 184 Officer Grade A posts\nThe Securities and Exchange Board of India has launched a recruitment drive to hire 184 officials to strengthen its workforce. Applications are invited for Officer Grade A posts across seven streams including General, Legal, and Information Technology. The online application link will be available from January 29.\nSEBI has announced 184 vacancies for Officer Grade A across seven streams with applications opening on January 29.\nJob seekers meeting the educational and age criteria.\nApplications open exclusively online on January 29.\nUpper age limit is 30 years as on December 31, 2026.\nSelection involves three phases including two online exams and an interview.\nIt offers a career opportunity for graduates and professionals looking to join the capital markets regulator.\n184: total vacancies\n30 years: upper age limit\nRs 1.93 lakh: starting gross monthly salary without accommodation",
+   "queued_at": "2026-12-25T08:09:58.324442+00:00",
    "attempts": 1
   }
  ],
@@ -3515,10 +3543,256 @@
   {
    "title": "Eighth pay panel is the next consumption trigger: Icra’s Aditi Nayar",
    "at": "2026-12-25T03:23:37.228085+00:00"
+  },
+  {
+   "title": "Protect your money and documents after bank cyberattacks",
+   "at": "2026-12-25T08:09:33.504784+00:00",
+   "headline": true
+  },
+  {
+   "title": "Get ₹100 per day automatically for delayed failed UPI reversals",
+   "at": "2026-12-25T08:09:33.505348+00:00",
+   "headline": true
+  },
+  {
+   "title": "Know tax rules and ownership limits on ancestral gold jewellery",
+   "at": "2026-12-25T08:09:33.505809+00:00",
+   "headline": true
+  },
+  {
+   "title": "Know your rights and steps to take after a cyber attack",
+   "at": "2026-12-25T08:09:33.506264+00:00",
+   "headline": true
+  },
+  {
+   "title": "Understand the goals and concerns surrounding the Bima Sugam insurance platform",
+   "at": "2026-12-25T08:09:33.506771+00:00",
+   "headline": true
+  },
+  {
+   "title": "Cyber incidents at several banks prompt safety checks for your money",
+   "at": "2026-12-25T08:09:33.507270+00:00",
+   "headline": true
+  },
+  {
+   "title": "Your flights to or from Srinagar may face weather delays",
+   "at": "2026-12-25T08:09:33.507753+00:00",
+   "headline": true
+  },
+  {
+   "title": "Gold prices fall nearly 30 percent from record high",
+   "at": "2026-12-25T08:09:33.508234+00:00",
+   "headline": true
+  },
+  {
+   "title": "Check record dates for upcoming dividends and buybacks next week",
+   "at": "2026-12-25T08:09:33.508747+00:00",
+   "headline": true
+  },
+  {
+   "title": "SEBI invites applications for 184 Officer Grade A posts",
+   "at": "2026-12-25T08:09:33.509235+00:00",
+   "headline": true
+  },
+  {
+   "title": "Up to 72% gains in 1 month! Cyberattack wave puts these 7 cybersecurity stocks on a tear. Own any?",
+   "at": "2026-12-25T08:09:33.509372+00:00"
+  },
+  {
+   "title": "Top 5 wealth destroyers of 2026 plunge up to 96% YoY: Check details",
+   "at": "2026-12-25T08:09:33.509376+00:00"
+  },
+  {
+   "title": "Japan's Nikkei falls as tech stocks mirror Wall Street losses",
+   "at": "2026-12-25T08:09:33.509377+00:00"
+  },
+  {
+   "title": "Rupee likely to hover near 92-94/$ as dollar stays firm: UBI",
+   "at": "2026-12-25T08:09:33.509379+00:00"
+  },
+  {
+   "title": "China's yuan weakens as US chip curbs threaten renewed trade tensions",
+   "at": "2026-12-25T08:09:33.509381+00:00"
+  },
+  {
+   "title": "Big Short’s Michael Burry places a bet on UK housing",
+   "at": "2026-12-25T08:09:33.509383+00:00"
+  },
+  {
+   "title": "Gold rate in Hyderabad today, December 25: 24K gold remains above ₹1.29 lakh per 10 grams; check 22K, 20K and 18K prices",
+   "at": "2026-12-25T08:09:33.509385+00:00"
+  },
+  {
+   "title": "Gold rate today Tanishq vs Malabar vs Kalyan Jewellers December 25, Christmas: How much does 22k gold cost in your city?",
+   "at": "2026-12-25T08:09:33.509387+00:00"
+  },
+  {
+   "title": "5 money things to do at right time: Buying gold, term insurance, health insurance, SIP investment, credit card shopping",
+   "at": "2026-12-25T08:09:33.509388+00:00"
+  },
+  {
+   "title": "10 best Christmas holiday destinations around the world that look straight out of a fairytale",
+   "at": "2026-12-25T08:09:33.509390+00:00"
+  },
+  {
+   "title": "Report shows home insurance demand among tenants jumps 128% in 2026: Key drivers",
+   "at": "2026-12-25T08:09:33.509391+00:00"
+  },
+  {
+   "title": "Dhanush Offers Prayers At Tirumala With Sons Amid Buzz Over Political Entry",
+   "at": "2026-12-25T08:09:33.509393+00:00"
+  },
+  {
+   "title": "Digital Governance Must Lower Cost Of Starting Businesses, Says Chief Economic Adviser",
+   "at": "2026-12-25T08:09:33.509394+00:00"
+  },
+  {
+   "title": "'Think Twice’: Vikas Khemani Warns Investors Against Chasing Social Media-Driven Stock Narratives After Xerox’s Stock Rally",
+   "at": "2026-12-25T08:09:33.509396+00:00"
+  },
+  {
+   "title": "OTT Releases This Weekend: Harry Potter, Mission: Cross 2, Haiwaan And More; Movies, Series To Watch",
+   "at": "2026-12-25T08:09:33.509397+00:00"
+  },
+  {
+   "title": "EQT-Backed Straive Files DRHP For Rs 3,000 Crore IPO, Existing Investors To Sell Shares",
+   "at": "2026-12-25T08:09:33.509399+00:00"
+  },
+  {
+   "title": "Budget 2027: Will A Tax Cut Fuel AC And Fridge Sales? Consumer Durables Stocks To Watch",
+   "at": "2026-12-25T08:09:33.509400+00:00"
+  },
+  {
+   "title": "Travelling To Mysuru? Bengaluru Traffic Police Issue Advisory Amid Heavy Traffic",
+   "at": "2026-12-25T08:09:33.509402+00:00"
+  },
+  {
+   "title": "Trump's Offshoring Order Explained: What US Firms Can And Cannot Do With India's GCCs",
+   "at": "2026-12-25T08:09:33.509404+00:00"
+  },
+  {
+   "title": "Malayalam, Tamil, Telugu OTT Releases This Weekend: Vrushakarma To Bachelor Party D'eux; Here's What To Watch",
+   "at": "2026-12-25T08:09:33.509405+00:00"
+  },
+  {
+   "title": "Euro's 2026 Rout Goes Beyond Dollar, Loses Ground Against Yen, Yuan And Pound",
+   "at": "2026-12-25T08:09:33.509407+00:00"
+  },
+  {
+   "title": "'They Better Behave': Trump Issues Christmas Day Warning To Iran Days After Ruling Out Immediate Strike",
+   "at": "2026-12-25T08:09:33.509408+00:00"
+  },
+  {
+   "title": "Centre Announces Rs 11,000 Crore Scheme To Boost Construction Equipment Manufacturing",
+   "at": "2026-12-25T08:09:33.509410+00:00"
+  },
+  {
+   "title": "Is India's AI Boom Delivering Results? PwC Report Reveals A Gap As Only Few Reach Advanced Maturity",
+   "at": "2026-12-25T08:09:33.509411+00:00"
+  },
+  {
+   "title": "'A Proud Parent': Karan Johar Praises Suhana Khan In King, Calls Her Shah Rukh Khan's 'Worthy Successor'",
+   "at": "2026-12-25T08:09:33.509412+00:00"
+  },
+  {
+   "title": "UFO Sighting? Canadian Police Investigate Reports Of Mysterious Flying Object",
+   "at": "2026-12-25T08:09:33.509414+00:00"
+  },
+  {
+   "title": "What Humans Need In The AI Era? Sridhar Vembu Says Human Taste Is The Most Precious Commodity",
+   "at": "2026-12-25T08:09:33.509415+00:00"
+  },
+  {
+   "title": "Tata Sons shareholding: Tata Steel, Tata Chemicals, TMPV, Tata Power, Tata Investment and 2 others own 11.9% stake",
+   "at": "2026-12-25T08:09:33.509416+00:00"
+  },
+  {
+   "title": "Last dividend shares of 2026: RVNL vs IRCON - Which railway PSU stock to buy before record date? Technical targets",
+   "at": "2026-12-25T08:09:33.509418+00:00"
+  },
+  {
+   "title": "Weak demand overshadows Ramco Cements’ calibrated expansion plans",
+   "at": "2026-12-25T08:09:33.509419+00:00"
+  },
+  {
+   "title": "China Stocks Erase Rally Sparked by Authorities’ Rare Midday Vow",
+   "at": "2026-12-25T08:09:33.509421+00:00"
+  },
+  {
+   "title": "US Markets: Christmas Stock market holiday today or not? Check NYSE, Nasdaq official calendar - know schedule",
+   "at": "2026-12-25T08:09:33.509422+00:00"
+  },
+  {
+   "title": "Best 10 bank stocks to buy: SBI, ICICI Bank, IDFC First Bank to Yes Bank — experts see up to 20% gain in 2027",
+   "at": "2026-12-25T08:09:33.509424+00:00"
+  },
+  {
+   "title": "RVNL vs IRFC vs RailTel vs IRCTC: Which railway PSU delivered better dividend in 2026? Cash payout, yield, other details",
+   "at": "2026-12-25T08:09:33.509425+00:00"
+  },
+  {
+   "title": "Xerox stock rises over 110%: How surge in cyberattacks is helping 120-year-old printing company",
+   "at": "2026-12-25T08:09:33.509427+00:00"
+  },
+  {
+   "title": "Oil industry seeks removal of windfall tax on fuel exports",
+   "at": "2026-12-25T08:09:33.509428+00:00"
+  },
+  {
+   "title": "Global investors return to Indian financial stocks, favour banks over NBFCs: Nuvama",
+   "at": "2026-12-25T08:09:33.509430+00:00"
+  },
+  {
+   "title": "Natural diamonds witnessing an uptrend after slowdown in recent years, says IGI",
+   "at": "2026-12-25T08:09:33.509431+00:00"
+  },
+  {
+   "title": "Cyberattacks on Indian banks: How to protect your money, Aadhaar, property papers and other important documents",
+   "at": "2026-12-25T08:09:33.509433+00:00"
+  },
+  {
+   "title": "CM Kamal Yojana online status: Over 3 crore registrations done; is your name on the list? Here's how to check",
+   "at": "2026-12-25T08:09:33.509434+00:00"
+  },
+  {
+   "title": "Failed UPI transactions to earn customers ₹100 per day: RBI makes automatic compensation mandatory",
+   "at": "2026-12-25T08:09:33.509436+00:00"
+  },
+  {
+   "title": "How much ancestral gold jewellery can you legally own? Check income tax rules, LTCG rate in India and documents needed",
+   "at": "2026-12-25T08:09:33.509437+00:00"
+  },
+  {
+   "title": "Bank of India cyber incident: What should you do if your account is hit by cyberattack? Know RBI's rules on refunds",
+   "at": "2026-12-25T08:09:33.509439+00:00"
+  },
+  {
+   "title": "Insurance premiums, Bima Sugam and hospital bills: Nilesh Sathe explains",
+   "at": "2026-12-25T08:09:33.509440+00:00"
+  },
+  {
+   "title": "Cyber threats hit Indian banks: What happened and how safe is your money",
+   "at": "2026-12-25T08:09:33.509442+00:00"
+  },
+  {
+   "title": "Flying To Or From Srinagar? IndiGo Warns Of Weather-Related Delays",
+   "at": "2026-12-25T08:09:33.509443+00:00"
+  },
+  {
+   "title": "Gold rate down nearly 30% from record high: Experts unveil investment strategy for 2027",
+   "at": "2026-12-25T08:09:33.509444+00:00"
+  },
+  {
+   "title": "Dividend, buyback, stock split next week: Vedanta Aluminium, Indian Oil, RVNL among 8 stocks to watch | Record dates",
+   "at": "2026-12-25T08:09:33.509446+00:00"
+  },
+  {
+   "title": "SEBI recruitment 2027: Regulator invites applications for 184 Officer Grade A posts",
+   "at": "2026-12-25T08:09:33.509447+00:00"
   }
  ],
  "edition": {
   "day": "2026-12-25",
-  "read": 49
+  "read": 102
  }
 }

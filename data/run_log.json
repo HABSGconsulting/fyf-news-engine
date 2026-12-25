@@ -1,125 +1,6 @@
 {
   "runs": [
     {
-      "run_id": "2026-11-04T18:47:56.977207+05:30",
-      "status": "ok",
-      "posts_published": 2,
-      "policy_published": 2,
-      "items_seen": 6,
-      "items_evaluated": 2,
-      "items_skipped": 0,
-      "views_filtered": 3,
-      "more_reads": 1,
-      "learn_links_matched": 0,
-      "policy_seen": 20,
-      "policy_evaluated": 10,
-      "policy_skipped": 8,
-      "items_detail": [
-        {
-          "title": "Nykaa profits surge 207% as revenue climbs 28% in Q2",
-          "score": 5,
-          "gate": "Impact post",
-          "content_type": "news",
-          "persona": "long_term_investor",
-          "category": "performance",
-          "actionability": 1,
-          "behavioral_risk": "medium"
-        },
-        {
-          "title": "Sahara refund: How to track your claim and fix errors online",
-          "score": 9,
-          "gate": "Impact post + Premium + Blog",
-          "content_type": "news",
-          "persona": "fixed_income_investor",
-          "category": "regulatory",
-          "actionability": 2,
-          "behavioral_risk": "low"
-        }
-      ],
-      "policy_detail": [
-        {
-          "title": "NITI Aayog and GIZ India sign implementation agreement for NDC-TIA Phase II to accelerate road freight decarbonization.",
-          "score": 3,
-          "gate": "Skip entirely",
-          "ministry": "NITI Aayog",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        },
-        {
-          "title": "Regional capacity building and awareness program on labor codes in Indore and Dhar region.",
-          "score": 2,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Labour and Employment",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        },
-        {
-          "title": "Awareness campaign on substance abuse rehabilitation.",
-          "score": 1,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Social Justice and Empowerment",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        },
-        {
-          "title": "TRAI launches 'Network Experience' platform for consumer feedback.",
-          "score": 3,
-          "gate": "Skip entirely",
-          "ministry": "TRAI",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        },
-        {
-          "title": "Resolution passed at the Conference of Chairpersons of Public Accounts Committees.",
-          "score": 2,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Parliamentary Affairs",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        },
-        {
-          "title": "Cabinet approves path for integration of Agniveers into defence forces.",
-          "score": 6,
-          "gate": "Policy Desk",
-          "ministry": "Ministry of Defence",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        },
-        {
-          "title": "Awareness camp for digital empowerment of pensioners in Prayagraj.",
-          "score": 2,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Personnel, Public Grievances and Pensions",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        },
-        {
-          "title": "Call for development of digital audit monitoring platform for state legislatures.",
-          "score": 3,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Parliamentary Affairs",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        },
-        {
-          "title": "Initiative for safe and dignified working conditions.",
-          "score": 2,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Labour and Employment",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        },
-        {
-          "title": "Cabinet approves continuation of Fast Track Special Courts for rape and POCSO cases for five years.",
-          "score": 6,
-          "gate": "Policy Desk",
-          "ministry": "Ministry of Law and Justice",
-          "horizon": "Structural (3-5Y+)",
-          "material": false
-        }
-      ]
-    },
-    {
       "run_id": "2026-11-04T21:20:17.883887+05:30",
       "status": "ok",
       "posts_published": 4,
@@ -30664,6 +30545,141 @@
         "call gemini-3.5-flash-lite": 4
       },
       "desk_notes": 4
+    },
+    {
+      "run_id": "2026-12-25T13:39:58.328819+05:30",
+      "status": "gemini_partial",
+      "posts_published": 9,
+      "policy_published": 0,
+      "items_seen": 51,
+      "items_evaluated": 10,
+      "items_skipped": 32,
+      "views_filtered": 6,
+      "learn_links_matched": 0,
+      "policy_seen": 0,
+      "policy_evaluated": 0,
+      "policy_skipped": 0,
+      "repeats_dropped": 3,
+      "items_detail": [
+        {
+          "title": "Protect your money and documents after bank cyberattacks",
+          "score": 9,
+          "gate": "Impact post + Premium + Blog",
+          "content_type": "news",
+          "persona": "new_investor",
+          "category": "behavioral",
+          "actionability": 2,
+          "behavioral_risk": "high"
+        },
+        {
+          "title": "Get \u20b9100 per day automatically for delayed failed UPI reversals",
+          "score": 10,
+          "gate": "Impact post + Premium + Blog",
+          "content_type": "news",
+          "persona": "new_investor",
+          "category": "macro",
+          "actionability": 2,
+          "behavioral_risk": "low"
+        },
+        {
+          "title": "Know tax rules and ownership limits on ancestral gold jewellery",
+          "score": 6,
+          "gate": "Impact post",
+          "content_type": "news",
+          "persona": "salaried_taxpayer",
+          "category": "taxation",
+          "actionability": 1,
+          "behavioral_risk": "medium"
+        },
+        {
+          "title": "Know your rights and steps to take after a cyber attack",
+          "score": 9,
+          "gate": "Impact post + Premium + Blog",
+          "content_type": "news",
+          "persona": "retail_borrower",
+          "category": "behavioral",
+          "actionability": 2,
+          "behavioral_risk": "high"
+        },
+        {
+          "title": "Understand the goals and concerns surrounding the Bima Sugam insurance platform",
+          "score": 7,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "salaried_taxpayer",
+          "category": "product",
+          "actionability": 1,
+          "behavioral_risk": "low"
+        },
+        {
+          "title": "Cyber incidents at several banks prompt safety checks for your money",
+          "score": 8,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "retail_borrower",
+          "category": "regulatory",
+          "actionability": 1,
+          "behavioral_risk": "high"
+        },
+        {
+          "title": "Your flights to or from Srinagar may face weather delays",
+          "score": 6,
+          "gate": "Impact post",
+          "content_type": "news",
+          "persona": "new_investor",
+          "category": "house",
+          "actionability": 1,
+          "behavioral_risk": "medium"
+        },
+        {
+          "title": "Gold prices fall nearly 30 percent from record high",
+          "score": 7,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "long_term_investor",
+          "category": "macro",
+          "actionability": 1,
+          "behavioral_risk": "low"
+        },
+        {
+          "title": "Check record dates for upcoming dividends and buybacks next week",
+          "score": 9,
+          "gate": "Impact post + Premium + Blog",
+          "content_type": "news",
+          "persona": "long_term_investor",
+          "category": "performance",
+          "actionability": 2,
+          "behavioral_risk": "low"
+        },
+        {
+          "title": "SEBI invites applications for 184 Officer Grade A posts",
+          "score": 9,
+          "gate": "Impact post + Premium + Blog",
+          "content_type": "news",
+          "persona": "salaried_taxpayer",
+          "category": "regulatory",
+          "actionability": 2,
+          "behavioral_risk": "low"
+        }
+      ],
+      "policy_detail": [],
+      "queued_news": 2,
+      "queued_policy": 0,
+      "ai": {
+        "call gemini-3.5-flash-lite": 11,
+        "bad_reply gemini-3.5-flash-lite": 1
+      },
+      "quarantined": [
+        {
+          "title": "Check record dates for upcoming dividends and buybacks next week",
+          "reasons": [
+            "public issue of one company: record date"
+          ],
+          "source": "https://www.livemint.com/market/stock-market-news/dividend-buyback-stock-split-next-week-vedanta-aluminium-indian-oil-rvnl-among-8-stocks-to-watch-record-dates-11798170094167.html",
+          "story": "20261225-1338-check-record-dates-for-upcoming-dividends-and-buybacks"
+        }
+      ],
+      "desk_notes": 8
     }
   ]
 }
