@@ -1,23 +1,6 @@
 {
   "runs": [
     {
-      "run_id": "2026-11-05T02:02:24.885979+05:30",
-      "status": "ok",
-      "posts_published": 0,
-      "policy_published": 0,
-      "items_seen": 3,
-      "items_evaluated": 0,
-      "items_skipped": 0,
-      "views_filtered": 1,
-      "more_reads": 2,
-      "learn_links_matched": 0,
-      "policy_seen": 0,
-      "policy_evaluated": 0,
-      "policy_skipped": 0,
-      "items_detail": [],
-      "policy_detail": []
-    },
-    {
       "run_id": "2026-11-05T02:59:01.548986+05:30",
       "status": "skipped",
       "posts_published": 0,
@@ -30805,6 +30788,98 @@
         "call gemini-3.1-flash-lite": 3
       },
       "desk_notes": 4
+    },
+    {
+      "run_id": "2026-12-25T20:43:41.403882+05:30",
+      "status": "ok",
+      "posts_published": 4,
+      "policy_published": 1,
+      "items_seen": 19,
+      "items_evaluated": 4,
+      "items_skipped": 14,
+      "views_filtered": 1,
+      "learn_links_matched": 0,
+      "policy_seen": 3,
+      "policy_evaluated": 3,
+      "policy_skipped": 2,
+      "repeats_dropped": 3,
+      "items_detail": [
+        {
+          "title": "Punjab High Court temporarily halts women financial assistance scheme",
+          "score": 7,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "new_investor",
+          "category": null,
+          "actionability": 0,
+          "behavioral_risk": null
+        },
+        {
+          "title": "ICAI suggests lower tax rate for partnership firms in Union Budget",
+          "score": 6,
+          "gate": "Impact post",
+          "content_type": "news",
+          "persona": "business_owner",
+          "category": "taxation",
+          "actionability": 1,
+          "behavioral_risk": "low"
+        },
+        {
+          "title": "EPFO introduces changes to PF withdrawal, auto-settlement, and balance rules",
+          "score": 9,
+          "gate": "Impact post + Premium + Blog",
+          "content_type": "news",
+          "persona": "salaried_taxpayer",
+          "category": null,
+          "actionability": 1,
+          "behavioral_risk": "low"
+        },
+        {
+          "title": "School admission dates announced for Balvatika and classes from April",
+          "score": 7,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "salaried_taxpayer",
+          "category": "regulatory",
+          "actionability": 2,
+          "behavioral_risk": "low"
+        }
+      ],
+      "policy_detail": [
+        {
+          "title": "",
+          "score": 1,
+          "effect": "",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "New unified portal links pension services for central government retirees",
+          "score": 7,
+          "effect": "entitled",
+          "gate": "Policy Desk",
+          "ministry": "Ministry of Personnel, Public Grievances and Pensions",
+          "horizon": "Structural (3-5Y+)",
+          "material": false
+        },
+        {
+          "title": "",
+          "score": 1,
+          "effect": "",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        }
+      ],
+      "queued_news": 0,
+      "queued_policy": 0,
+      "ai": {
+        "call gemini-3.5-flash-lite": 6
+      },
+      "desk_notes": 5
     }
   ]
 }
