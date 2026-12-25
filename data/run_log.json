@@ -1,15 +1,6 @@
 {
   "runs": [
     {
-      "run_id": "2026-11-05T02:59:01.548986+05:30",
-      "status": "skipped",
-      "posts_published": 0,
-      "policy_published": 0,
-      "items_seen": 0,
-      "items_skipped": 0,
-      "more_reads": 0
-    },
-    {
       "run_id": "2026-11-05T07:22:31.267801+05:30",
       "status": "ok",
       "posts_published": 0,
@@ -30880,6 +30871,89 @@
         "call gemini-3.5-flash-lite": 6
       },
       "desk_notes": 5
+    },
+    {
+      "run_id": "2026-12-25T22:22:54.217345+05:30",
+      "status": "ok",
+      "posts_published": 4,
+      "policy_published": 1,
+      "items_seen": 17,
+      "items_evaluated": 4,
+      "items_skipped": 9,
+      "views_filtered": 3,
+      "learn_links_matched": 0,
+      "policy_seen": 2,
+      "policy_evaluated": 2,
+      "policy_skipped": 1,
+      "repeats_dropped": 3,
+      "items_detail": [
+        {
+          "title": "Provident fund amnesty deadline extended for employers and trusts",
+          "score": 9,
+          "gate": "Impact post + Premium + Blog",
+          "content_type": "news",
+          "persona": "business_owner",
+          "category": "taxation",
+          "actionability": 2,
+          "behavioral_risk": "low"
+        },
+        {
+          "title": "Cyberattacks on banks grow faster with new artificial intelligence threats",
+          "score": 6,
+          "gate": "Impact post",
+          "content_type": "news",
+          "persona": "retail_borrower",
+          "category": "behavioral",
+          "actionability": 1,
+          "behavioral_risk": "medium"
+        },
+        {
+          "title": "Pune police question thirty people in Bank of Maharashtra cyber fraud",
+          "score": 8,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "retail_borrower",
+          "category": "behavioral",
+          "actionability": 1,
+          "behavioral_risk": "medium"
+        },
+        {
+          "title": "Supreme Court lifts restraint on ethanol allocations for oil companies",
+          "score": 6,
+          "gate": "Impact post",
+          "content_type": "news",
+          "persona": "long_term_investor",
+          "category": "sectoral",
+          "actionability": 0,
+          "behavioral_risk": null
+        }
+      ],
+      "policy_detail": [
+        {
+          "title": "New BIS standard issued for children's plastic tableware and cutlery",
+          "score": 6,
+          "effect": "must_do",
+          "gate": "Policy Desk",
+          "ministry": "\u092d\u093e\u0930\u0924\u0940\u092f \u092e\u093e\u0928\u0915 \u092c\u094d\u092f\u0942\u0930\u094b",
+          "horizon": "Immediate",
+          "material": false
+        },
+        {
+          "title": "",
+          "score": 2,
+          "effect": "",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        }
+      ],
+      "queued_news": 0,
+      "queued_policy": 0,
+      "ai": {
+        "call gemini-3.5-flash-lite": 6
+      },
+      "desk_notes": 6
     }
   ]
 }
