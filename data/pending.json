@@ -1,7 +1,15 @@
 {
  "news": [],
  "policy": [],
- "desk": [],
+ "desk": [
+  {
+   "url": "20261225-0852-extra-trains-announced-between-mumbai-and-santragachi-for",
+   "title": "Extra trains announced between Mumbai and Santragachi for December holidays",
+   "facts": "Extra trains announced between Mumbai and Santragachi for December holidays\nCentral Railway announced special trains to manage holiday rush. Train number 01107 will leave Lokmanya Tilak Terminus at 8:20 p.m. on 25 December and 29 December.\nCentral Railway has announced extra holiday trains with specific departure dates and stops.\nPeople travelling between Mumbai and Santragachi during December.\nTrain number 01107 departs at 8:20 p.m.\nDeparture dates are 25 December and 29 December.\nProvides additional travel options during the busy holiday season.\n01107: train number\n8:20 p.m.: departure time",
+   "queued_at": "2026-12-25T03:23:49.805899+00:00",
+   "attempts": 1
+  }
+ ],
  "recent_titles": [
   {
    "title": "Gold, silver ETFs draw big money despite correction. What's in store for 2027?",
@@ -3398,10 +3406,119 @@
   {
    "title": "Japan Stock Foreign Inflows Set for 13-Year High in 2026",
    "at": "2026-12-25T01:53:49.625632+00:00"
+  },
+  {
+   "title": "Your bank branch will stay closed for three consecutive days",
+   "at": "2026-12-25T03:23:37.225567+00:00",
+   "headline": true
+  },
+  {
+   "title": "Your digital banking services may face suspension due to cyberattack attempts",
+   "at": "2026-12-25T03:23:37.226191+00:00",
+   "headline": true
+  },
+  {
+   "title": "Your life insurance online services remain normal after a flagged security event",
+   "at": "2026-12-25T03:23:37.226803+00:00",
+   "headline": true
+  },
+  {
+   "title": "Extra trains announced between Mumbai and Santragachi for December holidays",
+   "at": "2026-12-25T03:23:37.227367+00:00",
+   "headline": true
+  },
+  {
+   "title": "Eighth Pay Commission could boost income for millions of employees and pensioners",
+   "at": "2026-12-25T03:23:37.227985+00:00",
+   "headline": true
+  },
+  {
+   "title": "Christmas 2026: Banks closed across India today; check state-wise holiday details",
+   "at": "2026-12-25T03:23:37.228046+00:00"
+  },
+  {
+   "title": "Malayalam Film Athimanoharam Mints Rs 9.5 Crore On Opening Day, Eyes Big Weekend Boost",
+   "at": "2026-12-25T03:23:37.228049+00:00"
+  },
+  {
+   "title": "VRL Logistics, Shipping Stocks: Is India's Freight Slowdown Temporary? E-Way Bills Fall For First Time In Three Years",
+   "at": "2026-12-25T03:23:37.228051+00:00"
+  },
+  {
+   "title": "Trump Tariffs: US President Announces 100% Coal Import Duty",
+   "at": "2026-12-25T03:23:37.228052+00:00"
+  },
+  {
+   "title": "Shah Rukh Khan's King Gets Post-Midnight Shows As Christmas Demand Surges",
+   "at": "2026-12-25T03:23:37.228055+00:00"
+  },
+  {
+   "title": "Eetha Vs Maatrubhumi Box Office Collection Day 21: King Effect? Shraddha Kapoor And Salman Khan's Films See Drop In Earning",
+   "at": "2026-12-25T03:23:37.228057+00:00"
+  },
+  {
+   "title": "Dada Box Office Collection Day 1: Nandamuri Balakrishna’s Film Earns Big, Crosses Rs 12.5 Crore Mark",
+   "at": "2026-12-25T03:23:37.228058+00:00"
+  },
+  {
+   "title": "King vs Ramayana Box Office Collection Day 1: Who Earned Big, Shah Rukh Or Ranbir's Film?",
+   "at": "2026-12-25T03:23:37.228060+00:00"
+  },
+  {
+   "title": "10,519 Cases, Rs 1 Crore: Meet Indian Railways' First 'Crorepati Ticket Checker' Of FY27",
+   "at": "2026-12-25T03:23:37.228061+00:00"
+  },
+  {
+   "title": "Gold Rate Today In Maharashtra, December 25: Check 18K, 22K And 24K Gold Prices In Mumbai, Pune, Nagpur And Other Cities",
+   "at": "2026-12-25T03:23:37.228063+00:00"
+  },
+  {
+   "title": "GAIL, PNB, HAL: Best PSU stocks to buy before Budget in 2027; check target prices",
+   "at": "2026-12-25T03:23:37.228064+00:00"
+  },
+  {
+   "title": "US markets today: USA Rare Earth to MP Materials—why rare earth stocks are rising amid Santa rally? Explained",
+   "at": "2026-12-25T03:23:37.228071+00:00"
+  },
+  {
+   "title": "Rising cyber threats put these four stocks on the radar",
+   "at": "2026-12-25T03:23:37.228073+00:00"
+  },
+  {
+   "title": "US markets today: Up 92% in a month! Anthropic stock hits 52-week high; why is AI stock skyrocketing? 3 reasons",
+   "at": "2026-12-25T03:23:37.228074+00:00"
+  },
+  {
+   "title": "Rupee may trade at 92-94 per dollar as strong dollar, year-end demand weigh: UBI",
+   "at": "2026-12-25T03:23:37.228076+00:00"
+  },
+  {
+   "title": "Trump announces 100% tariff on anthracite coal imports",
+   "at": "2026-12-25T03:23:37.228077+00:00"
+  },
+  {
+   "title": "7 days left for New Year: Christmas brings 3-day bank closure; 2 more holidays in select states next week in December",
+   "at": "2026-12-25T03:23:37.228079+00:00"
+  },
+  {
+   "title": "Bank of India suspends digital banking services amid cyberattack attempts",
+   "at": "2026-12-25T03:23:37.228080+00:00"
+  },
+  {
+   "title": "SBI Life Flags Suspected Cyberattack On Internet-Facing Application, Says Customer Services Continue Normally",
+   "at": "2026-12-25T03:23:37.228082+00:00"
+  },
+  {
+   "title": "Travelling During Holidays? Central Railway Announces Extra Mumbai-Santragachi Trains, Check Dates And Stops",
+   "at": "2026-12-25T03:23:37.228084+00:00"
+  },
+  {
+   "title": "Eighth pay panel is the next consumption trigger: Icra’s Aditi Nayar",
+   "at": "2026-12-25T03:23:37.228085+00:00"
   }
  ],
  "edition": {
   "day": "2026-12-25",
-  "read": 27
+  "read": 49
  }
 }

@@ -1,23 +1,6 @@
 {
   "runs": [
     {
-      "run_id": "2026-11-04T17:09:34.020879+05:30",
-      "status": "gemini_failed",
-      "posts_published": 0,
-      "policy_published": 0,
-      "items_seen": 25,
-      "items_evaluated": 0,
-      "items_skipped": 0,
-      "views_filtered": 0,
-      "more_reads": 0,
-      "learn_links_matched": 0,
-      "policy_seen": 14,
-      "policy_evaluated": 0,
-      "policy_skipped": 0,
-      "items_detail": [],
-      "policy_detail": []
-    },
-    {
       "run_id": "2026-11-04T18:47:56.977207+05:30",
       "status": "ok",
       "posts_published": 2,
@@ -30607,6 +30590,80 @@
       "ai": {
         "call gemini-3.5-flash-lite": 1
       }
+    },
+    {
+      "run_id": "2026-12-25T08:53:49.809671+05:30",
+      "status": "ok",
+      "posts_published": 5,
+      "policy_published": 0,
+      "items_seen": 21,
+      "items_evaluated": 5,
+      "items_skipped": 13,
+      "views_filtered": 3,
+      "learn_links_matched": 0,
+      "policy_seen": 0,
+      "policy_evaluated": 0,
+      "policy_skipped": 0,
+      "repeats_dropped": 1,
+      "items_detail": [
+        {
+          "title": "Your bank branch will stay closed for three consecutive days",
+          "score": 6,
+          "gate": "Impact post",
+          "content_type": "news",
+          "persona": "retail_borrower",
+          "category": "regulatory",
+          "actionability": 1,
+          "behavioral_risk": "low"
+        },
+        {
+          "title": "Your digital banking services may face suspension due to cyberattack attempts",
+          "score": 10,
+          "gate": "Impact post + Premium + Blog",
+          "content_type": "news",
+          "persona": "retail_borrower",
+          "category": "regulatory",
+          "actionability": 2,
+          "behavioral_risk": "high"
+        },
+        {
+          "title": "Your life insurance online services remain normal after a flagged security event",
+          "score": 9,
+          "gate": "Impact post + Premium + Blog",
+          "content_type": "news",
+          "persona": "long_term_investor",
+          "category": "regulatory",
+          "actionability": 1,
+          "behavioral_risk": "low"
+        },
+        {
+          "title": "Extra trains announced between Mumbai and Santragachi for December holidays",
+          "score": 7,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "new_investor",
+          "category": "house",
+          "actionability": 1,
+          "behavioral_risk": "low"
+        },
+        {
+          "title": "Eighth Pay Commission could boost income for millions of employees and pensioners",
+          "score": 7,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "salaried_taxpayer",
+          "category": "macro",
+          "actionability": 1,
+          "behavioral_risk": "low"
+        }
+      ],
+      "policy_detail": [],
+      "queued_news": 0,
+      "queued_policy": 0,
+      "ai": {
+        "call gemini-3.5-flash-lite": 4
+      },
+      "desk_notes": 4
     }
   ]
 }
