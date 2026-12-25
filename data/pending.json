@@ -1,43 +1,18 @@
 {
- "news": [
+ "news": [],
+ "policy": [
   {
-   "title": "Hero MotoCorp, Maruti Suzuki, M&M, Tata Motors: Auto Sales Surge 19% In December, But Rural Demand Remains A Concern, Say Analysts",
-   "url": "https://www.ndtvprofit.com/markets/december-auto-sales-hero-motocorp-maruti-suzuki-m-m-tata-motors-auto-sales-surge-19-percent-in-december-but-rural-demand-remains-a-concern-say-analyst-12511334#publisher=newsstand",
-   "summary": "Auto sales December",
-   "body": "Auto sales December",
-   "source": "NDTV Profit",
-   "feed_type": "news",
-   "queued_at": "2026-12-25T08:09:33.509456+00:00",
-   "attempts": 1
-  },
-  {
-   "title": "'No Year-Round Airfare Caps Planned’: Government Says It Will Intervene When Needed",
-   "url": "https://www.ndtvprofit.com/economy/no-year-round-airfare-caps-planned-government-says-it-will-intervene-when-needed-12511027#publisher=newsstand",
-   "summary": "The government has clarified its position on airfare regulation in the Lok Sabha, saying it will step in when necessary but has no proposal to introduce year-round fare caps or restrict festival-season price increases.",
-   "body": "The government has clarified its position on airfare regulation in the Lok Sabha, saying it will step in when necessary but has no proposal to introduce year-round fare caps or restrict festival-season price increases.",
-   "source": "NDTV Profit",
-   "feed_type": "news",
-   "queued_at": "2026-12-25T08:09:33.509462+00:00",
-   "attempts": 1
+   "title": "राष्ट्रीय मानव अधिकार आयोग, भारत की पूर्ण आयोग जूरी ने वैध पाई गई 328 प्रविष्टियों में से छह पुरस्कार-विजेता फिल्मों का चयन किया",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355119",
+   "summary": "",
+   "body": "",
+   "source": "PIB Ministry of Finance",
+   "feed_type": "policy",
+   "queued_at": "2026-12-25T11:04:49.490128+00:00",
+   "attempts": 0
   }
  ],
- "policy": [],
- "desk": [
-  {
-   "url": "20261225-0852-extra-trains-announced-between-mumbai-and-santragachi-for",
-   "title": "Extra trains announced between Mumbai and Santragachi for December holidays",
-   "facts": "Extra trains announced between Mumbai and Santragachi for December holidays\nCentral Railway announced special trains to manage holiday rush. Train number 01107 will leave Lokmanya Tilak Terminus at 8:20 p.m. on 25 December and 29 December.\nCentral Railway has announced extra holiday trains with specific departure dates and stops.\nPeople travelling between Mumbai and Santragachi during December.\nTrain number 01107 departs at 8:20 p.m.\nDeparture dates are 25 December and 29 December.\nProvides additional travel options during the busy holiday season.\n01107: train number\n8:20 p.m.: departure time",
-   "queued_at": "2026-12-25T03:23:49.805899+00:00",
-   "attempts": 2
-  },
-  {
-   "url": "20261225-1338-sebi-invites-applications-for-184-officer-grade-a",
-   "title": "SEBI invites applications for 184 Officer Grade A posts",
-   "facts": "SEBI invites applications for 184 Officer Grade A posts\nThe Securities and Exchange Board of India has launched a recruitment drive to hire 184 officials to strengthen its workforce. Applications are invited for Officer Grade A posts across seven streams including General, Legal, and Information Technology. The online application link will be available from January 29.\nSEBI has announced 184 vacancies for Officer Grade A across seven streams with applications opening on January 29.\nJob seekers meeting the educational and age criteria.\nApplications open exclusively online on January 29.\nUpper age limit is 30 years as on December 31, 2026.\nSelection involves three phases including two online exams and an interview.\nIt offers a career opportunity for graduates and professionals looking to join the capital markets regulator.\n184: total vacancies\n30 years: upper age limit\nRs 1.93 lakh: starting gross monthly salary without accommodation",
-   "queued_at": "2026-12-25T08:09:58.324442+00:00",
-   "attempts": 1
-  }
- ],
+ "desk": [],
  "recent_titles": [
   {
    "title": "Gold, silver ETFs draw big money despite correction. What's in store for 2027?",
@@ -3789,10 +3764,175 @@
   {
    "title": "SEBI recruitment 2027: Regulator invites applications for 184 Officer Grade A posts",
    "at": "2026-12-25T08:09:33.509447+00:00"
+  },
+  {
+   "title": "RBI updates rules on digital fraud, UPI, SMS alerts and FDs",
+   "at": "2026-12-25T11:05:32.554815+00:00",
+   "headline": true
+  },
+  {
+   "title": "8th Pay Commission report expected by May 2027 for employees",
+   "at": "2026-12-25T11:05:32.555513+00:00",
+   "headline": true
+  },
+  {
+   "title": "Your Kotak banking services will stop for five hours on December 26",
+   "at": "2026-12-25T11:05:32.555871+00:00",
+   "headline": true
+  },
+  {
+   "title": "Check Karnataka CET 2027 exam dates and subject syllabus",
+   "at": "2026-12-25T11:05:32.556200+00:00",
+   "headline": true
+  },
+  {
+   "title": "Hypersoft Technologies sets record date for stock split",
+   "at": "2026-12-25T11:05:32.556833+00:00",
+   "headline": true
+  },
+  {
+   "title": "Hero MotoCorp, Maruti Suzuki, M&M, Tata Motors: Auto Sales Surge 19% In December, But Rural Demand Remains A Concern, Say Analysts",
+   "at": "2026-12-25T11:05:32.556928+00:00"
+  },
+  {
+   "title": "'No Year-Round Airfare Caps Planned’: Government Says It Will Intervene When Needed",
+   "at": "2026-12-25T11:05:32.556930+00:00"
+  },
+  {
+   "title": "Top Nifty stocks of 2026: Eternal, Adani Ports, 8 others defy weakness as Nifty dips almost 4%",
+   "at": "2026-12-25T11:05:32.556931+00:00"
+  },
+  {
+   "title": "Budget 2027: 10 expectations for the Indian economy and capital markets",
+   "at": "2026-12-25T11:05:32.556933+00:00"
+  },
+  {
+   "title": "Gold, silver forecast 2027: Government debt, not US Fed rate moves, could become bigger price driver for yellow metal",
+   "at": "2026-12-25T11:05:32.556935+00:00"
+  },
+  {
+   "title": "Average loan size covered by CGTMSE jumps 44% to ₹16.16 lakh in FY26",
+   "at": "2026-12-25T11:05:32.556937+00:00"
+  },
+  {
+   "title": "Bharat Forge-Led Consortium Wins L1 Bid For India's Indigenous Fifth-Generation Fighter Jet AMCA",
+   "at": "2026-12-25T11:05:32.556938+00:00"
+  },
+  {
+   "title": "Prince Harry's $60 Million Fortune Could Face UK Tax Scrutiny After Return: Report",
+   "at": "2026-12-25T11:05:32.556940+00:00"
+  },
+  {
+   "title": "Want Better AI Results? Google Shares 70 Prompts Worth Trying",
+   "at": "2026-12-25T11:05:32.556941+00:00"
+  },
+  {
+   "title": "Godfrey Phillips Faces Delhi High Court Setback In Funda Lemon Chaskaa Trademark Case",
+   "at": "2026-12-25T11:05:32.556942+00:00"
+  },
+  {
+   "title": "Luxury Home Prices Rise 8.2% In Delhi, 7.7% In Mumbai; Both Enter Global Top 5",
+   "at": "2026-12-25T11:05:32.556944+00:00"
+  },
+  {
+   "title": "Mahadev Betting Case: CBI Brings Key Accused Anil Agrawal Back From Dubai",
+   "at": "2026-12-25T11:05:32.556945+00:00"
+  },
+  {
+   "title": "It's A Girl! Ahaan Panday's Sister Alanna Welcomes Second Child With Ivor McCray, Shares First Glimpse",
+   "at": "2026-12-25T11:05:32.556947+00:00"
+  },
+  {
+   "title": "US Offshoring Order: Low-End GCC Work Will Be Hit, But India's Value Proposition Stays, Says KPMG's Pillay",
+   "at": "2026-12-25T11:05:32.556948+00:00"
+  },
+  {
+   "title": "King's Runtime To Be Cut By 15-17 Minutes, Revised Version Set For December 27: Report",
+   "at": "2026-12-25T11:05:32.556949+00:00"
+  },
+  {
+   "title": "AI vs IT Services: Anand Mahindra Says India’s Biggest Opportunity Is Yet To Come",
+   "at": "2026-12-25T11:05:32.556950+00:00"
+  },
+  {
+   "title": "Grasim Industries Approves Rs 1,380 Crore NCD Issue To Asian Development Bank",
+   "at": "2026-12-25T11:05:32.556952+00:00"
+  },
+  {
+   "title": "SpiceJet Employees Write To Aviation Minister, Allege Financial Irregularities",
+   "at": "2026-12-25T11:05:32.556953+00:00"
+  },
+  {
+   "title": "'Global Operations Not A Zero-Sum Game': Nasscom On Trump's Offshoring Review",
+   "at": "2026-12-25T11:05:32.556954+00:00"
+  },
+  {
+   "title": "KKR-backed Vertis InvIT files draft papers for public offer",
+   "at": "2026-12-25T11:05:32.556955+00:00"
+  },
+  {
+   "title": "Stock to buy for long term: 5 reasons why Jefferies is bullish on AU Small Finance Bank; check target price",
+   "at": "2026-12-25T11:05:32.556956+00:00"
+  },
+  {
+   "title": "Mint Explainer | Inside the C2C-Sebi corruption case",
+   "at": "2026-12-25T11:05:32.556958+00:00"
+  },
+  {
+   "title": "Best IT stocks to buy in 2027: TCS, Infosys, HCL Tech, Coforge, others — experts suggest 10 shares for up to 16% returns",
+   "at": "2026-12-25T11:05:32.556959+00:00"
+  },
+  {
+   "title": "Bank Nifty prediction: Index crashes 1,000 points this week, falls below 20-DMA; check support, resistance levels",
+   "at": "2026-12-25T11:05:32.556960+00:00"
+  },
+  {
+   "title": "Groww shares up 22% in 3 months; becomes 1st investment platform in India to cross massive 5 crore demat accounts",
+   "at": "2026-12-25T11:05:32.556961+00:00"
+  },
+  {
+   "title": "Gold, silver prices | AI bubble burst: Where are MCX gold, silver rates in India headed in 2027? Experts' views, targets",
+   "at": "2026-12-25T11:05:32.556962+00:00"
+  },
+  {
+   "title": "Corporate bond issuances may not be met with adequate demand",
+   "at": "2026-12-25T11:05:32.556964+00:00"
+  },
+  {
+   "title": "Straive files draft papers for ₹3,000-cr IPO",
+   "at": "2026-12-25T11:05:32.556965+00:00"
+  },
+  {
+   "title": "RBI banking rulebook 2026: 8 key updates on digital fraud, UPI, SMS alerts, ATMs and FDs; what's in store for New Year?",
+   "at": "2026-12-25T11:05:32.556966+00:00"
+  },
+  {
+   "title": "Banking cyber attack in India: List of banks hit by so far — Is your bank affected? Check here; tips to keep money safe",
+   "at": "2026-12-25T11:05:32.556967+00:00"
+  },
+  {
+   "title": "8th Pay Commission salary hike: From ₹750 basic pay in 1983 to ₹18,000 in 2016 - Timeline of CPCs decisions",
+   "at": "2026-12-25T11:05:32.556968+00:00"
+  },
+  {
+   "title": "Kotak Customers Alert: Some E-Banking Facilities To Be Unavailable For Five Hours On Dec 26; Check Affected Services",
+   "at": "2026-12-25T11:05:32.556969+00:00"
+  },
+  {
+   "title": "Karnataka CET 2027: Check Exam Dates, Registration Schedule And Timings",
+   "at": "2026-12-25T11:05:32.556970+00:00"
+  },
+  {
+   "title": "Srinagar Airport Suspends Scheduled Flight Operations Amid Adverse Weather",
+   "at": "2026-12-25T11:05:32.556972+00:00"
+  },
+  {
+   "title": "Stock split: 24% return in 7 days, 4 upper circuits - Smallcap IT stock on fire ahead of record date | Do you own it?",
+   "at": "2026-12-25T11:05:32.556973+00:00"
   }
  ],
  "edition": {
   "day": "2026-12-25",
-  "read": 102
+  "read": 139
  }
 }
