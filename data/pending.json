@@ -1,18 +1,15 @@
 {
  "news": [],
- "policy": [
+ "policy": [],
+ "desk": [
   {
-   "title": "राष्ट्रीय मानव अधिकार आयोग, भारत की पूर्ण आयोग जूरी ने वैध पाई गई 328 प्रविष्टियों में से छह पुरस्कार-विजेता फिल्मों का चयन किया",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355119",
-   "summary": "",
-   "body": "",
-   "source": "PIB Ministry of Finance",
-   "feed_type": "policy",
-   "queued_at": "2026-12-25T11:04:49.490128+00:00",
-   "attempts": 0
+   "url": "20261225-1807-artificial-intelligence-featured-in-previous-economic-surveys",
+   "title": "Artificial intelligence featured in previous economic surveys",
+   "facts": "Artificial intelligence featured in previous economic surveys\nArtificial intelligence had already featured in the previous two Economic Surveys, according to official reports.\nNo new policy changes or rules were announced.\nReaders interested in economic policy discussions.\nThis is a background detail on past government reports with no direct impact on personal finances.",
+   "queued_at": "2026-12-25T12:38:42.548866+00:00",
+   "attempts": 1
   }
  ],
- "desk": [],
  "recent_titles": [
   {
    "title": "Gold, silver ETFs draw big money despite correction. What's in store for 2027?",
@@ -3929,10 +3926,106 @@
   {
    "title": "Stock split: 24% return in 7 days, 4 upper circuits - Smallcap IT stock on fire ahead of record date | Do you own it?",
    "at": "2026-12-25T11:05:32.556973+00:00"
+  },
+  {
+   "title": "Check your Aadhaar linking to receive UP CM Kamal Yojana funds",
+   "at": "2026-12-25T12:38:12.550437+00:00",
+   "headline": true
+  },
+  {
+   "title": "Choosing a higher hospital room rent can reduce your insurance payout",
+   "at": "2026-12-25T12:38:12.550725+00:00",
+   "headline": true
+  },
+  {
+   "title": "Artificial intelligence featured in previous economic surveys",
+   "at": "2026-12-25T12:38:12.550997+00:00",
+   "headline": true
+  },
+  {
+   "title": "Prepare for Kendriya Vidyalaya school admissions for 2027",
+   "at": "2026-12-25T12:38:12.551264+00:00",
+   "headline": true
+  },
+  {
+   "title": "Pharma mutual funds performance: SBI Healthcare, HDFC Pharma, Nippon India Pharma and more | Returns comparison",
+   "at": "2026-12-25T12:38:12.551313+00:00"
+  },
+  {
+   "title": "Sahara refund update: ₹10,700 crore repaid to over 48 lakh depositors. Have you received yours? Here’s how to check",
+   "at": "2026-12-25T12:38:12.551315+00:00"
+  },
+  {
+   "title": "RBI turns net seller of dollars in October, sells $23.84 billion",
+   "at": "2026-12-25T12:38:12.551316+00:00"
+  },
+  {
+   "title": "Best Compact Smartphones Of 2026: Vivo X500 Pro, Samsung Galaxy S26, And More",
+   "at": "2026-12-25T12:38:12.551317+00:00"
+  },
+  {
+   "title": "'Best White-Ball Coach In The World': Irfan Pathan's Verdict On Gautam Gambhir After Sri Lanka Series Win",
+   "at": "2026-12-25T12:38:12.551319+00:00"
+  },
+  {
+   "title": "Lost Money To Cyber Fraud? Here’s What RBI’s New Jan 1 Rules Mean For Your Refund: Check UPI, ATM Norms",
+   "at": "2026-12-25T12:38:12.551320+00:00"
+  },
+  {
+   "title": "Built A Pollution-Capture Machine At 12, Raised $11 Million At 18: Meet Andhra-Origin AI Founder Tarun Batchu",
+   "at": "2026-12-25T12:38:12.551321+00:00"
+  },
+  {
+   "title": "US Visa Fraud Case: Indian-Origin Woman To Forfeit Over $5.9 Million, Faces 30 Years In Jail",
+   "at": "2026-12-25T12:38:12.551322+00:00"
+  },
+  {
+   "title": "Inside Gujarat's 'Mini Japan': How Mandal-Becharaji SIR Became A Booming Auto Hub And Transformed Nine Villages",
+   "at": "2026-12-25T12:38:12.551323+00:00"
+  },
+  {
+   "title": "Nasser Hussain Questions PSL's Big-Money Deals For Overseas Stars, Warns Of Long-Term Damage",
+   "at": "2026-12-25T12:38:12.551324+00:00"
+  },
+  {
+   "title": "Ishan Kishan Breaks Mohammad Rizwan's 5-Year-Old T20I Record With 82-Run Knock",
+   "at": "2026-12-25T12:38:12.551325+00:00"
+  },
+  {
+   "title": "Banking cyber attack: Bank of Maharashtra, Indian Bank, CSB, Bank of India; stocks to watch when market opens on Monday",
+   "at": "2026-12-25T12:38:12.551326+00:00"
+  },
+  {
+   "title": "456% return in 1 year: Sterlite Tech bags ₹906 cr hyperscaler order - Will optical fibre demand drive growth in 2027?",
+   "at": "2026-12-25T12:38:12.551327+00:00"
+  },
+  {
+   "title": "Mint Explainer | Inside CBI’s investigation involving a Sebi official",
+   "at": "2026-12-25T12:38:12.551328+00:00"
+  },
+  {
+   "title": "Vertis Infrastructure Trust files draft papers with SEBI for public InvIT IPO",
+   "at": "2026-12-25T12:38:12.551329+00:00"
+  },
+  {
+   "title": "UP CM Kamal Yojana: How to check Aadhaar DBT status and what to do if it shows inactive — FAQs answered",
+   "at": "2026-12-25T12:38:12.551330+00:00"
+  },
+  {
+   "title": "Your health insurance may cover ₹10 lakh, but choosing the wrong hospital room could cost you more",
+   "at": "2026-12-25T12:38:12.551331+00:00"
+  },
+  {
+   "title": "'Fraudsters Only Need To Succeed Once': CEA Nageswaran On BoI Digital Outage, Flags Eco Survey Focus",
+   "at": "2026-12-25T12:38:12.551332+00:00"
+  },
+  {
+   "title": "Kendriya Vidyalaya Admissions 2027: Check Registration Dates, Documents Required",
+   "at": "2026-12-25T12:38:12.551333+00:00"
   }
  ],
  "edition": {
   "day": "2026-12-25",
-  "read": 139
+  "read": 158
  }
 }
