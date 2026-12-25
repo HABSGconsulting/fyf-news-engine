@@ -170,7 +170,7 @@ def check_text(*parts) -> list:
 
 
 # ---------------------------------------------------------------------------
-# Headlines about one company's shares or a public issue (24 December 2026): the
+# Headlines about company results, one company's shares or a public issue (24 December 2026): the
 # desk is for mutual fund education, so these stay off the site. Only the
 # headline is judged, and a regulator changing its rules still goes out.
 # ---------------------------------------------------------------------------
@@ -212,7 +212,22 @@ _RULE_CHANGE = re.compile(
     r"^(?:New\s+)?(?:SEBI|Sebi|RBI|IRDAI|CBDT|सेबी)\b(?!.*(?i:\b(?:bans?|bars?|approv\w*|nod|gets?|penalt\w+ on)\b))")
 # A government or central bank buying back its own bonds is not a company story
 _BOND_BUYBACK = re.compile(r"(?i)\b(?:bond|g-sec|gilt|treasury)\b[^\n]*buy[- ]?back|buy[- ]?back[^\n]*\b(?:bond|g-sec|gilt)s?\b")
+# Company results (25 December 2026): quarterly figures, earnings and profit news stay off the site
+_MOVED = (r"(?:jump|surg|soar|zoom|ris|grow|gain|climb|up|dip|drop|fall|slump|slid|plung|declin|tumbl|"
+          r"narrow|widen|doubl|tripl)(?:s|es|ed|ing|e)?")
+_RESULTS = (
+    r"(?i)(?:\bQ[1-4]\b[^\n]{0,60}?\b(?:results?|earnings|profits?|loss(?:es)?|revenue|growth)\b"
+    r"|\b(?:results?|earnings|profits?|loss(?:es)?|revenue|growth)\b[^\n]{0,30}?\bQ[1-4]\b"
+    r"|\bquarterly (?:(?:net )?(?:profit|loss(?:es)?)|results?|earnings)\b"
+    r"|\bearnings\b(?! (?:on|from) your)(?<!post-tax earnings)(?<!your earnings)(?<!interest earnings)(?<!new earnings)(?<!into earnings)"
+    r"|\b(?:net profit|profits?|revenue|margins)\s+(?:" + _MOVED + r"|growth|warning|guidance)\b"
+    r"|\b\d+(?:\.\d+)?\s?% (?:(?:net )?profit|revenue) (?:jump|surge|growth|rise|drop|decline|fall)\b"
+    r"|\b(?:reports?|posts?)\b[^\n]{0,40}?\b(?:profits?|revenue)\b"
+    r"|\bturns? profitable\b)"
+    r"|तिमाही (?:के )?(?:नतीज|परिणाम)|(?:तिमाही|Q[1-4])[^\n]{0,30}?(?:मुनाफ|घाट)"
+)
 _HEADLINE_RULES = [
+    ("company results", re.compile(_RESULTS)),
     ("public issue of one company", re.compile(_PUBLIC_ISSUE)),
     ("one company's shares", re.compile(_DIVIDEND)),
     ("one company's shares", re.compile(_COMPANY_SHARES)),

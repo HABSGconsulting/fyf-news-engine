@@ -176,3 +176,30 @@ def test_market_and_rule_headlines_pass(title):
 def test_a_rule_change_passes_with_its_hindi_headline():
     post = "---\ntitle: 'SEBI eases IPO rules'\ntitle_hi: 'आईपीओ नियम आसान'\n---\nBody\n"
     assert check_post(post) == []
+
+
+@pytest.mark.parametrize("title", [
+    "TCS Q2 results: Profit rises 15%, interim dividend declared",
+    "BPCL reports quarterly loss of Rs 3,962 crore amid rising costs",
+    "Ola Electric Q1 results: Losses narrow as deliveries pick up pace",
+    "Disney reports strong earnings and announces dividend hike",
+    "Blue Star margins dip 2% as input costs rise this summer",
+    "MobiKwik turns profitable: What this means for your fintech holdings",
+    "कंपनी के तिमाही नतीजे आज",
+])
+def test_company_results_held(title):
+    assert any(r.startswith("company results") for r in check_headline(title))
+
+
+@pytest.mark.parametrize("title", [
+    "Quarterly GDP estimates for Q2 (July-September) 2026-27",
+    "TDS Return Filing: Q1 Deadline is July 31, Check New Forms",
+    "CAT 2026 results are out for students",
+    "Are your NRE, NRO, and FCNR interest earnings taxable?",
+    "PNB and Canara Bank update FD rates: Check your new earnings",
+    "Retail losses in F&O drop 18% following new regulatory curbs",
+    "Senior Citizen Savings Scheme: Earn ₹61,500 quarterly on ₹30 lakh investment",
+    "SEBI changes the format for quarterly results of listed companies",
+])
+def test_not_company_results(title):
+    assert not any(r.startswith("company results") for r in check_headline(title))
