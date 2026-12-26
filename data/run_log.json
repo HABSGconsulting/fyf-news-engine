@@ -1,23 +1,6 @@
 {
   "runs": [
     {
-      "run_id": "2026-11-06T07:20:14.883400+05:30",
-      "status": "ok",
-      "posts_published": 0,
-      "policy_published": 0,
-      "items_seen": 4,
-      "items_evaluated": 0,
-      "items_skipped": 0,
-      "views_filtered": 1,
-      "more_reads": 3,
-      "learn_links_matched": 0,
-      "policy_seen": 0,
-      "policy_evaluated": 0,
-      "policy_skipped": 0,
-      "items_detail": [],
-      "policy_detail": []
-    },
-    {
       "run_id": "2026-11-06T09:11:07.777285+05:30",
       "status": "ok",
       "posts_published": 0,
@@ -31140,6 +31123,50 @@
         "call gemini-3.1-flash-lite": 4
       },
       "desk_notes": 2
+    },
+    {
+      "run_id": "2026-12-26T22:29:37.925292+05:30",
+      "status": "ok",
+      "posts_published": 1,
+      "policy_published": 0,
+      "items_seen": 8,
+      "items_evaluated": 1,
+      "items_skipped": 5,
+      "views_filtered": 2,
+      "learn_links_matched": 0,
+      "policy_seen": 1,
+      "policy_evaluated": 1,
+      "policy_skipped": 1,
+      "repeats_dropped": 0,
+      "items_detail": [
+        {
+          "title": "India's foreign exchange reserves decrease due to lower gold values",
+          "score": 6,
+          "gate": "Impact post",
+          "content_type": "news",
+          "persona": "long_term_investor",
+          "category": "macro",
+          "actionability": 0,
+          "behavioral_risk": null
+        }
+      ],
+      "policy_detail": [
+        {
+          "title": "",
+          "score": 1,
+          "effect": "",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        }
+      ],
+      "queued_news": 0,
+      "queued_policy": 0,
+      "ai": {
+        "call gemini-3.5-flash-lite": 4
+      },
+      "desk_notes": 1
     }
   ]
 }
