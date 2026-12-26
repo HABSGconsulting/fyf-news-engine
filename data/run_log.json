@@ -1,34 +1,6 @@
 {
   "runs": [
     {
-      "run_id": "2026-11-05T19:01:25.505340+05:30",
-      "status": "gemini_policy_failed",
-      "posts_published": 1,
-      "policy_published": 0,
-      "items_seen": 8,
-      "items_evaluated": 1,
-      "items_skipped": 4,
-      "views_filtered": 2,
-      "more_reads": 1,
-      "learn_links_matched": 0,
-      "policy_seen": 13,
-      "policy_evaluated": 0,
-      "policy_skipped": 0,
-      "items_detail": [
-        {
-          "title": "AI and data center stocks dip on US election regulatory fears",
-          "score": 5,
-          "gate": "Impact post",
-          "content_type": "news",
-          "persona": "long_term_investor",
-          "category": "macro",
-          "actionability": 1,
-          "behavioral_risk": "medium"
-        }
-      ],
-      "policy_detail": []
-    },
-    {
       "run_id": "2026-11-05T21:20:16.882179+05:30",
       "status": "ok",
       "posts_published": 1,
@@ -30832,6 +30804,60 @@
           "title": "Government proposes interoperability for messaging apps and account verification",
           "score": 7,
           "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "salaried_taxpayer",
+          "category": "macro",
+          "actionability": 1,
+          "behavioral_risk": "low"
+        }
+      ],
+      "policy_detail": [],
+      "queued_news": 0,
+      "queued_policy": 0,
+      "ai": {
+        "call gemini-3.5-flash-lite": 3
+      },
+      "desk_notes": 3
+    },
+    {
+      "run_id": "2026-12-26T08:53:27.348988+05:30",
+      "status": "ok",
+      "posts_published": 3,
+      "policy_published": 0,
+      "items_seen": 12,
+      "items_evaluated": 3,
+      "items_skipped": 7,
+      "views_filtered": 2,
+      "learn_links_matched": 0,
+      "policy_seen": 0,
+      "policy_evaluated": 0,
+      "policy_skipped": 0,
+      "repeats_dropped": 3,
+      "items_detail": [
+        {
+          "title": "Central government pensioners to get unified digital portal for services",
+          "score": 9,
+          "gate": "Impact post + Premium + Blog",
+          "content_type": "news",
+          "persona": "fixed_income_investor",
+          "category": "macro",
+          "actionability": 1,
+          "behavioral_risk": "low"
+        },
+        {
+          "title": "Understand tax rules before lending money to your daughter-in-law",
+          "score": 6,
+          "gate": "Impact post",
+          "content_type": "news",
+          "persona": "salaried_taxpayer",
+          "category": "taxation",
+          "actionability": 1,
+          "behavioral_risk": "medium"
+        },
+        {
+          "title": "US administration examines ways to address offshoring trends",
+          "score": 6,
+          "gate": "Impact post",
           "content_type": "news",
           "persona": "salaried_taxpayer",
           "category": "macro",
