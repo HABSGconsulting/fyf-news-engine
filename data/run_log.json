@@ -1,32 +1,6 @@
 {
   "runs": [
     {
-      "run_id": "2026-11-06T09:11:07.777285+05:30",
-      "status": "ok",
-      "posts_published": 0,
-      "policy_published": 0,
-      "items_seen": 16,
-      "items_evaluated": 0,
-      "items_skipped": 5,
-      "views_filtered": 2,
-      "more_reads": 6,
-      "learn_links_matched": 0,
-      "policy_seen": 1,
-      "policy_evaluated": 1,
-      "policy_skipped": 1,
-      "items_detail": [],
-      "policy_detail": [
-        {
-          "title": "Prime Minister acknowledges India's medal tally achievement at Asian Para Games",
-          "score": 1,
-          "gate": "Skip entirely",
-          "ministry": "Press Information Bureau",
-          "horizon": "Immediate",
-          "material": false
-        }
-      ]
-    },
-    {
       "run_id": "2026-11-06T14:04:20.506321+05:30",
       "status": "ok",
       "posts_published": 2,
@@ -31167,6 +31141,62 @@
         "call gemini-3.5-flash-lite": 4
       },
       "desk_notes": 1
+    },
+    {
+      "run_id": "2026-12-26T23:52:08.646988+05:30",
+      "status": "ok",
+      "posts_published": 2,
+      "policy_published": 0,
+      "items_seen": 7,
+      "items_evaluated": 2,
+      "items_skipped": 5,
+      "views_filtered": 0,
+      "learn_links_matched": 0,
+      "policy_seen": 1,
+      "policy_evaluated": 1,
+      "policy_skipped": 1,
+      "repeats_dropped": 0,
+      "items_detail": [
+        {
+          "title": "Consumer court penalises delivery app for hidden platform fees",
+          "score": 6,
+          "gate": "Impact post",
+          "content_type": "news",
+          "persona": "retail_borrower",
+          "category": "behavioral",
+          "actionability": 1,
+          "behavioral_risk": "medium"
+        },
+        {
+          "title": "North India faces heavy rain, hail and thick fog alerts",
+          "score": 6,
+          "gate": "Impact post",
+          "content_type": "news",
+          "persona": "salaried_taxpayer",
+          "category": "behavioral",
+          "actionability": 1,
+          "behavioral_risk": "medium"
+        }
+      ],
+      "policy_detail": [
+        {
+          "title": "",
+          "score": 1,
+          "effect": "none",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        }
+      ],
+      "queued_news": 0,
+      "queued_policy": 0,
+      "ai": {
+        "call gemini-3.5-flash-lite": 3,
+        "503 gemini-3.5-flash-lite": 1,
+        "call gemini-3.1-flash-lite": 2
+      },
+      "desk_notes": 2
     }
   ]
 }
