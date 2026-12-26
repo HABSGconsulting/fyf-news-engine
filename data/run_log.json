@@ -1,23 +1,6 @@
 {
   "runs": [
     {
-      "run_id": "2026-11-06T02:21:32.247966+05:30",
-      "status": "gemini_failed",
-      "posts_published": 0,
-      "policy_published": 0,
-      "items_seen": 3,
-      "items_evaluated": 0,
-      "items_skipped": 0,
-      "views_filtered": 0,
-      "more_reads": 0,
-      "learn_links_matched": 0,
-      "policy_seen": 0,
-      "policy_evaluated": 0,
-      "policy_skipped": 0,
-      "items_detail": [],
-      "policy_detail": []
-    },
-    {
       "run_id": "2026-11-06T03:03:35.045767+05:30",
       "status": "skipped",
       "posts_published": 0,
@@ -30947,6 +30930,82 @@
         "call gemini-3.5-flash-lite": 3
       },
       "desk_notes": 1
+    },
+    {
+      "run_id": "2026-12-26T19:58:09.286189+05:30",
+      "status": "ok",
+      "posts_published": 5,
+      "policy_published": 0,
+      "items_seen": 29,
+      "items_evaluated": 5,
+      "items_skipped": 18,
+      "views_filtered": 6,
+      "learn_links_matched": 0,
+      "policy_seen": 0,
+      "policy_evaluated": 0,
+      "policy_skipped": 0,
+      "repeats_dropped": 0,
+      "items_detail": [
+        {
+          "title": "Your wealth does not stop you from reclaiming your property",
+          "score": 8,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "business_owner",
+          "category": "regulatory",
+          "actionability": 1,
+          "behavioral_risk": "medium"
+        },
+        {
+          "title": "Tax relief granted even if you miss specific deposit rules",
+          "score": 7,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "salaried_taxpayer",
+          "category": "taxation",
+          "actionability": 1,
+          "behavioral_risk": "medium"
+        },
+        {
+          "title": "New cash support scheme launched for West Bengal farmers",
+          "score": 9,
+          "gate": "Impact post + Premium + Blog",
+          "content_type": "news",
+          "persona": "business_owner",
+          "category": null,
+          "actionability": 2,
+          "behavioral_risk": "low"
+        },
+        {
+          "title": "New safety rules proposed for India's upcoming bullet train projects",
+          "score": 6,
+          "gate": "Impact post",
+          "content_type": "regulatory_draft",
+          "persona": "long_term_investor",
+          "category": "regulatory",
+          "actionability": 0,
+          "behavioral_risk": null
+        },
+        {
+          "title": "Bihar government begins document verification for 5.80 lakh teachers",
+          "score": 8,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "salaried_taxpayer",
+          "category": "regulatory",
+          "actionability": 2,
+          "behavioral_risk": "medium"
+        }
+      ],
+      "policy_detail": [],
+      "queued_news": 0,
+      "queued_policy": 0,
+      "ai": {
+        "call gemini-3.5-flash-lite": 2,
+        "503 gemini-3.5-flash-lite": 1,
+        "call gemini-3.1-flash-lite": 4
+      },
+      "desk_notes": 5
     }
   ]
 }
