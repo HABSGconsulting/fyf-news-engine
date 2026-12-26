@@ -1,165 +1,19 @@
 {
- "news": [],
+ "news": [
+  {
+   "title": "Who Ordered 1,779 Diet Cokes? Zepto Reveals Mumbai And Bengaluru Users' Shopping Records",
+   "url": "https://www.ndtvprofit.com/business/who-ordered-1-779-diet-cokes-zepto-reveals-mumbai-and-bengaluru-users-shopping-records-12515861#publisher=newsstand",
+   "summary": "Zepto users searched for petrol more than 44,000 times.",
+   "body": "Zepto users searched for petrol more than 44,000 times.",
+   "source": "NDTV Profit",
+   "feed_type": "news",
+   "queued_at": "2026-12-26T15:55:27.654186+00:00",
+   "attempts": 1
+  }
+ ],
  "policy": [],
  "desk": [],
  "recent_titles": [
-  {
-   "title": "Senior citizen fixed deposit interest rates vary across different banks",
-   "at": "2026-12-23T15:14:31.640734+00:00",
-   "headline": true
-  },
-  {
-   "title": "Government pauses merchant charges on UPI transactions",
-   "at": "2026-12-23T15:14:31.640902+00:00",
-   "headline": true
-  },
-  {
-   "title": "Ujjwala beneficiaries effectively pay lower price for LPG cylinders",
-   "at": "2026-12-23T15:14:31.641078+00:00",
-   "headline": true
-  },
-  {
-   "title": "Rooftop solar subsidies and billing rules may change after March 2027",
-   "at": "2026-12-23T15:14:31.641269+00:00",
-   "headline": true
-  },
-  {
-   "title": "SEBI bars 12 entities and orders deposit over illegal investment advice",
-   "at": "2026-12-23T15:14:31.641464+00:00",
-   "headline": true
-  },
-  {
-   "title": "US stocks open subdued after inflation data; AI worries linger",
-   "at": "2026-12-23T15:14:31.641544+00:00"
-  },
-  {
-   "title": "US Market Live Updates: US stocks open muted as inflation data reinforces rate hike bets, AI worries persist",
-   "at": "2026-12-23T15:14:31.641546+00:00"
-  },
-  {
-   "title": "Consumer commission in Andhra orders dry cleaner to pay ₹1 lakh to woman after 18 curtains are returned damaged",
-   "at": "2026-12-23T15:14:31.641548+00:00"
-  },
-  {
-   "title": "₹1,50,000 in SIP vs PPF vs FD in 2026: Which investment delivered the highest returns?",
-   "at": "2026-12-23T15:14:31.641549+00:00"
-  },
-  {
-   "title": "SIFs boom in 2026: AUM jumps 10-fold to ₹48,654 crore; what investors should know",
-   "at": "2026-12-23T15:14:31.641551+00:00"
-  },
-  {
-   "title": "Tukaram Mundhe-Led Maharashtra FDA Suspends Licences Of 16 Food Establishments, 8 Arrested In Big Crackdown",
-   "at": "2026-12-23T15:14:31.641552+00:00"
-  },
-  {
-   "title": "US Stock Market Today: Nasdaq In Red As Chip Stocks Stay Under Pressure; Dow Up Despite Hot Inflation",
-   "at": "2026-12-23T15:14:31.641553+00:00"
-  },
-  {
-   "title": "ISRO Aims To Send Indian Astronaut Into Space By 2028: Gaganyaan Mission Gets New Timeline",
-   "at": "2026-12-23T15:14:31.641555+00:00"
-  },
-  {
-   "title": "NSE Now Lets ChatGPT And Claude Tap Its Market Data. Here's How It Works",
-   "at": "2026-12-23T15:14:31.641556+00:00"
-  },
-  {
-   "title": "Emily in Paris Season 6 Release: Recap, Plot, Cast, When, Where To Watch — All You Need To Know",
-   "at": "2026-12-23T15:14:31.641557+00:00"
-  },
-  {
-   "title": "US Stock Market Futures Hold Gains As US Economy Grows 4.3%, Jobless Claims Stay Low",
-   "at": "2026-12-23T15:14:31.641558+00:00"
-  },
-  {
-   "title": "Ramayana Box Office Collection Day 49: Ranbir Kapoor-Yash Starrer Shows No Signs Of Slowing Down",
-   "at": "2026-12-23T15:14:31.641559+00:00"
-  },
-  {
-   "title": "Dawood Ibrahim's Former Mumbai Home: Bombay High Court Rejects Plea Against Demolition, What's Next?",
-   "at": "2026-12-23T15:14:31.641561+00:00"
-  },
-  {
-   "title": "Delhi Horror: Man Allegedly Kills Wife With Hammer, Calls Cops",
-   "at": "2026-12-23T15:14:31.641562+00:00"
-  },
-  {
-   "title": "Maatrubhumi Box Office Collection Day 20: Salman Khan Starrer Continues Its Theatrical Run With Steady Collections",
-   "at": "2026-12-23T15:14:31.641563+00:00"
-  },
-  {
-   "title": "Rupee At 88 By End-2027? Ionic Wealth Sees The Currency Firming After Its Slide To 97",
-   "at": "2026-12-23T15:14:31.641564+00:00"
-  },
-  {
-   "title": "US Consumer Spending Picks Up, Core PCE Inflation Rises 0.2%",
-   "at": "2026-12-23T15:14:31.641565+00:00"
-  },
-  {
-   "title": "'Goa Is Full': Tourism Minister Hits Back After Harsh Goenka's 'This Season Gone' Post",
-   "at": "2026-12-23T15:14:31.641566+00:00"
-  },
-  {
-   "title": "Is There A Way To Stop Vaibhav And Abhishek? Irfan Pathan Reveals Only Way To Stop Dynamic Duo",
-   "at": "2026-12-23T15:14:31.641567+00:00"
-  },
-  {
-   "title": "Urea Costs 13 Times More In Switzerland And 4 Times More In China Than In India: FM’s Comparison",
-   "at": "2026-12-23T15:14:31.641569+00:00"
-  },
-  {
-   "title": "Eetha Box Office Collection Day 20: Shraddha Kapoor Starrer Keeps The Momentum Going, Check Earnings",
-   "at": "2026-12-23T15:14:31.641570+00:00"
-  },
-  {
-   "title": "Food Industry Body IFBA Seeks Regulatory Clarity On 'No Palm Oil' Claims",
-   "at": "2026-12-23T15:14:31.641571+00:00"
-  },
-  {
-   "title": "SEBI bans Infinite Intelligence, Infinix Infotech, Winwealth Algos and 9 others, impounds ₹47.59 crore",
-   "at": "2026-12-23T15:14:31.641572+00:00"
-  },
-  {
-   "title": "Up 70%: AI stock frenzy puts Asia neck and neck with Americas for Wall Street’s hedge-fund riches",
-   "at": "2026-12-23T15:14:31.641573+00:00"
-  },
-  {
-   "title": "SEBI widens investment options for clearing corporations, allows gilt funds and PSU bonds",
-   "at": "2026-12-23T15:14:31.641575+00:00"
-  },
-  {
-   "title": "India set to account for 25% of global IPO volumes in 2026 as listing activity broadens: Redseer",
-   "at": "2026-12-23T15:14:31.641576+00:00"
-  },
-  {
-   "title": "Top 10 stocks that delivered highest returns in 2026",
-   "at": "2026-12-23T15:14:31.641577+00:00"
-  },
-  {
-   "title": "Equities rebound on easing crude prices, snapping two-session losing streak",
-   "at": "2026-12-23T15:14:31.641578+00:00"
-  },
-  {
-   "title": "Senior citizen FD rates: Which banks offer up to 8.75%? Compare five-year returns at Suryoday, SBI, HDFC and others",
-   "at": "2026-12-23T15:14:31.641579+00:00"
-  },
-  {
-   "title": "Govt Puts Brakes On UPI Merchant Charges; No Start Date Yet On MDR",
-   "at": "2026-12-23T15:14:31.641581+00:00"
-  },
-  {
-   "title": "Ujjwala Beneficiaries Effectively Pay Rs 642 Per LPG Cylinder, Not Rs 942: Sitharaman Explains",
-   "at": "2026-12-23T15:14:31.641582+00:00"
-  },
-  {
-   "title": "India's rooftop solar sector: Could subsidy and billing changes trigger a slowdown after March 2027? Bernstein explains",
-   "at": "2026-12-23T15:14:31.641583+00:00"
-  },
-  {
-   "title": "Sebi bars 12 entities, orders deposit of ₹47.59 crore over unregistered investment advice",
-   "at": "2026-12-23T15:14:31.641584+00:00"
-  },
   {
    "title": "SEBI changes rules for SME IPOs and foreign investors",
    "at": "2026-12-23T16:53:53.536164+00:00",
@@ -3745,10 +3599,90 @@
   {
    "title": "Bihar To Verify Documents Of 5.80 Lakh Teachers, 1.50 Lakh Yet To Submit Certificates",
    "at": "2026-12-26T14:27:55.504653+00:00"
+  },
+  {
+   "title": "Paid your loan but still getting recovery calls? RBI study flags five banking failures affecting customers",
+   "at": "2026-12-26T15:55:27.654149+00:00"
+  },
+  {
+   "title": "Extra time to repay gold loans? Lenders approach RBI for 2-year extension as falling prices trigger margin calls",
+   "at": "2026-12-26T15:55:27.654152+00:00"
+  },
+  {
+   "title": "US Couple Who Allegedly Ran NGO Detained In Jaipur Over Child Sexual Abuse Videos",
+   "at": "2026-12-26T15:55:27.654153+00:00"
+  },
+  {
+   "title": "12,000mAh In A Phone Under 9mm? Oppo Just Did It With The A7 Ultra",
+   "at": "2026-12-26T15:55:27.654155+00:00"
+  },
+  {
+   "title": "Day 8 Of Hunger Strike: Jarange Says He May Head To Mumbai, Calls For 150 Maratha MLAs",
+   "at": "2026-12-26T15:55:27.654157+00:00"
+  },
+  {
+   "title": "'Matters To Us More Than Anything': Shah Rukh Khan Speaks Up After King's Maa Durga Scene Is Cut",
+   "at": "2026-12-26T15:55:27.654158+00:00"
+  },
+  {
+   "title": "Wait, What? Noida User Orders 21 Phones Worth Rs 3.46 Lakh, Chennai Man Spends Rs 5.43 Lakh On Cat Food",
+   "at": "2026-12-26T15:55:27.654160+00:00"
+  },
+  {
+   "title": "Mitchell Marsh's $8.4 Mn Deal Sparks A Rethink: Pakistan Plans New PSL Pay Model For Local Stars",
+   "at": "2026-12-26T15:55:27.654161+00:00"
+  },
+  {
+   "title": "Ramayana Box Office: Christmas Boost Takes Film's India Net Collection To Rs 1,101 Crore",
+   "at": "2026-12-26T15:55:27.654162+00:00"
+  },
+  {
+   "title": "Rs 1.89 Lakh Crore Investment, 6.37 Lakh Potential Jobs: Punjab Govt Presents Its Industry Report Card",
+   "at": "2026-12-26T15:55:27.654163+00:00"
+  },
+  {
+   "title": "Premier League Matchweek 17 Live Streaming: Check Schedule, Points Table Ahead Of Arsenal, Man City, Man Utd Matches",
+   "at": "2026-12-26T15:55:27.654165+00:00"
+  },
+  {
+   "title": "Mumbai Traffic Relief: BMC Removes 199 Illegal Structures Along 19.4-Km Stretch From Kurla To Mulund",
+   "at": "2026-12-26T15:55:27.654166+00:00"
+  },
+  {
+   "title": "RBI Rejected It In 2023. Now CRED Gets Nod To Fully Own Its Lending Arm",
+   "at": "2026-12-26T15:55:27.654167+00:00"
+  },
+  {
+   "title": "Xiaomi's Pro Phone Returns To India After 4 Years; Here's Everything Launching In January 2027",
+   "at": "2026-12-26T15:55:27.654168+00:00"
+  },
+  {
+   "title": "Mumbai's Day Temperature Drops 4C Below Normal, Beating Pune, Bengaluru; Colder Nights Ahead",
+   "at": "2026-12-26T15:55:27.654169+00:00"
+  },
+  {
+   "title": "Athimanoharam Box Office Collection Day 3: Mohanlal's Film Nears Rs 25 Crore India Net",
+   "at": "2026-12-26T15:55:27.654171+00:00"
+  },
+  {
+   "title": "Why Is December 26 Called Boxing Day? History, Origins And Sporting Traditions Explained",
+   "at": "2026-12-26T15:55:27.654172+00:00"
+  },
+  {
+   "title": "BSE Revises Price Bands For 38 Stocks From Monday; Shalimar Paints, SJ Corporation On The List",
+   "at": "2026-12-26T15:55:27.654175+00:00"
+  },
+  {
+   "title": "WhatsApp Admins May Soon Get Power To Stop Members From Posting Group Status Updates",
+   "at": "2026-12-26T15:55:27.654176+00:00"
+  },
+  {
+   "title": "Budget 2027: What Parents Want On Sukanya Samriddhi, PPF And Small Savings",
+   "at": "2026-12-26T15:55:27.654177+00:00"
   }
  ],
  "edition": {
   "day": "2026-12-26",
-  "read": 144
+  "read": 166
  }
 }
