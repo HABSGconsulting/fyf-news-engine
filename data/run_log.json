@@ -1,67 +1,6 @@
 {
   "runs": [
     {
-      "run_id": "2026-11-05T23:10:07.561546+05:30",
-      "status": "ok",
-      "posts_published": 1,
-      "policy_published": 0,
-      "items_seen": 3,
-      "items_evaluated": 1,
-      "items_skipped": 2,
-      "views_filtered": 0,
-      "more_reads": 0,
-      "learn_links_matched": 0,
-      "policy_seen": 4,
-      "policy_evaluated": 4,
-      "policy_skipped": 4,
-      "items_detail": [
-        {
-          "title": "Supreme Court upholds pension deduction rules for re-employed government staff",
-          "score": 5,
-          "gate": "Impact post",
-          "content_type": "news",
-          "persona": "salaried_taxpayer",
-          "category": "regulatory",
-          "actionability": 1,
-          "behavioral_risk": "low"
-        }
-      ],
-      "policy_detail": [
-        {
-          "title": "Ministry of Railways concludes year-long celebrations for 150 years of Vande Mataram",
-          "score": 1,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Railways",
-          "horizon": "Immediate",
-          "material": false
-        },
-        {
-          "title": "Prime Minister interacts with Indian contingent for Asian Para Games 2026",
-          "score": 1,
-          "gate": "Skip entirely",
-          "ministry": "Prime Minister's Office",
-          "horizon": "Immediate",
-          "material": false
-        },
-        {
-          "title": "Civil Services (Main) Examination 2026 written exam results declared",
-          "score": 2,
-          "gate": "Skip entirely",
-          "ministry": "Union Public Service Commission",
-          "horizon": "Immediate",
-          "material": false
-        },
-        {
-          "title": "Ministry of Culture signs MoU with Google Arts & Culture for digitization of cultural heritage",
-          "score": 2,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Culture",
-          "horizon": "Immediate",
-          "material": false
-        }
-      ]
-    },
-    {
       "run_id": "2026-11-06T00:30:36.086389+05:30",
       "status": "ok",
       "posts_published": 2,
@@ -30918,6 +30857,100 @@
         }
       ],
       "desk_notes": 9
+    },
+    {
+      "run_id": "2026-12-26T16:07:53.597974+05:30",
+      "status": "ok",
+      "posts_published": 3,
+      "policy_published": 1,
+      "items_seen": 35,
+      "items_evaluated": 3,
+      "items_skipped": 20,
+      "views_filtered": 11,
+      "learn_links_matched": 0,
+      "policy_seen": 4,
+      "policy_evaluated": 4,
+      "policy_skipped": 3,
+      "repeats_dropped": 5,
+      "items_detail": [
+        {
+          "title": "Check your loan status even after full repayment",
+          "score": 8,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "retail_borrower",
+          "category": "regulatory",
+          "actionability": 1,
+          "behavioral_risk": "medium"
+        },
+        {
+          "title": "Canada extends work permit exemption for nominees and spouses",
+          "score": 8,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "salaried_taxpayer",
+          "category": "regulatory",
+          "actionability": 1,
+          "behavioral_risk": "low"
+        },
+        {
+          "title": "US increases minimum investment for EB-5 visa starting 2027",
+          "score": 8,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "long_term_investor",
+          "category": "regulatory",
+          "actionability": 1,
+          "behavioral_risk": "medium"
+        }
+      ],
+      "policy_detail": [
+        {
+          "title": "",
+          "score": 2,
+          "effect": "",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "",
+          "score": 2,
+          "effect": "",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "New quality testing facility for plumbing valves and taps opened in Chennai",
+          "score": 6,
+          "effect": "institution",
+          "gate": "Policy Desk",
+          "ministry": "Ministry of Consumer Affairs, Food and Public Distribution",
+          "horizon": "Immediate",
+          "material": false
+        },
+        {
+          "title": "",
+          "score": 3,
+          "effect": "",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        }
+      ],
+      "queued_news": 0,
+      "queued_policy": 0,
+      "ai": {
+        "call gemini-3.5-flash-lite": 2,
+        "503 gemini-3.5-flash-lite": 1,
+        "bad_reply gemini-3.5-flash-lite": 1,
+        "call gemini-3.1-flash-lite": 6
+      },
+      "desk_notes": 4
     }
   ]
 }
