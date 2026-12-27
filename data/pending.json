@@ -1,316 +1,47 @@
 {
  "news": [],
- "policy": [],
+ "policy": [
+  {
+   "title": "कोई भी एजेंसी वीडियो कॉल पर किसी को गिरफ्तार नहीं करती: नागरिकों से डिजिटल गिरफ्तारी, साइबर धोखाधड़ी और डीपफेक के प्रति सतर्क रहने की अपील",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355670",
+   "summary": "",
+   "body": "",
+   "source": "PIB Ministry of Finance",
+   "feed_type": "policy",
+   "queued_at": "2026-12-27T10:50:27.689090+00:00",
+   "attempts": 1
+  },
+  {
+   "title": "​​​​​​​यदि कोई उपयोगकर्ता संतुष्ट नहीं है, तो शिकायत को अगले स्तर तक ले जाने की व्यवस्था होनी चाहिए: अश्विनी वैष्णव",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355664",
+   "summary": "",
+   "body": "",
+   "source": "PIB Ministry of Finance",
+   "feed_type": "policy",
+   "queued_at": "2026-12-27T10:50:27.689111+00:00",
+   "attempts": 1
+  },
+  {
+   "title": "​​​​​​​विधिक मापविज्ञान में सुधारों से उपभोक्ता संरक्षण और ईज़ ऑफ़ डूइंग बिज़नेस को मजबूती मिली",
+   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2355668",
+   "summary": "",
+   "body": "",
+   "source": "PIB Ministry of Finance",
+   "feed_type": "policy",
+   "queued_at": "2026-12-27T10:50:27.689115+00:00",
+   "attempts": 1
+  }
+ ],
  "desk": [
   {
    "url": "202612271318-prime-minister-announces-ex-gratia-for-bengaluru-south-accid",
    "title": "Prime Minister announces ex-gratia for Bengaluru South accident victims",
    "facts": "Prime Minister announces ex-gratia for Bengaluru South accident victims\nप्रधानमंत्री कार्यालय: Scheme\nThe Prime Minister expressed deep grief over a tragic accident in the Bengaluru South district of Karnataka and announced financial relief from the Prime Minister's National Relief Fund (PMNRF).\nFamilies of the deceased are entitled to receive financial relief, and injured persons can claim monetary assistance for their recovery.\nEligible families and injured persons should coordinate with local district authorities to receive the announced financial assistance.\nEx-gratia of Rs. 2 lakh for the next of kin of each deceased person.\nEx-gratia of Rs. 50,000 for each injured person.\nRs. 2 lakh: ex-gratia for deceased\nRs. 50,000: ex-gratia for injured",
    "queued_at": "2026-12-27T07:51:04.364410+00:00",
-   "attempts": 1
+   "attempts": 2
   }
  ],
  "recent_titles": [
-  {
-   "title": "Ensure your sold car is transferred to the new owner",
-   "at": "2026-12-24T07:58:09.803035+00:00",
-   "headline": true
-  },
-  {
-   "title": "PM Surya Ghar Yojana portal reopens with stricter deadlines",
-   "at": "2026-12-24T07:58:09.803379+00:00",
-   "headline": true
-  },
-  {
-   "title": "What to do if your movie screening is delayed at the cinema",
-   "at": "2026-12-24T07:58:09.804123+00:00",
-   "headline": true
-  },
-  {
-   "title": "Court rules minimum bank balance is not a taxable service",
-   "at": "2026-12-24T07:58:09.804467+00:00",
-   "headline": true
-  },
-  {
-   "title": "Holding two PAN cards can lead to a ₹10,000 penalty",
-   "at": "2026-12-24T07:58:09.804871+00:00",
-   "headline": true
-  },
-  {
-   "title": "Plan your festive spending to avoid a January debt trap",
-   "at": "2026-12-24T07:58:09.805215+00:00",
-   "headline": true
-  },
-  {
-   "title": "You may stop getting SMS alerts for small UPI payments",
-   "at": "2026-12-24T07:58:09.805575+00:00",
-   "headline": true
-  },
-  {
-   "title": "Is your 'No-Cost EMI' actually free?",
-   "at": "2026-12-24T07:58:09.805913+00:00",
-   "headline": true
-  },
-  {
-   "title": "IRCTC to consider interim dividend; record date set for January",
-   "at": "2026-12-24T07:58:09.806290+00:00",
-   "headline": true
-  },
-  {
-   "title": "Sudarshan Chemical to buy back shares worth ₹210 crore",
-   "at": "2026-12-24T07:58:09.806700+00:00",
-   "headline": true
-  },
-  {
-   "title": "Carlsberg India shares list with a 20% premium",
-   "at": "2026-12-24T07:58:09.807050+00:00",
-   "headline": true
-  },
-  {
-   "title": "Government to reopen solar scheme portal on January 4",
-   "at": "2026-12-24T07:58:09.807417+00:00",
-   "headline": true
-  },
-  {
-   "title": "Japan bond yields steady as government plans unchanged debt issuance",
-   "at": "2026-12-24T07:58:09.807568+00:00"
-  },
-  {
-   "title": "Rupee rises 8 paise to 92.71 against US dollar in early trade",
-   "at": "2026-12-24T07:58:09.807571+00:00"
-  },
-  {
-   "title": "India bonds hemmed in by debt supply, oil-led caution",
-   "at": "2026-12-24T07:58:09.807572+00:00"
-  },
-  {
-   "title": "Why is REalloys stock surging? China rare-earth curbs trigger rally",
-   "at": "2026-12-24T07:58:09.807573+00:00"
-  },
-  {
-   "title": "Nissan shares surge 15% on Toyota tie-up talks: 5 things to know",
-   "at": "2026-12-24T07:58:09.807575+00:00"
-  },
-  {
-   "title": "Emkay’s top stock picks for 2027: HDFC Bank, Adani Ports, 9 others with up to 37% upside potential",
-   "at": "2026-12-24T07:58:09.807576+00:00"
-  },
-  {
-   "title": "Bosch among 3 stocks closed crossing above VWAP. Do you own any?",
-   "at": "2026-12-24T07:58:09.807578+00:00"
-  },
-  {
-   "title": "Eternal among 3 stocks flashing White Marubozu pattern",
-   "at": "2026-12-24T07:58:09.807579+00:00"
-  },
-  {
-   "title": "JBM Auto among 4 stocks flashing RSI Trending Up signal",
-   "at": "2026-12-24T07:58:09.807580+00:00"
-  },
-  {
-   "title": "Specialised Investment Funds: Quant leads six-month returns at over 23%; how equity and hybrid SIF strategies performed",
-   "at": "2026-12-24T07:58:09.807582+00:00"
-  },
-  {
-   "title": "Gold, silver prices in 2027: Why silver could outperform gold as investors turn to precious metals",
-   "at": "2026-12-24T07:58:09.807583+00:00"
-  },
-  {
-   "title": "Gold rate prediction on Christmas Eve: Yellow metal recovers; will prices rise further as year-end holidays approach?",
-   "at": "2026-12-24T07:58:09.807584+00:00"
-  },
-  {
-   "title": "Gold rate on December 24: Check how much 22k gold prices cost at Malabar Gold, Kalyan Jewellers, Tanishq across cities",
-   "at": "2026-12-24T07:58:09.807585+00:00"
-  },
-  {
-   "title": "How much of your salary should you invest? 5 money habits Reddit users shared, including one who saves 70%",
-   "at": "2026-12-24T07:58:09.807587+00:00"
-  },
-  {
-   "title": "Indian banks seek to expand cyber insurance as AI risks mount",
-   "at": "2026-12-24T07:58:09.807588+00:00"
-  },
-  {
-   "title": "UAE investors are pulling stake in Trump family-linked crypto firm",
-   "at": "2026-12-24T07:58:09.807589+00:00"
-  },
-  {
-   "title": "Retirement bucket strategy: Is your safe-money plan putting your retirement savings at risk?",
-   "at": "2026-12-24T07:58:09.807590+00:00"
-  },
-  {
-   "title": "MCX gold, silver rise over 1%: What is driving prices and key levels to watch",
-   "at": "2026-12-24T07:58:09.807592+00:00"
-  },
-  {
-   "title": "IRDAI proposed reforms: What businesses should know about corporate insurance distribution",
-   "at": "2026-12-24T07:58:09.807593+00:00"
-  },
-  {
-   "title": "Where did Indians travel in 2026? Insurance data shows changing destination preferences",
-   "at": "2026-12-24T07:58:09.807594+00:00"
-  },
-  {
-   "title": "From Shah Rukh Khan’s Delhi Home To Amitabh Bachchan’s Ayodhya Plot: Key Celeb Property Purchases Of 2026",
-   "at": "2026-12-24T07:58:09.807595+00:00"
-  },
-  {
-   "title": "Sunny Leone Receives Rs 10 Crore Extortion Threat. What We Know",
-   "at": "2026-12-24T07:58:09.807596+00:00"
-  },
-  {
-   "title": "Gold And Silver Rates Live, Dec 24: Silver Prices Pop 2%, Gold Over 1%; Check City-Wise 18K, 22K And 24K Gold Prices In Maharashtra, UP And More",
-   "at": "2026-12-24T07:58:09.807598+00:00"
-  },
-  {
-   "title": "Sudarshan Chemical Approves Rs 210 Crore Buyback At Maximum Price Of Rs 1,250 Per Share",
-   "at": "2026-12-24T07:58:09.807599+00:00"
-  },
-  {
-   "title": "Budget 2027: Families Squeezed In 2026 Say Salaries Didn't Keep Up With EMIs",
-   "at": "2026-12-24T07:58:09.807600+00:00"
-  },
-  {
-   "title": "Air India Crash: 'We Are Out Of The Air Crash Effect': N Chandrasekaran On Airline's Recovery And Road Ahead",
-   "at": "2026-12-24T07:58:09.807601+00:00"
-  },
-  {
-   "title": "TCS, Infosys, Wipro: Motilal Oswal Sees No Q3 Shock For IT Stocks, Prefers HCLTech, Tech Mahindra And Coforge",
-   "at": "2026-12-24T07:58:09.807602+00:00"
-  },
-  {
-   "title": "'I Pay Road Tax, I Expect Reimbursement': Royal Enfield Owner Builds App To Fight Pothole Damage",
-   "at": "2026-12-24T07:58:09.807604+00:00"
-  },
-  {
-   "title": "A Look At Priyanka Chopra's 'Magical Time Of The Year'",
-   "at": "2026-12-24T07:58:09.807605+00:00"
-  },
-  {
-   "title": "King Box Office Collection Day 1: Shah Rukh Khan Starrer Off To A Strong Start, Mints Rs 11.31 Crore",
-   "at": "2026-12-24T07:58:09.807606+00:00"
-  },
-  {
-   "title": "AARAMBH 2026: Adani International School Hosts Gujarat's First Student-Led IB Festival of Hope",
-   "at": "2026-12-24T07:58:09.807607+00:00"
-  },
-  {
-   "title": "'You Made Our World Happier:' Arbaaz, Sshura Khan Reveal Daughter Sipaara's Face On Wedding Anniversary",
-   "at": "2026-12-24T07:58:09.807608+00:00"
-  },
-  {
-   "title": "From Home Alone To The Grinch: 5 Movies To Watch This Christmas",
-   "at": "2026-12-24T07:58:09.807610+00:00"
-  },
-  {
-   "title": "Can A Tukaram Mundhe-Like Officer Fix Mumbai's Garbage Problem? Why Bombay High Court Mentioned Maharashtra FDA Chief's Name",
-   "at": "2026-12-24T07:58:09.807611+00:00"
-  },
-  {
-   "title": "The Biggest Viral Moments Of 2026: Over 15 Incidents That Broke The Internet",
-   "at": "2026-12-24T07:58:09.807612+00:00"
-  },
-  {
-   "title": "MMTC Shares Jump 14% In A Falling Market, What's Driving The Sudden Rally?",
-   "at": "2026-12-24T07:58:09.807613+00:00"
-  },
-  {
-   "title": "'Great Pride For Country': Ashwini Vaishnaw Says India Is Now World's Second Largest Cargo Carrying Railway",
-   "at": "2026-12-24T07:58:09.807614+00:00"
-  },
-  {
-   "title": "Why Markets Are Falling Today? Sensex Slides Nearly 700 Points, Nifty Near 25,300; Three Reasons",
-   "at": "2026-12-24T07:58:09.807615+00:00"
-  },
-  {
-   "title": "Athimanoharam Box Office Collection Day 1: Mohanlal Starrer Makes A Strong Start, Earns Rs 2.70 Crore",
-   "at": "2026-12-24T07:58:09.807616+00:00"
-  },
-  {
-   "title": "Metals producers face contrasting fortunes in 2027 after a robust 2026",
-   "at": "2026-12-24T07:58:09.807618+00:00"
-  },
-  {
-   "title": "Merger News: Infosys subsidiary Optimum Achieve Holdings approves amalgamation of these 3 companies | Details of firms",
-   "at": "2026-12-24T07:58:09.807619+00:00"
-  },
-  {
-   "title": "Q3 Results Preview: TCS, Infosys, HCLTech, TechM: What does Motilal Oswal expects in Q3 amid rupee appreciation?",
-   "at": "2026-12-24T07:58:09.807620+00:00"
-  },
-  {
-   "title": "Muthoot FinCorp bond issue: Get fixed return of 9.10% annually, minimum investment ₹1,000; check rating, maturity",
-   "at": "2026-12-24T07:58:09.807621+00:00"
-  },
-  {
-   "title": "Can Tata Capital’s diversified book cushion it against headwinds?",
-   "at": "2026-12-24T07:58:09.807622+00:00"
-  },
-  {
-   "title": "Why is TVS Supply Chain share price falling today? Stock crashes 7% after large trade, expert decodes technical outlook",
-   "at": "2026-12-24T07:58:09.807624+00:00"
-  },
-  {
-   "title": "Sebi's big rule reset! FPI relief, SME IPO overhaul and tighter market rules explained",
-   "at": "2026-12-24T07:58:09.807626+00:00"
-  },
-  {
-   "title": "He handed over his Maruti 800, but the dealer never transferred it: Why a 74-year-old was dragged to court",
-   "at": "2026-12-24T07:58:09.807627+00:00"
-  },
-  {
-   "title": "PM Surya Ghar Yojana: Portal reopens on January 4 with tighter deadlines; what applicants need to know",
-   "at": "2026-12-24T07:58:09.807628+00:00"
-  },
-  {
-   "title": "8th Pay Commission fitment factor analysis: Axis Bank estimates ₹3.8 lakh crore payout; Motilal Oswal sees ₹2.4L Cr cost",
-   "at": "2026-12-24T07:58:09.807630+00:00"
-  },
-  {
-   "title": "ITAT relief on cash deposits: Why ₹6.53 lakh redeposited from earlier bank withdrawals escaped tax under Section 69A",
-   "at": "2026-12-24T07:58:09.807631+00:00"
-  },
-  {
-   "title": "PVR ordered to pay ₹75,000 over 22-minute movie delay: What the ruling means for cinema-goers",
-   "at": "2026-12-24T07:58:09.807632+00:00"
-  },
-  {
-   "title": "Madras High Court quashes ₹138-cr tax demand on Tamilnad Mercantile Bank",
-   "at": "2026-12-24T07:58:09.807633+00:00"
-  },
-  {
-   "title": "Have you got two PAN cards? Penalty, rules and how to cancel the extra one",
-   "at": "2026-12-24T07:58:09.807634+00:00"
-  },
-  {
-   "title": "Christmas and New Year 2027: 9 smart ways to celebrate without falling into a January debt trap",
-   "at": "2026-12-24T07:58:09.807635+00:00"
-  },
-  {
-   "title": "UPI transactions below ₹500: What the new SMS alert change means for users",
-   "at": "2026-12-24T07:58:09.807637+00:00"
-  },
-  {
-   "title": "No-cost EMI: Is it really free or are you paying for it somewhere else",
-   "at": "2026-12-24T07:58:09.807638+00:00"
-  },
-  {
-   "title": "IRCTC dividend 2026: Board meeting soon to announce cash reward for shareholders; record date fixed",
-   "at": "2026-12-24T07:58:09.807639+00:00"
-  },
-  {
-   "title": "Sudarshan Chemical buyback: Board approves ₹210 crore share repurchase; check price, other key details",
-   "at": "2026-12-24T07:58:09.807640+00:00"
-  },
-  {
-   "title": "Carlsberg India IPO makes strong debut! Check gains, company financials, other details you should know post-listing",
-   "at": "2026-12-24T07:58:09.807641+00:00"
-  },
-  {
-   "title": "Waaree Energies vs Vikram Solar vs Acme Solar: Top solar stock to buy as PM Surya Ghar portal reopening on Jan 4, 2027",
-   "at": "2026-12-24T07:58:09.807643+00:00"
-  },
   {
    "title": "Two companies fix record dates for bonus and rights issues",
    "at": "2026-12-24T10:56:44.965201+00:00",
@@ -3419,10 +3150,144 @@
   {
    "title": "Budget 2027: You Pay STT Even When You Lose, And LTCG When You Win. Is The Govt About To Change Both?",
    "at": "2026-12-27T07:50:14.110954+00:00"
+  },
+  {
+   "title": "Steps to check your CM Kamal Yojana payment status",
+   "at": "2026-12-27T10:49:55.733149+00:00",
+   "headline": true
+  },
+  {
+   "title": "Understanding health insurance terms to avoid claim issues",
+   "at": "2026-12-27T10:49:55.733329+00:00",
+   "headline": true
+  },
+  {
+   "title": "Uttar Pradesh to target meritorious girls in Rani Laxmibai Scooty Yojana",
+   "at": "2026-12-27T10:49:55.733526+00:00",
+   "headline": true
+  },
+  {
+   "title": "Your taxes and compliance rules change as new Income-tax Act takes effect",
+   "at": "2026-12-27T10:49:55.733735+00:00",
+   "headline": true
+  },
+  {
+   "title": "Industry seeks faster tax dispute resolution and simplified TDS rates",
+   "at": "2026-12-27T10:49:55.733950+00:00",
+   "headline": true
+  },
+  {
+   "title": "Check your travel plans if flying to or from Srinagar",
+   "at": "2026-12-27T10:49:55.734154+00:00",
+   "headline": true
+  },
+  {
+   "title": "After a forgettable 2026 for Nifty, 10 ways investors could make money in 2027",
+   "at": "2026-12-27T10:49:55.734234+00:00"
+  },
+  {
+   "title": "8th Pay Commission salary: How ₹35,000 basic pay could rise to ₹1.34 lakh under different fitment factor scenarios",
+   "at": "2026-12-27T10:49:55.734236+00:00"
+  },
+  {
+   "title": "Builder sells your booked plot to another buyer after taking money: Can you claim compensation beyond a refund?",
+   "at": "2026-12-27T10:49:55.734237+00:00"
+  },
+  {
+   "title": "Consumer panel in Raipur asks Hyundai dealer to refund ₹40,000 after customer finds incorrect chassis, engine number",
+   "at": "2026-12-27T10:49:55.734239+00:00"
+  },
+  {
+   "title": "Cricketer Mohammed Shami Joins RLD In Presence Of Jayant Chaudhary At Native Village In Amroha",
+   "at": "2026-12-27T10:49:55.734241+00:00"
+  },
+  {
+   "title": "Nifty 2027 Outlook: Survey Pegs Base Case At 28,500-30,500; Defence, AI, Banks Lead Top Bets",
+   "at": "2026-12-27T10:49:55.734243+00:00"
+  },
+  {
+   "title": "Gold Crashes, Copper Holds: How To Play Commodities Amid The Rate Hike Cycle In 2027?",
+   "at": "2026-12-27T10:49:55.734245+00:00"
+  },
+  {
+   "title": "Reality Box Office Collection Day 2: Kiran Abbavaram's Film Earns Rs 6.75 Crore, Worldwide Collection Nears Rs 18 Crore",
+   "at": "2026-12-27T10:49:55.734246+00:00"
+  },
+  {
+   "title": "Irandu Vaanam Box Office Collection Day 2: Vishnu Vishal-Mamitha Baiju Film Earnings Doubles",
+   "at": "2026-12-27T10:49:55.734248+00:00"
+  },
+  {
+   "title": "Gulf Oil Wants To Grow Three Times Faster Than The Industry. Can It Beat The Oil Shock?",
+   "at": "2026-12-27T10:49:55.734249+00:00"
+  },
+  {
+   "title": "Forget Happy Birthday, Zepto Users Ordered More 'Sorry' Cards In 2026",
+   "at": "2026-12-27T10:49:55.734251+00:00"
+  },
+  {
+   "title": "Virat Kohli Shares Ordeal During Kabini Trip: People Stopped Car, Banged On Windows, Left Kids Scared",
+   "at": "2026-12-27T10:49:55.734252+00:00"
+  },
+  {
+   "title": "Gold ETFs Draw Record Rs 58,476 Crore After A Brutal 2026 Reset: Is It Time To Stagger In?",
+   "at": "2026-12-27T10:49:55.734254+00:00"
+  },
+  {
+   "title": "Dhaka Reiterates Position On Ousted PM Amid Massive Clampdown Along Border",
+   "at": "2026-12-27T10:49:55.734255+00:00"
+  },
+  {
+   "title": "Olectra Greentech shares in focus as company bags ₹800-crore order for 700 electric buses; stock down 19% in 2026",
+   "at": "2026-12-27T10:49:55.734256+00:00"
+  },
+  {
+   "title": "Small cap stock to buy: Why HDFC Securities sees up to 30% returns - check share, target price",
+   "at": "2026-12-27T10:49:55.734258+00:00"
+  },
+  {
+   "title": "Nifty Pharma stocks on a high-dose rally! Laurus Labs, Gland Pharma and 6 others rally up to 163%; what’s next in 2027?",
+   "at": "2026-12-27T10:49:55.734259+00:00"
+  },
+  {
+   "title": "Stocks to watch tomorrow Monday, 28 December: Why RailTel, Data Patterns, SpiceJet, CIAN Agro, other shares are in focus",
+   "at": "2026-12-27T10:49:55.734261+00:00"
+  },
+  {
+   "title": "Volatile ride ahead, but rupee set to navigate global turbulence with more resilience in 2027",
+   "at": "2026-12-27T10:49:55.734263+00:00"
+  },
+  {
+   "title": "8th Pay Commission expected salary hike: Vikas Khemani sees 20-30% increase in packages of Central government employees",
+   "at": "2026-12-27T10:49:55.734265+00:00"
+  },
+  {
+   "title": "CM Kamal Yojana: Why you may not have received ₹10,000? Your guide on how to fix errors, check online status and more",
+   "at": "2026-12-27T10:49:55.734266+00:00"
+  },
+  {
+   "title": "Five health insurance traps that can catch even well-informed policyholders off guard",
+   "at": "2026-12-27T10:49:55.734267+00:00"
+  },
+  {
+   "title": "UP Rani Laxmibai Scooty Yojana to target 25,500+ meritorious girls in Phase 1: What students should know today",
+   "at": "2026-12-27T10:49:55.734269+00:00"
+  },
+  {
+   "title": "Tax reforms gather pace; investors look to Budget 2027 for LTCG, STT relief",
+   "at": "2026-12-27T10:49:55.734270+00:00"
+  },
+  {
+   "title": "Budget 2027-28: CII Pushes For Faster Tax Dispute Resolution, Simplified TDS Rates",
+   "at": "2026-12-27T10:49:55.734272+00:00"
+  },
+  {
+   "title": "Srinagar Receives Highest Single-Day Snow In Over A Decade; Flight Operations Affected",
+   "at": "2026-12-27T10:49:55.734273+00:00"
   }
  ],
  "edition": {
   "day": "2026-12-27",
-  "read": 62
+  "read": 94
  }
 }

@@ -1,23 +1,6 @@
 {
   "runs": [
     {
-      "run_id": "2026-11-06T22:26:23.716822+05:30",
-      "status": "ok",
-      "posts_published": 0,
-      "policy_published": 0,
-      "items_seen": 1,
-      "items_evaluated": 0,
-      "items_skipped": 1,
-      "views_filtered": 0,
-      "more_reads": 0,
-      "learn_links_matched": 0,
-      "policy_seen": 0,
-      "policy_evaluated": 0,
-      "policy_skipped": 0,
-      "items_detail": [],
-      "policy_detail": []
-    },
-    {
       "run_id": "2026-11-07T00:00:30.776718+05:30",
       "status": "ok",
       "posts_published": 0,
@@ -30986,6 +30969,140 @@
         }
       ],
       "desk_notes": 8
+    },
+    {
+      "run_id": "2026-12-27T16:20:43.236910+05:30",
+      "status": "gemini_partial",
+      "posts_published": 6,
+      "policy_published": 0,
+      "items_seen": 26,
+      "items_evaluated": 6,
+      "items_skipped": 12,
+      "views_filtered": 7,
+      "learn_links_matched": 0,
+      "policy_seen": 8,
+      "policy_evaluated": 5,
+      "policy_skipped": 5,
+      "repeats_dropped": 7,
+      "items_detail": [
+        {
+          "title": "Steps to check your CM Kamal Yojana payment status",
+          "score": 9,
+          "gate": "Impact post + Premium + Blog",
+          "content_type": "news",
+          "persona": "new_investor",
+          "category": null,
+          "actionability": 2,
+          "behavioral_risk": "medium"
+        },
+        {
+          "title": "Understanding health insurance terms to avoid claim issues",
+          "score": 7,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "mutual_fund_investor",
+          "category": "product",
+          "actionability": 1,
+          "behavioral_risk": "low"
+        },
+        {
+          "title": "Uttar Pradesh to target meritorious girls in Rani Laxmibai Scooty Yojana",
+          "score": 8,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "new_investor",
+          "category": "house",
+          "actionability": 2,
+          "behavioral_risk": "low"
+        },
+        {
+          "title": "Your taxes and compliance rules change as new Income-tax Act takes effect",
+          "score": 8,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "salaried_taxpayer",
+          "category": "taxation",
+          "actionability": 1,
+          "behavioral_risk": "medium"
+        },
+        {
+          "title": "Industry seeks faster tax dispute resolution and simplified TDS rates",
+          "score": 8,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "business_owner",
+          "category": "taxation",
+          "actionability": 1,
+          "behavioral_risk": "low"
+        },
+        {
+          "title": "Check your travel plans if flying to or from Srinagar",
+          "score": 6,
+          "gate": "Impact post",
+          "content_type": "news",
+          "persona": "new_investor",
+          "category": "macro",
+          "actionability": 1,
+          "behavioral_risk": "medium"
+        }
+      ],
+      "policy_detail": [
+        {
+          "title": "",
+          "score": 3,
+          "effect": "",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "",
+          "score": 2,
+          "effect": "",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "",
+          "score": 4,
+          "effect": "",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "",
+          "score": 3,
+          "effect": "",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "",
+          "score": 2,
+          "effect": "",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        }
+      ],
+      "queued_news": 0,
+      "queued_policy": 3,
+      "ai": {
+        "call gemini-3.5-flash-lite": 4,
+        "bad_reply gemini-3.5-flash-lite": 2,
+        "503 gemini-3.5-flash-lite": 1,
+        "call gemini-3.1-flash-lite": 12,
+        "timeout gemini-3.1-flash-lite": 4
+      },
+      "desk_notes": 6
     }
   ]
 }
