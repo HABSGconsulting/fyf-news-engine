@@ -1,34 +1,6 @@
 {
   "runs": [
     {
-      "run_id": "2026-11-07T08:43:25.024870+05:30",
-      "status": "ok",
-      "posts_published": 1,
-      "policy_published": 0,
-      "items_seen": 3,
-      "items_evaluated": 1,
-      "items_skipped": 1,
-      "views_filtered": 0,
-      "more_reads": 1,
-      "learn_links_matched": 0,
-      "policy_seen": 0,
-      "policy_evaluated": 0,
-      "policy_skipped": 0,
-      "items_detail": [
-        {
-          "title": "Planning a bank visit? Check if your branch is open today",
-          "score": 6,
-          "gate": "Impact post",
-          "content_type": "news",
-          "persona": "retail_borrower",
-          "category": "regulatory",
-          "actionability": 1,
-          "behavioral_risk": "low"
-        }
-      ],
-      "policy_detail": []
-    },
-    {
       "run_id": "2026-11-07T13:18:53.825153+05:30",
       "status": "ok",
       "posts_published": 1,
@@ -31380,6 +31352,60 @@
         "503 gemini-3.5-flash-lite": 1
       },
       "desk_notes": 1
+    },
+    {
+      "run_id": "2026-12-28T00:05:52.314160+05:30",
+      "status": "ok",
+      "posts_published": 3,
+      "policy_published": 0,
+      "items_seen": 4,
+      "items_evaluated": 3,
+      "items_skipped": 0,
+      "views_filtered": 1,
+      "learn_links_matched": 0,
+      "policy_seen": 0,
+      "policy_evaluated": 0,
+      "policy_skipped": 0,
+      "repeats_dropped": 0,
+      "items_detail": [
+        {
+          "title": "Over 36 million women apply for the Uttar Pradesh financial assistance scheme",
+          "score": 9,
+          "gate": "Impact post + Premium + Blog",
+          "content_type": "news",
+          "persona": "new_investor",
+          "category": "behavioral",
+          "actionability": 2,
+          "behavioral_risk": "medium"
+        },
+        {
+          "title": "Avoid hidden forex charges and ATM fees while studying abroad",
+          "score": 7,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "new_investor",
+          "category": "behavioral",
+          "actionability": 2,
+          "behavioral_risk": "medium"
+        },
+        {
+          "title": "Cyber-attacks on banks may lead to higher precautionary cash holding by customers",
+          "score": 6,
+          "gate": "Impact post",
+          "content_type": "news",
+          "persona": "fixed_income_investor",
+          "category": "macro",
+          "actionability": 1,
+          "behavioral_risk": "medium"
+        }
+      ],
+      "policy_detail": [],
+      "queued_news": 0,
+      "queued_policy": 0,
+      "ai": {
+        "call gemini-3.5-flash-lite": 3
+      },
+      "desk_notes": 3
     }
   ]
 }
