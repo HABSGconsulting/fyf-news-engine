@@ -219,3 +219,13 @@ def test_an_institution_story_is_published_and_marked_for_institutions():
                                           family_effect="institution"))
     files = build_policy_card(card, datetime(2026, 12, 23, tzinfo=timezone.utc))
     assert len(files) == 2 and all('audience: "institution"' in body for body in files.values())
+
+
+def test_project_and_progress_headlines_are_not_news():
+    from src.compliance.not_news import not_news
+    assert not_news("Cabinet approves 6-laning of Hyderabad-Vijayawada section on NH-65")
+    assert not_news("Urban local bodies trained to leverage carbon credits")
+    assert not_news("New quality testing facility for taps opened in Chennai")
+    assert not not_news("New rules for failed digital payments and customer compensation")
+    assert not not_news("Cashless treatment available for road accident victims at designated hospitals")
+    assert not not_news("Provident Fund Trusts amnesty scheme extended by six months")

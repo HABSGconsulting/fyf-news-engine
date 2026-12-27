@@ -1,4 +1,6 @@
 from pydantic import BaseModel, Field, field_validator, model_validator
+
+from src.compliance.not_news import not_news
 from typing import Optional, Literal, List, Dict, Any
 from enum import Enum
 
@@ -475,7 +477,7 @@ class PolicyCard(BaseModel):
         if not self.sentiment or self.sentiment.strip() not in _VALID_SENTIMENTS:
             self.sentiment = "neutral"
         # a high score alone does not publish: the story must change something for someone
-        if self.relevance_score < 6 or self.family_effect == "none":
+        if self.relevance_score < 6 or self.family_effect == "none" or not_news(self.headline):
             self.gate_action = "Skip entirely"
             self.materiality_flag = False
             self.context_and_trigger = None
