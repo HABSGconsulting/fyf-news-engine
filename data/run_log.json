@@ -1,15 +1,6 @@
 {
   "runs": [
     {
-      "run_id": "2026-11-07T02:33:06.129207+05:30",
-      "status": "skipped",
-      "posts_published": 0,
-      "policy_published": 0,
-      "items_seen": 0,
-      "items_skipped": 0,
-      "more_reads": 0
-    },
-    {
       "run_id": "2026-11-07T06:45:23.624321+05:30",
       "status": "ok",
       "posts_published": 0,
@@ -31286,6 +31277,91 @@
         "call gemini-3.1-flash-lite": 5
       },
       "desk_notes": 8
+    },
+    {
+      "run_id": "2026-12-27T22:10:00.999953+05:30",
+      "status": "ok",
+      "posts_published": 5,
+      "policy_published": 0,
+      "items_seen": 19,
+      "items_evaluated": 5,
+      "items_skipped": 11,
+      "views_filtered": 3,
+      "learn_links_matched": 0,
+      "policy_seen": 1,
+      "policy_evaluated": 1,
+      "policy_skipped": 1,
+      "repeats_dropped": 1,
+      "items_detail": [
+        {
+          "title": "Your bank may stop sending SMS alerts for small UPI payments",
+          "score": 9,
+          "gate": "Impact post + Premium + Blog",
+          "content_type": "news",
+          "persona": "new_investor",
+          "category": "regulatory",
+          "actionability": 1,
+          "behavioral_risk": "medium"
+        },
+        {
+          "title": "Japan\u2019s SMFG prepares for majority stake in YES Bank",
+          "score": 9,
+          "gate": "Impact post + Premium + Blog",
+          "content_type": "news",
+          "persona": "long_term_investor",
+          "category": "macro",
+          "actionability": 1,
+          "behavioral_risk": "low"
+        },
+        {
+          "title": "Consumer court orders payout after retiree loses money in mis-sold policies",
+          "score": 7,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "fixed_income_investor",
+          "category": "regulatory",
+          "actionability": 1,
+          "behavioral_risk": "medium"
+        },
+        {
+          "title": "Madhya Pradesh transfers \u20b91,700 crore under Kisan Kalyan Yojana",
+          "score": 9,
+          "gate": "Impact post + Premium + Blog",
+          "content_type": "news",
+          "persona": "business_owner",
+          "category": "macro",
+          "actionability": 2,
+          "behavioral_risk": "low"
+        },
+        {
+          "title": "India imposes five-year duty on jute imports from Bangladesh and Nepal",
+          "score": 7,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "business_owner",
+          "category": "macro",
+          "actionability": 0,
+          "behavioral_risk": null
+        }
+      ],
+      "policy_detail": [
+        {
+          "title": "",
+          "score": 1,
+          "effect": "",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        }
+      ],
+      "queued_news": 0,
+      "queued_policy": 0,
+      "ai": {
+        "call gemini-3.5-flash-lite": 6,
+        "bad_reply gemini-3.5-flash-lite": 1
+      },
+      "desk_notes": 5
     }
   ]
 }
