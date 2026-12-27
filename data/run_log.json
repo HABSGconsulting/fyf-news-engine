@@ -1,40 +1,6 @@
 {
   "runs": [
     {
-      "run_id": "2026-11-07T00:00:30.776718+05:30",
-      "status": "ok",
-      "posts_published": 0,
-      "policy_published": 1,
-      "items_seen": 3,
-      "items_evaluated": 0,
-      "items_skipped": 2,
-      "views_filtered": 1,
-      "more_reads": 0,
-      "learn_links_matched": 0,
-      "policy_seen": 2,
-      "policy_evaluated": 2,
-      "policy_skipped": 1,
-      "items_detail": [],
-      "policy_detail": [
-        {
-          "title": "Release of results for Combined Stenographer (Grade B/Grade I) Limited Departmental Competitive Examination 2019-2021.",
-          "score": 2,
-          "gate": "Skip entirely",
-          "ministry": "Department of Personnel and Training",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        },
-        {
-          "title": "Launch of Semicon 2.0 portal and approval of 12 applicants under the Electronics Components Manufacturing Scheme.",
-          "score": 7,
-          "gate": "Policy Desk",
-          "ministry": "Ministry of Electronics and Information Technology",
-          "horizon": "Cyclical (1-3Y)",
-          "material": false
-        }
-      ]
-    },
-    {
       "run_id": "2026-11-07T01:35:41.090216+05:30",
       "status": "ok",
       "posts_published": 0,
@@ -31103,6 +31069,107 @@
         "timeout gemini-3.1-flash-lite": 4
       },
       "desk_notes": 6
+    },
+    {
+      "run_id": "2026-12-27T17:38:01.902911+05:30",
+      "status": "ok",
+      "posts_published": 0,
+      "policy_published": 3,
+      "items_seen": 15,
+      "items_evaluated": 2,
+      "items_skipped": 11,
+      "views_filtered": 2,
+      "learn_links_matched": 0,
+      "policy_seen": 4,
+      "policy_evaluated": 4,
+      "policy_skipped": 1,
+      "repeats_dropped": 0,
+      "items_detail": [
+        {
+          "title": "Indian Oil announces interim dividend of \u20b93 per share for shareholders",
+          "score": 7,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "long_term_investor",
+          "category": "performance",
+          "actionability": 1,
+          "behavioral_risk": "low"
+        },
+        {
+          "title": "Vedanta Aluminium sets \u20b93,400 crore share buyback record date",
+          "score": 9,
+          "gate": "Impact post + Premium + Blog",
+          "content_type": "news",
+          "persona": "long_term_investor",
+          "category": "performance",
+          "actionability": 2,
+          "behavioral_risk": "medium"
+        }
+      ],
+      "policy_detail": [
+        {
+          "title": "Beware of fake digital arrest scams; no agency arrests via video call",
+          "score": 8,
+          "effect": "must_do",
+          "gate": "Policy Desk",
+          "ministry": "Ministry of Electronics and Information Technology",
+          "horizon": "Immediate",
+          "material": true
+        },
+        {
+          "title": "Proposed three-tier grievance system for online safety and user complaints",
+          "score": 7,
+          "effect": "entitled",
+          "gate": "Policy Desk",
+          "ministry": "Ministry of Electronics and Information Technology",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "New legal metrology rules and compliance reforms for businesses and MSMEs",
+          "score": 7,
+          "effect": "institution",
+          "gate": "Policy Desk",
+          "ministry": "Ministry of Consumer Affairs, Food and Public Distribution",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "",
+          "score": 2,
+          "effect": "none",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        }
+      ],
+      "queued_news": 0,
+      "queued_policy": 0,
+      "ai": {
+        "call gemini-3.5-flash-lite": 3,
+        "503 gemini-3.5-flash-lite": 1,
+        "call gemini-3.1-flash-lite": 2
+      },
+      "quarantined": [
+        {
+          "title": "Indian Oil announces interim dividend of \u20b93 per share for shareholders",
+          "reasons": [
+            "one company's shares: announces interim dividend"
+          ],
+          "source": "https://www.livemint.com/market/stock-market-news/indian-oil-dividend-record-date-this-week-maharatna-psu-to-reward-investors-check-amount-timeline-and-other-details-11798366605668.html",
+          "story": "20261227-1736-indian-oil-announces-interim-dividend-of-3-per"
+        },
+        {
+          "title": "Vedanta Aluminium sets \u20b93,400 crore share buyback record date",
+          "reasons": [
+            "public issue of one company: share buyback"
+          ],
+          "source": "https://www.livemint.com/market/stock-market-news/vedanta-aluminium-share-buyback-record-date-this-week-check-price-premium-size-route-and-other-details-11798368270937.html",
+          "story": "20261227-1736-vedanta-aluminium-sets-3400-crore-share-buyback-record"
+        }
+      ],
+      "desk_notes": 3
     }
   ]
 }
