@@ -1,115 +1,6 @@
 {
   "runs": [
     {
-      "run_id": "2026-11-06T20:54:11.412884+05:30",
-      "status": "ok",
-      "posts_published": 1,
-      "policy_published": 2,
-      "items_seen": 3,
-      "items_evaluated": 1,
-      "items_skipped": 2,
-      "views_filtered": 0,
-      "more_reads": 0,
-      "learn_links_matched": 0,
-      "policy_seen": 10,
-      "policy_evaluated": 10,
-      "policy_skipped": 8,
-      "items_detail": [
-        {
-          "title": "Thinking of becoming a loan guarantor? Understand the hidden financial risks first",
-          "score": 5,
-          "gate": "Impact post",
-          "content_type": "news",
-          "persona": "retail_borrower",
-          "category": "behavioral",
-          "actionability": 1,
-          "behavioral_risk": "low"
-        }
-      ],
-      "policy_detail": [
-        {
-          "title": "Minister reviews passenger amenities and security at New Delhi Railway Station.",
-          "score": 1,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Railways",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        },
-        {
-          "title": "Home Minister presents President\u2019s Colour to Uttarakhand Police.",
-          "score": 1,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Home Affairs",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        },
-        {
-          "title": "IAF and IIT Madras sign MoU for indigenous digital secure communication systems.",
-          "score": 6,
-          "gate": "Policy Desk",
-          "ministry": "Ministry of Defence",
-          "horizon": "Structural (3-5Y+)",
-          "material": false
-        },
-        {
-          "title": "Department of Revenue concludes Special Campaign 6 for administrative efficiency.",
-          "score": 2,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Finance",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        },
-        {
-          "title": "Department of Fertilizers reports progress on Special Campaign 6.",
-          "score": 2,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Chemicals and Fertilizers",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        },
-        {
-          "title": "Department of Fertilizers reports progress on Special Campaign 6.",
-          "score": 2,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Chemicals and Fertilizers",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        },
-        {
-          "title": "API integration between Startup India and I-STEM portals launched to enhance research infrastructure access.",
-          "score": 6,
-          "gate": "Policy Desk",
-          "ministry": "Ministry of Science and Technology",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        },
-        {
-          "title": "BIMSTEC maritime security exercise concludes in Andaman and Nicobar Command.",
-          "score": 2,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Defence",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        },
-        {
-          "title": "Department of Justice concludes Special Campaign 6 for administrative efficiency.",
-          "score": 2,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Law and Justice",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        },
-        {
-          "title": "India and Myanmar initiate joint HADR exercise 'Rahat Mitra'.",
-          "score": 2,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Defence",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        }
-      ]
-    },
-    {
       "run_id": "2026-11-06T22:26:23.716822+05:30",
       "status": "ok",
       "posts_published": 0,
@@ -30915,6 +30806,186 @@
         "call gemini-3.5-flash-lite": 3
       },
       "desk_notes": 1
+    },
+    {
+      "run_id": "2026-12-27T13:21:04.368373+05:30",
+      "status": "ok",
+      "posts_published": 8,
+      "policy_published": 1,
+      "items_seen": 42,
+      "items_evaluated": 9,
+      "items_skipped": 18,
+      "views_filtered": 14,
+      "learn_links_matched": 0,
+      "policy_seen": 6,
+      "policy_evaluated": 6,
+      "policy_skipped": 5,
+      "repeats_dropped": 6,
+      "items_detail": [
+        {
+          "title": "Daughter's right to education support continues after turning 18, court rules",
+          "score": 8,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "retail_borrower",
+          "category": "behavioral",
+          "actionability": 1,
+          "behavioral_risk": "low"
+        },
+        {
+          "title": "Developer ordered to refund \u20b990 lakh after failing to deliver property",
+          "score": 7,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "business_owner",
+          "category": "behavioral",
+          "actionability": 1,
+          "behavioral_risk": "medium"
+        },
+        {
+          "title": "Car insurance choices often get rushed during showroom purchases",
+          "score": 9,
+          "gate": "Impact post + Premium + Blog",
+          "content_type": "news",
+          "persona": "new_investor",
+          "category": "behavioral",
+          "actionability": 1,
+          "behavioral_risk": "low"
+        },
+        {
+          "title": "Airlines and booking portals must pay for unannounced flight cancellations",
+          "score": 7,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "new_investor",
+          "category": "behavioral",
+          "actionability": 1,
+          "behavioral_risk": "medium"
+        },
+        {
+          "title": "Review your savings and expenses before stepping into the new year",
+          "score": 9,
+          "gate": "Impact post + Premium + Blog",
+          "content_type": "news",
+          "persona": "new_investor",
+          "category": "behavioral",
+          "actionability": 2,
+          "behavioral_risk": "low"
+        },
+        {
+          "title": "Check projected basic salary scenarios under the 8th Pay Commission",
+          "score": 6,
+          "gate": "Impact post",
+          "content_type": "news",
+          "persona": "salaried_taxpayer",
+          "category": "macro",
+          "actionability": 1,
+          "behavioral_risk": "low"
+        },
+        {
+          "title": "Couple arrested in Pune for cyber fraud involving Bank of Maharashtra accounts",
+          "score": 6,
+          "gate": "Impact post",
+          "content_type": "news",
+          "persona": "new_investor",
+          "category": "behavioral",
+          "actionability": 1,
+          "behavioral_risk": "high"
+        },
+        {
+          "title": "Tax section 80C gets a new number with limit unchanged",
+          "score": 8,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "salaried_taxpayer",
+          "category": "taxation",
+          "actionability": 1,
+          "behavioral_risk": "low"
+        },
+        {
+          "title": "Your stock share transactions face tax regardless of profit or loss",
+          "score": 7,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "long_term_investor",
+          "category": "taxation",
+          "actionability": 1,
+          "behavioral_risk": "low"
+        }
+      ],
+      "policy_detail": [
+        {
+          "title": "",
+          "score": 1,
+          "effect": "",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "Prime Minister announces ex-gratia for Bengaluru South accident victims",
+          "score": 6,
+          "effect": "entitled",
+          "gate": "Policy Desk",
+          "ministry": "\u092a\u094d\u0930\u0927\u093e\u0928\u092e\u0902\u0924\u094d\u0930\u0940 \u0915\u093e\u0930\u094d\u092f\u093e\u0932\u092f",
+          "horizon": "Immediate",
+          "material": false
+        },
+        {
+          "title": "",
+          "score": 1,
+          "effect": "",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "",
+          "score": 1,
+          "effect": "",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "",
+          "score": 1,
+          "effect": "",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "",
+          "score": 1,
+          "effect": "",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        }
+      ],
+      "queued_news": 0,
+      "queued_policy": 0,
+      "ai": {
+        "call gemini-3.5-flash-lite": 12,
+        "bad_reply gemini-3.5-flash-lite": 3
+      },
+      "quarantined": [
+        {
+          "title": "Developer ordered to refund \u20b990 lakh after failing to deliver property",
+          "reasons": [
+            "return promise or projection: assured returns"
+          ],
+          "source": "https://www.livemint.com/money/no-promised-returns-no-property-possession-chandigarh-consumer-forum-orders-zirakpur-developer-to-refund-rs-90-lakh-11798355162415.html",
+          "story": "20261227-1318-developer-ordered-to-refund-90-lakh-after-failing"
+        }
+      ],
+      "desk_notes": 8
     }
   ]
 }
