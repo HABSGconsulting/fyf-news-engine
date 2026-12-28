@@ -1,34 +1,6 @@
 {
   "runs": [
     {
-      "run_id": "2026-11-07T22:30:09.322423+05:30",
-      "status": "ok",
-      "posts_published": 1,
-      "policy_published": 0,
-      "items_seen": 1,
-      "items_evaluated": 1,
-      "items_skipped": 0,
-      "views_filtered": 0,
-      "more_reads": 0,
-      "learn_links_matched": 0,
-      "policy_seen": 0,
-      "policy_evaluated": 0,
-      "policy_skipped": 0,
-      "items_detail": [
-        {
-          "title": "Exchanging old gold this Diwali? 6 tips to avoid losing money",
-          "score": 5,
-          "gate": "Impact post",
-          "content_type": "news",
-          "persona": "new_investor",
-          "category": "behavioral",
-          "actionability": 1,
-          "behavioral_risk": "low"
-        }
-      ],
-      "policy_detail": []
-    },
-    {
       "run_id": "2026-11-07T23:47:15.674400+05:30",
       "status": "ok",
       "posts_published": 1,
@@ -31839,6 +31811,269 @@
         }
       ],
       "desk_notes": 18
+    },
+    {
+      "run_id": "2026-12-28T20:28:06.892477+05:30",
+      "status": "gemini_partial",
+      "posts_published": 7,
+      "policy_published": 5,
+      "items_seen": 60,
+      "items_evaluated": 7,
+      "items_skipped": 29,
+      "views_filtered": 17,
+      "learn_links_matched": 0,
+      "policy_seen": 18,
+      "policy_evaluated": 18,
+      "policy_skipped": 13,
+      "repeats_dropped": 4,
+      "items_detail": [
+        {
+          "title": "Food safety regulator suspends licences and shuts bakeries across Maharashtra",
+          "score": 8,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "business_owner",
+          "category": "regulatory",
+          "actionability": 1,
+          "behavioral_risk": "medium"
+        },
+        {
+          "title": "New amendment bill proposes fines instead of jail for tobacco farmers",
+          "score": 6,
+          "gate": "Impact post",
+          "content_type": "regulatory_draft",
+          "persona": "business_owner",
+          "category": "regulatory",
+          "actionability": 1,
+          "behavioral_risk": "low"
+        },
+        {
+          "title": "India's industrial output growth slows down to 2.8% in November",
+          "score": 7,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "new_investor",
+          "category": "macro",
+          "actionability": 0,
+          "behavioral_risk": null
+        },
+        {
+          "title": "Will your voluntary NPS contributions get tax relief under the new tax regime?",
+          "score": 8,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "salaried_taxpayer",
+          "category": "taxation",
+          "actionability": 1,
+          "behavioral_risk": "low"
+        },
+        {
+          "title": "RBI lists thousands of approved loan apps and blocks fraudulent ones",
+          "score": 10,
+          "gate": "Impact post + Premium + Blog",
+          "content_type": "news",
+          "persona": "retail_borrower",
+          "category": "regulatory",
+          "actionability": 2,
+          "behavioral_risk": "medium"
+        },
+        {
+          "title": "Missed your income tax return? December 31 is the deadline with late fees",
+          "score": 9,
+          "gate": "Impact post + Premium + Blog",
+          "content_type": "news",
+          "persona": "salaried_taxpayer",
+          "category": "taxation",
+          "actionability": 2,
+          "behavioral_risk": "medium"
+        },
+        {
+          "title": "Government collects Rs 1.81 lakh crore in long-term capital gains tax for FY26",
+          "score": 7,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "long_term_investor",
+          "category": "taxation",
+          "actionability": 1,
+          "behavioral_risk": "low"
+        }
+      ],
+      "policy_detail": [
+        {
+          "title": "Social media platforms must disclose algorithms and offer user choices.",
+          "score": 6,
+          "effect": "must_do",
+          "gate": "Policy Desk",
+          "ministry": "Ministry of Electronics and Information Technology",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "",
+          "score": 1,
+          "effect": "none",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "",
+          "score": 1,
+          "effect": "none",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "Hotel project approvals and classification certificates decoupled from statutory licenses.",
+          "score": 6,
+          "effect": "institution",
+          "gate": "Policy Desk",
+          "ministry": "Ministry of Tourism",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "",
+          "score": 1,
+          "effect": "none",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "Design Amendment Bill 2026 strengthens digital design protection and filing rules.",
+          "score": 7,
+          "effect": "institution",
+          "gate": "Policy Desk",
+          "ministry": "Ministry of Commerce and Industry",
+          "horizon": "Pending Parliament",
+          "material": false
+        },
+        {
+          "title": "",
+          "score": 2,
+          "effect": "",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "",
+          "score": 2,
+          "effect": "",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "Aadhaar app crosses 10 crore downloads with update features",
+          "score": 6,
+          "effect": "saves",
+          "gate": "Policy Desk",
+          "ministry": "\u0907\u0932\u0947\u0915\u094d\u091f\u094d\u0930\u093e\u0928\u093f\u0915\u094d\u0938 \u090f\u0935\u0902 \u0906\u0908\u091f\u0940 \u092e\u0902\u0924\u094d\u0930\u093e\u0932\u092f",
+          "horizon": "Immediate",
+          "material": false
+        },
+        {
+          "title": "",
+          "score": 3,
+          "effect": "",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "CPSEs must settle MSME invoices via TReDS mandatorily",
+          "score": 6,
+          "effect": "institution",
+          "gate": "Policy Desk",
+          "ministry": "\u0938\u0942\u0915\u094d\u0937\u094d\u092e, \u0932\u0918\u0941 \u0914\u0930 \u092e\u0927\u094d\u092f\u092e \u0909\u0926\u094d\u092f\u092e \u092e\u0902\u0924\u094d\u0930\u093e\u0932\u092f",
+          "horizon": "Immediate",
+          "material": false
+        },
+        {
+          "title": "",
+          "score": 2,
+          "effect": "",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "",
+          "score": 1,
+          "effect": "",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "",
+          "score": 1,
+          "effect": "",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "",
+          "score": 1,
+          "effect": "",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "",
+          "score": 1,
+          "effect": "",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "",
+          "score": 1,
+          "effect": "",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "",
+          "score": 1,
+          "effect": "",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        }
+      ],
+      "queued_news": 19,
+      "queued_policy": 1,
+      "ai": {
+        "call gemini-3.5-flash-lite": 21,
+        "503 gemini-3.5-flash-lite": 9,
+        "call gemini-3.1-flash-lite": 11,
+        "503 gemini-3.1-flash-lite": 7,
+        "bad_reply gemini-3.5-flash-lite": 2,
+        "timeout gemini-3.1-flash-lite": 1,
+        "gave_up content": 1
+      },
+      "desk_notes": 12
     }
   ]
 }

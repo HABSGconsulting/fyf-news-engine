@@ -1,3 +1,3 @@
-2026-12-28T18:02:12.527149+05:30
-status: ok
-posts: 13
+2026-12-28T20:28:06.892477+05:30
+status: gemini_partial
+posts: 7
