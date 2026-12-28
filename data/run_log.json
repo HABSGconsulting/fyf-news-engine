@@ -1,61 +1,6 @@
 {
   "runs": [
     {
-      "run_id": "2026-11-07T17:26:02.117877+05:30",
-      "status": "ok",
-      "posts_published": 2,
-      "policy_published": 0,
-      "items_seen": 5,
-      "items_evaluated": 2,
-      "items_skipped": 0,
-      "views_filtered": 1,
-      "more_reads": 2,
-      "learn_links_matched": 0,
-      "policy_seen": 2,
-      "policy_evaluated": 2,
-      "policy_skipped": 2,
-      "items_detail": [
-        {
-          "title": "Does your health insurance cover pollution-linked respiratory illnesses?",
-          "score": 5,
-          "gate": "Impact post",
-          "content_type": "news",
-          "persona": "retail_borrower",
-          "category": "product",
-          "actionability": 1,
-          "behavioral_risk": "low"
-        },
-        {
-          "title": "New SEBI settlement rules: Key changes you must know",
-          "score": 7,
-          "gate": "Impact post + Premium",
-          "content_type": "news",
-          "persona": "active_trader",
-          "category": "regulatory",
-          "actionability": 2,
-          "behavioral_risk": "medium"
-        }
-      ],
-      "policy_detail": [
-        {
-          "title": "Ministry of Steel concludes Special Campaign 6 for disposal of pending matters.",
-          "score": 2,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Steel",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        },
-        {
-          "title": "Invitation for startups to participate in the Waves Market at IFFI Goa 2026.",
-          "score": 2,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Information and Broadcasting",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        }
-      ]
-    },
-    {
       "run_id": "2026-11-07T19:51:39.166881+05:30",
       "status": "ok",
       "posts_published": 1,
@@ -31304,6 +31249,71 @@
         "call gemini-3.1-flash-lite": 1
       },
       "desk_notes": 1
+    },
+    {
+      "run_id": "2026-12-28T08:51:01.556726+05:30",
+      "status": "ok",
+      "posts_published": 2,
+      "policy_published": 0,
+      "items_seen": 32,
+      "items_evaluated": 3,
+      "items_skipped": 20,
+      "views_filtered": 8,
+      "learn_links_matched": 0,
+      "policy_seen": 0,
+      "policy_evaluated": 0,
+      "policy_skipped": 0,
+      "repeats_dropped": 10,
+      "items_detail": [
+        {
+          "title": "Farmers await next instalment under central income support scheme",
+          "score": 7,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "new_investor",
+          "category": "macro",
+          "actionability": 2,
+          "behavioral_risk": "medium"
+        },
+        {
+          "title": "Oswal Cables initial public offering opens for public subscription",
+          "score": 9,
+          "gate": "Impact post + Premium + Blog",
+          "content_type": "news",
+          "persona": "new_investor",
+          "category": "macro",
+          "actionability": 2,
+          "behavioral_risk": "low"
+        },
+        {
+          "title": "Sagar Defence public share offering reports negative cash flows and major risks",
+          "score": 8,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "long_term_investor",
+          "category": "performance",
+          "actionability": 2,
+          "behavioral_risk": "medium"
+        }
+      ],
+      "policy_detail": [],
+      "queued_news": 0,
+      "queued_policy": 0,
+      "ai": {
+        "call gemini-3.5-flash-lite": 7,
+        "bad_reply gemini-3.5-flash-lite": 2
+      },
+      "quarantined": [
+        {
+          "title": "Oswal Cables initial public offering opens for public subscription",
+          "reasons": [
+            "public issue of one company: public offer"
+          ],
+          "source": "https://www.ndtvprofit.com/markets/oswal-cables-ipo-opens-today-10-key-things-to-know-before-you-subscribe-read-anand-rathis-report-12519484#publisher=newsstand",
+          "story": "20261228-0849-oswal-cables-initial-public-offering-opens-for-public"
+        }
+      ],
+      "desk_notes": 2
     }
   ]
 }
