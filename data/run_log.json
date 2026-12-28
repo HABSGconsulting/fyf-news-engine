@@ -1,15 +1,6 @@
 {
   "runs": [
     {
-      "run_id": "2026-11-08T01:06:48.060130+05:30",
-      "status": "skipped",
-      "posts_published": 0,
-      "policy_published": 0,
-      "items_seen": 0,
-      "items_skipped": 0,
-      "more_reads": 0
-    },
-    {
       "run_id": "2026-11-08T06:26:31.827629+05:30",
       "status": "ok",
       "posts_published": 3,
@@ -32314,6 +32305,102 @@
         }
       ],
       "desk_notes": 16
+    },
+    {
+      "run_id": "2026-12-29T01:51:37.408231+05:30",
+      "status": "ok",
+      "posts_published": 7,
+      "policy_published": 0,
+      "items_seen": 23,
+      "items_evaluated": 7,
+      "items_skipped": 13,
+      "views_filtered": 3,
+      "learn_links_matched": 0,
+      "policy_seen": 0,
+      "policy_evaluated": 0,
+      "policy_skipped": 0,
+      "repeats_dropped": 1,
+      "items_detail": [
+        {
+          "title": "CISF staff entitled to full house rent allowance without deductions",
+          "score": 8,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "salaried_taxpayer",
+          "category": "regulatory",
+          "actionability": 1,
+          "behavioral_risk": "medium"
+        },
+        {
+          "title": "Water supply timings changing in parts of Mumbai this January",
+          "score": 7,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "salaried_taxpayer",
+          "category": "house",
+          "actionability": 1,
+          "behavioral_risk": "medium"
+        },
+        {
+          "title": "New bill passed to improve railway safety and high-speed travel",
+          "score": 6,
+          "gate": "Impact post",
+          "content_type": "news",
+          "persona": "long_term_investor",
+          "category": "macro",
+          "actionability": 0,
+          "behavioral_risk": null
+        },
+        {
+          "title": "Enforcement Directorate arrests official in investment fund case",
+          "score": 6,
+          "gate": "Impact post",
+          "content_type": "news",
+          "persona": "new_investor",
+          "category": "regulatory",
+          "actionability": 0,
+          "behavioral_risk": null
+        },
+        {
+          "title": "Government asks banks to improve cyber safety measures",
+          "score": 9,
+          "gate": "Impact post + Premium + Blog",
+          "content_type": "news",
+          "persona": "retail_borrower",
+          "category": "regulatory",
+          "actionability": 1,
+          "behavioral_risk": "low"
+        },
+        {
+          "title": "IndiGo offers extra flights and rebooking for Srinagar travelers",
+          "score": 7,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "salaried_taxpayer",
+          "category": "behavioral",
+          "actionability": 1,
+          "behavioral_risk": "low"
+        },
+        {
+          "title": "Small exporters can now claim freight costs throughout the year",
+          "score": 8,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "business_owner",
+          "category": "regulatory",
+          "actionability": 1,
+          "behavioral_risk": "medium"
+        }
+      ],
+      "policy_detail": [],
+      "queued_news": 0,
+      "queued_policy": 0,
+      "ai": {
+        "call gemini-3.5-flash-lite": 2,
+        "503 gemini-3.5-flash-lite": 1,
+        "call gemini-3.1-flash-lite": 5
+      },
+      "desk_notes": 6
     }
   ]
 }
