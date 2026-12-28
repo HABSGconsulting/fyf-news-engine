@@ -1,54 +1,6 @@
 {
   "runs": [
     {
-      "run_id": "2026-11-08T06:26:31.827629+05:30",
-      "status": "ok",
-      "posts_published": 3,
-      "policy_published": 0,
-      "items_seen": 9,
-      "items_evaluated": 3,
-      "items_skipped": 1,
-      "views_filtered": 2,
-      "more_reads": 3,
-      "learn_links_matched": 0,
-      "policy_seen": 0,
-      "policy_evaluated": 0,
-      "policy_skipped": 0,
-      "items_detail": [
-        {
-          "title": "Buying gold idols for Diwali? Check these BIS hallmark rules first",
-          "score": 5,
-          "gate": "Impact post",
-          "content_type": "news",
-          "persona": "new_investor",
-          "category": "regulatory",
-          "actionability": 1,
-          "behavioral_risk": "low"
-        },
-        {
-          "title": "New RBI gold loan rules: What borrowers must know before pledging jewellery",
-          "score": 9,
-          "gate": "Impact post + Premium + Blog",
-          "content_type": "news",
-          "persona": "retail_borrower",
-          "category": "regulatory",
-          "actionability": 2,
-          "behavioral_risk": "medium"
-        },
-        {
-          "title": "Stockal Securities scam: How to secure your account and file a complaint",
-          "score": 9,
-          "gate": "Impact post + Premium + Blog",
-          "content_type": "news",
-          "persona": "active_trader",
-          "category": "behavioral",
-          "actionability": 2,
-          "behavioral_risk": "high"
-        }
-      ],
-      "policy_detail": []
-    },
-    {
       "run_id": "2026-11-08T08:13:20.698857+05:30",
       "status": "ok",
       "posts_published": 0,
@@ -32401,6 +32353,30 @@
         "call gemini-3.1-flash-lite": 5
       },
       "desk_notes": 6
+    },
+    {
+      "run_id": "2026-12-29T03:12:26.474851+05:30",
+      "status": "skipped",
+      "posts_published": 0,
+      "policy_published": 0,
+      "items_seen": 0,
+      "items_evaluated": 0,
+      "items_skipped": 0,
+      "views_filtered": 0,
+      "learn_links_matched": 0,
+      "policy_seen": 0,
+      "policy_evaluated": 0,
+      "policy_skipped": 0,
+      "repeats_dropped": 0,
+      "items_detail": [],
+      "policy_detail": [],
+      "queued_news": 0,
+      "queued_policy": 0,
+      "ai": {
+        "call gemini-3.5-flash-lite": 2,
+        "503 gemini-3.5-flash-lite": 1
+      },
+      "desk_notes": 1
     }
   ]
 }
