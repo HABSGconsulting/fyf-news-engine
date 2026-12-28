@@ -1,23 +1,6 @@
 {
   "runs": [
     {
-      "run_id": "2026-11-07T21:25:44.773805+05:30",
-      "status": "ok",
-      "posts_published": 0,
-      "policy_published": 0,
-      "items_seen": 1,
-      "items_evaluated": 0,
-      "items_skipped": 0,
-      "views_filtered": 1,
-      "more_reads": 0,
-      "learn_links_matched": 0,
-      "policy_seen": 0,
-      "policy_evaluated": 0,
-      "policy_skipped": 0,
-      "items_detail": [],
-      "policy_detail": []
-    },
-    {
       "run_id": "2026-11-07T22:30:09.322423+05:30",
       "status": "ok",
       "posts_published": 1,
@@ -31498,6 +31481,364 @@
         "timeout gemini-3.1-flash-lite": 1
       },
       "desk_notes": 17
+    },
+    {
+      "run_id": "2026-12-28T18:02:12.527149+05:30",
+      "status": "ok",
+      "posts_published": 13,
+      "policy_published": 5,
+      "items_seen": 60,
+      "items_evaluated": 15,
+      "items_skipped": 34,
+      "views_filtered": 6,
+      "learn_links_matched": 0,
+      "policy_seen": 18,
+      "policy_evaluated": 18,
+      "policy_skipped": 13,
+      "repeats_dropped": 6,
+      "items_detail": [
+        {
+          "title": "IRCTC board to meet today to consider dividend for shareholders",
+          "score": 8,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "long_term_investor",
+          "category": "performance",
+          "actionability": 1,
+          "behavioral_risk": "low"
+        },
+        {
+          "title": "Last day to buy Vedanta Aluminium Metal shares for buyback eligibility",
+          "score": 9,
+          "gate": "Impact post + Premium + Blog",
+          "content_type": "news",
+          "persona": "long_term_investor",
+          "category": "performance",
+          "actionability": 2,
+          "behavioral_risk": "medium"
+        },
+        {
+          "title": "Anjali Labtech shares jump on market debut",
+          "score": 9,
+          "gate": "Impact post + Premium + Blog",
+          "content_type": "news",
+          "persona": "new_investor",
+          "category": "performance",
+          "actionability": 1,
+          "behavioral_risk": "medium"
+        },
+        {
+          "title": "Key updates to your pension and retirement savings",
+          "score": 8,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "salaried_taxpayer",
+          "category": null,
+          "actionability": 1,
+          "behavioral_risk": "low"
+        },
+        {
+          "title": "Infosys employees may see salary hikes and arrears in January",
+          "score": 7,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "salaried_taxpayer",
+          "category": "taxation",
+          "actionability": 1,
+          "behavioral_risk": "medium"
+        },
+        {
+          "title": "Insurance sector faces new regulatory focus in 2027",
+          "score": 7,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "new_investor",
+          "category": "regulatory",
+          "actionability": 1,
+          "behavioral_risk": "low"
+        },
+        {
+          "title": "New rules for cyber fraud compensation start 1 January",
+          "score": 10,
+          "gate": "Impact post + Premium + Blog",
+          "content_type": "news",
+          "persona": "retail_borrower",
+          "category": "regulatory",
+          "actionability": 2,
+          "behavioral_risk": "medium"
+        },
+        {
+          "title": "Seller refused to transfer car ownership? Court orders compensation",
+          "score": 6,
+          "gate": "Impact post",
+          "content_type": "news",
+          "persona": "retail_borrower",
+          "category": null,
+          "actionability": 1,
+          "behavioral_risk": "low"
+        },
+        {
+          "title": "Manufacturer held liable for mixed seeds; farmer gets compensation",
+          "score": 6,
+          "gate": "Impact post",
+          "content_type": "news",
+          "persona": "business_owner",
+          "category": null,
+          "actionability": 1,
+          "behavioral_risk": "low"
+        },
+        {
+          "title": "Court rules performance-based firing does not automatically cancel your pension",
+          "score": 6,
+          "gate": "Impact post",
+          "content_type": "news",
+          "persona": "salaried_taxpayer",
+          "category": "regulatory",
+          "actionability": 1,
+          "behavioral_risk": "medium"
+        },
+        {
+          "title": "Understanding India's tax rules for your cryptocurrency investments",
+          "score": 6,
+          "gate": "Impact post",
+          "content_type": "news",
+          "persona": "new_investor",
+          "category": "taxation",
+          "actionability": 1,
+          "behavioral_risk": "medium"
+        },
+        {
+          "title": "Your car insurance needs may vary based on your vehicle type",
+          "score": 6,
+          "gate": "Impact post",
+          "content_type": "news",
+          "persona": "retail_borrower",
+          "category": "regulatory",
+          "actionability": 1,
+          "behavioral_risk": "medium"
+        },
+        {
+          "title": "EPFO processes most higher pension applications",
+          "score": 7,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "fixed_income_investor",
+          "category": null,
+          "actionability": 1,
+          "behavioral_risk": "low"
+        },
+        {
+          "title": "More families are choosing higher life insurance cover and extra protection",
+          "score": 6,
+          "gate": "Impact post",
+          "content_type": "news",
+          "persona": "new_investor",
+          "category": "behavioral",
+          "actionability": 1,
+          "behavioral_risk": "medium"
+        },
+        {
+          "title": "Check your state rules for stamp duty discounts when buying a home",
+          "score": 7,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "retail_borrower",
+          "category": "house",
+          "actionability": 1,
+          "behavioral_risk": "low"
+        }
+      ],
+      "policy_detail": [
+        {
+          "title": "",
+          "score": 2,
+          "effect": "",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "",
+          "score": 3,
+          "effect": "",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "",
+          "score": 3,
+          "effect": "",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "RBI extends operational restrictions on Innovative Co-operative Urban Bank Limited",
+          "score": 7,
+          "effect": "must_do",
+          "gate": "Policy Desk",
+          "ministry": "Reserve Bank of India",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "",
+          "score": 2,
+          "effect": "",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "",
+          "score": 3,
+          "effect": "",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "",
+          "score": 3,
+          "effect": "",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "",
+          "score": 3,
+          "effect": "",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "Financial assistance for SC students pursuing doctoral research",
+          "score": 7,
+          "effect": "entitled",
+          "gate": "Policy Desk",
+          "ministry": "Ministry of Social Justice and Empowerment",
+          "horizon": "Immediate",
+          "material": false
+        },
+        {
+          "title": "",
+          "score": 3,
+          "effect": "",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "New multi-purpose cargo terminal development at Deendayal Port",
+          "score": 6,
+          "effect": "institution",
+          "gate": "Policy Desk",
+          "ministry": "Ministry of Ports, Shipping and Waterways",
+          "horizon": "Structural (3-5Y+)",
+          "material": false
+        },
+        {
+          "title": "",
+          "score": 4,
+          "effect": "",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "",
+          "score": 3,
+          "effect": "",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "",
+          "score": 3,
+          "effect": "",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "",
+          "score": 5,
+          "effect": "",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "",
+          "score": 3,
+          "effect": "",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "Government proposes new accountability rules for online platforms to ensure user safety",
+          "score": 7,
+          "effect": "must_do",
+          "gate": "Policy Desk",
+          "ministry": "Ministry of Electronics and Information Technology",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "New safety measures proposed for AI-generated content and service providers",
+          "score": 7,
+          "effect": "must_do",
+          "gate": "Policy Desk",
+          "ministry": "Ministry of Electronics and Information Technology",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        }
+      ],
+      "queued_news": 32,
+      "queued_policy": 4,
+      "ai": {
+        "call gemini-3.5-flash-lite": 2,
+        "503 gemini-3.5-flash-lite": 2,
+        "call gemini-3.1-flash-lite": 19,
+        "timeout gemini-3.1-flash-lite": 2
+      },
+      "quarantined": [
+        {
+          "title": "Last day to buy Vedanta Aluminium Metal shares for buyback eligibility",
+          "reasons": [
+            "public issue of one company: buyback"
+          ],
+          "source": "https://www.livemint.com/market/stock-market-news/vedanta-aluminium-metal-share-buyback-last-day-to-buy-for-eligibility-today-record-date-on-december-29-11798427329716.html",
+          "story": "20261228-1755-last-day-to-buy-vedanta-aluminium-metal-shares"
+        },
+        {
+          "title": "Anjali Labtech shares jump on market debut",
+          "reasons": [
+            "one company's shares: Anjali Labtech shares jump"
+          ],
+          "source": "https://www.thehindubusinessline.com/markets/anjali-labtech-share-price-anjali-labtech-ipo-listing-live-updates-dec-28/article71852762.ece",
+          "story": "20261228-1755-anjali-labtech-shares-jump-on-market-debut"
+        }
+      ],
+      "desk_notes": 18
     }
   ]
 }
