@@ -1,32 +1,6 @@
 {
   "runs": [
     {
-      "run_id": "2026-11-08T17:42:06.457687+05:30",
-      "status": "ok",
-      "posts_published": 0,
-      "policy_published": 0,
-      "items_seen": 2,
-      "items_evaluated": 0,
-      "items_skipped": 2,
-      "views_filtered": 0,
-      "more_reads": 0,
-      "learn_links_matched": 0,
-      "policy_seen": 1,
-      "policy_evaluated": 1,
-      "policy_skipped": 1,
-      "items_detail": [],
-      "policy_detail": [
-        {
-          "title": "Defence Minister visits forward posts in Sikkim for Diwali celebrations.",
-          "score": 1,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Defence",
-          "horizon": "Immediate",
-          "material": false
-        }
-      ]
-    },
-    {
       "run_id": "2026-11-08T20:02:47.810879+05:30",
       "status": "ok",
       "posts_published": 3,
@@ -32316,6 +32290,82 @@
         "call gemini-3.1-flash-lite": 9,
         "timeout gemini-3.1-flash-lite": 1
       },
+      "desk_notes": 3
+    },
+    {
+      "run_id": "2026-12-29T10:29:31.322480+05:30",
+      "status": "ok",
+      "posts_published": 3,
+      "policy_published": 0,
+      "items_seen": 26,
+      "items_evaluated": 4,
+      "items_skipped": 18,
+      "views_filtered": 3,
+      "learn_links_matched": 0,
+      "policy_seen": 0,
+      "policy_evaluated": 0,
+      "policy_skipped": 0,
+      "repeats_dropped": 8,
+      "items_detail": [
+        {
+          "title": "Gold prices stay above Rs 1.25 lakh per 10 grams",
+          "score": 6,
+          "gate": "Impact post",
+          "content_type": "news",
+          "persona": "new_investor",
+          "category": "sectoral",
+          "actionability": 0,
+          "behavioral_risk": null
+        },
+        {
+          "title": "RBI warns of cyber risks as banks and lenders connect closer",
+          "score": 6,
+          "gate": "Impact post",
+          "content_type": "news",
+          "persona": "retail_borrower",
+          "category": "macro",
+          "actionability": 1,
+          "behavioral_risk": "medium"
+        },
+        {
+          "title": "Historical pay hike trends under previous pay commissions",
+          "score": 7,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "salaried_taxpayer",
+          "category": "taxation",
+          "actionability": 1,
+          "behavioral_risk": "low"
+        },
+        {
+          "title": "Cupid shares rise ahead of derivatives segment inclusion",
+          "score": 6,
+          "gate": "Impact post",
+          "content_type": "news",
+          "persona": "active_trader",
+          "category": "performance",
+          "actionability": 1,
+          "behavioral_risk": "low"
+        }
+      ],
+      "policy_detail": [],
+      "queued_news": 0,
+      "queued_policy": 0,
+      "ai": {
+        "call gemini-3.5-flash-lite": 7,
+        "bad_reply gemini-3.5-flash-lite": 1,
+        "503 gemini-3.5-flash-lite": 1
+      },
+      "quarantined": [
+        {
+          "title": "Cupid shares rise ahead of derivatives segment inclusion",
+          "reasons": [
+            "one company's shares: Cupid shares rise"
+          ],
+          "source": "https://www.livemint.com/market/stock-market-news/cupid-shares-304-returns-in-1-year-stock-price-jumps-5-ahead-of-f-o-entry-whats-next-for-this-multibagger-stoc-11798519567253.html",
+          "story": "20261229-1027-cupid-shares-rise-ahead-of-derivatives-segment-inclusion"
+        }
+      ],
       "desk_notes": 3
     }
   ]
