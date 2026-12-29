@@ -1,15 +1,6 @@
 {
   "runs": [
     {
-      "run_id": "2026-11-09T01:26:59.470326+05:30",
-      "status": "skipped",
-      "posts_published": 0,
-      "policy_published": 0,
-      "items_seen": 0,
-      "items_skipped": 0,
-      "more_reads": 0
-    },
-    {
       "run_id": "2026-11-09T06:44:11.618429+05:30",
       "status": "ok",
       "posts_published": 0,
@@ -33333,6 +33324,197 @@
         "503 gemini-3.1-flash-lite": 3
       },
       "desk_notes": 17
+    },
+    {
+      "run_id": "2026-12-29T23:06:53.752132+05:30",
+      "status": "ok",
+      "posts_published": 9,
+      "policy_published": 2,
+      "items_seen": 28,
+      "items_evaluated": 9,
+      "items_skipped": 15,
+      "views_filtered": 4,
+      "learn_links_matched": 0,
+      "policy_seen": 8,
+      "policy_evaluated": 8,
+      "policy_skipped": 6,
+      "repeats_dropped": 1,
+      "items_detail": [
+        {
+          "title": "Telecom firm ordered to pay for unfair mobile bill",
+          "score": 6,
+          "gate": "Impact post",
+          "content_type": "news",
+          "persona": "retail_borrower",
+          "category": "regulatory",
+          "actionability": 1,
+          "behavioral_risk": "medium"
+        },
+        {
+          "title": "RBI fines cooperative banks: Are your deposits safe?",
+          "score": 9,
+          "gate": "Impact post + Premium + Blog",
+          "content_type": "news",
+          "persona": "retail_borrower",
+          "category": "regulatory",
+          "actionability": 1,
+          "behavioral_risk": "low"
+        },
+        {
+          "title": "New RBI rules to make your digital banking safer",
+          "score": 9,
+          "gate": "Impact post + Premium + Blog",
+          "content_type": "news",
+          "persona": "new_investor",
+          "category": "regulatory",
+          "actionability": 1,
+          "behavioral_risk": "medium"
+        },
+        {
+          "title": "Your UPI payment apps may keep working as they are",
+          "score": 6,
+          "gate": "Impact post",
+          "content_type": "news",
+          "persona": "new_investor",
+          "category": "regulatory",
+          "actionability": 0,
+          "behavioral_risk": null
+        },
+        {
+          "title": "New head appointed for India's Income Tax department",
+          "score": 7,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "salaried_taxpayer",
+          "category": null,
+          "actionability": 0,
+          "behavioral_risk": null
+        },
+        {
+          "title": "Hackers breach Google systems to steal AI model code",
+          "score": 8,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "new_investor",
+          "category": "behavioral",
+          "actionability": 1,
+          "behavioral_risk": "medium"
+        },
+        {
+          "title": "Your PPF savings remain tax-free after Budget 2027",
+          "score": 8,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "salaried_taxpayer",
+          "category": "taxation",
+          "actionability": 1,
+          "behavioral_risk": "medium"
+        },
+        {
+          "title": "Cyber fraud cases against banks rise sharply in 2026",
+          "score": 9,
+          "gate": "Impact post + Premium + Blog",
+          "content_type": "news",
+          "persona": "new_investor",
+          "category": "regulatory",
+          "actionability": 1,
+          "behavioral_risk": "high"
+        },
+        {
+          "title": "Illegal loan recovery call centre busted in Nashik",
+          "score": 9,
+          "gate": "Impact post + Premium + Blog",
+          "content_type": "news",
+          "persona": "retail_borrower",
+          "category": "regulatory",
+          "actionability": 1,
+          "behavioral_risk": "high"
+        }
+      ],
+      "policy_detail": [
+        {
+          "title": "",
+          "score": 2,
+          "effect": "",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "",
+          "score": 2,
+          "effect": "",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "New guide launched to help businesses use Free Trade Agreements for exports",
+          "score": 6,
+          "effect": "institution",
+          "gate": "Policy Desk",
+          "ministry": "Ministry of Commerce and Industry",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "",
+          "score": 3,
+          "effect": "",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "",
+          "score": 5,
+          "effect": "",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "",
+          "score": 1,
+          "effect": "",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "Government launches third phase of limestone block e-auctions in Jammu and Kashmir",
+          "score": 6,
+          "effect": "institution",
+          "gate": "Policy Desk",
+          "ministry": "Ministry of Mines",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "",
+          "score": 2,
+          "effect": "",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        }
+      ],
+      "queued_news": 0,
+      "queued_policy": 0,
+      "ai": {
+        "call gemini-3.5-flash-lite": 4,
+        "503 gemini-3.5-flash-lite": 4,
+        "call gemini-3.1-flash-lite": 12,
+        "503 gemini-3.1-flash-lite": 1,
+        "timeout gemini-3.1-flash-lite": 1
+      },
+      "desk_notes": 11
     }
   ]
 }

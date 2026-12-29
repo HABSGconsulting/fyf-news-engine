@@ -1,125 +1,37 @@
 {
  "news": [],
- "policy": [
-  {
-   "title": "राष्ट्रीय सरस मेला",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356722",
-   "summary": "",
-   "body": "",
-   "source": "PIB Ministry of Finance",
-   "feed_type": "policy",
-   "queued_at": "2026-12-29T15:58:21.757438+00:00",
-   "attempts": 0
-  },
-  {
-   "title": "बुनकरों, कारीगरों और किसानों की आय में सुधार आर्थिक सशक्तिकरण की कुंजी: श्री गिरिराज सिंह",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356697",
-   "summary": "",
-   "body": "",
-   "source": "PIB Ministry of Finance",
-   "feed_type": "policy",
-   "queued_at": "2026-12-29T15:58:21.757459+00:00",
-   "attempts": 0
-  },
-  {
-   "title": "भारतीय व्यवसायों को बाजार तक पहुँच के अवसरों का लाभ उठाने में सहायता के लिए एफटीए उपयोग पुस्तिका का शुभारंभ",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356728",
-   "summary": "",
-   "body": "",
-   "source": "PIB Ministry of Finance",
-   "feed_type": "policy",
-   "queued_at": "2026-12-29T15:58:21.757464+00:00",
-   "attempts": 0
-  },
-  {
-   "title": "भारत में लगभग 50 करोड़ लोग गरीबी से बाहर आए; सड़क अवसंरचना से रोजगार, आर्थिक वृद्धि और समावेशी विकास को मिला बढ़ावा",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356760",
-   "summary": "",
-   "body": "",
-   "source": "PIB Ministry of Finance",
-   "feed_type": "policy",
-   "queued_at": "2026-12-29T15:58:21.757467+00:00",
-   "attempts": 0
-  },
-  {
-   "title": "असम में घटिया उर्वरकों के विरुद्ध सख्त कार्रवाई और मृदा-अनुकूल कृषि पद्धतियों को बढ़ावा: श्रीमती अनुप्रिया पटेल",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2356698",
-   "summary": "",
-   "body": "",
-   "source": "PIB Ministry of Finance",
-   "feed_type": "policy",
-   "queued_at": "2026-12-29T15:58:21.757470+00:00",
-   "attempts": 0
-  }
- ],
+ "policy": [],
  "desk": [
   {
    "url": "20261229-1928-more-rain-and-snow-expected-in-northern-india",
    "title": "More rain and snow expected in Northern India",
    "facts": "More rain and snow expected in Northern India\nA fresh western disturbance is approaching the northern parts of the country. This follows a late-December spell that brought snow to Jammu & Kashmir, Ladakh, and Himachal Pradesh.\nA new weather system is expected to bring rain and snow to parts of Northern India.\nResidents living in Jammu & Kashmir, Himachal Pradesh, Uttarakhand, Delhi, and Punjab.\nChanges in weather can impact travel plans and daily routines in the affected states.",
    "queued_at": "2026-12-29T14:01:41.401638+00:00",
-   "attempts": 2
+   "attempts": 3
   },
   {
    "url": "20261229-1928-extra-buses-in-mumbai-for-new-years-eve",
    "title": "Extra buses in Mumbai for New Year's Eve travel",
    "facts": "Extra buses in Mumbai for New Year's Eve travel\nTo help people travel safely during New Year's Eve celebrations, the transport authority has decided to increase bus services across the city.\nBEST will run additional buses across Mumbai starting from 10 PM on New Year's Eve.\nPeople living in or visiting Mumbai on New Year's Eve.\nThe availability of extra public transport makes it easier for residents to commute during the late-night celebrations.",
    "queued_at": "2026-12-29T14:01:41.401658+00:00",
-   "attempts": 2
+   "attempts": 3
   },
   {
    "url": "20261229-1928-new-football-facility-opens-in-aizawl-for-public",
    "title": "New football facility opens in Aizawl for public use",
    "facts": "New football facility opens in Aizawl for public use\nA new football ground was inaugurated in Aizawl. The facility is now open for public access. Users must follow set timings and pay an hourly fee to use the field.\nA new football ground has opened in Aizawl with specific operational timings and fees.\nResidents of Aizawl and local sports enthusiasts.\nFacility is located in Aizawl.\nUsers must pay an hourly fee.\nOperational timings are now in effect.\nThis provides a new public space for sports and community activities.\nRs 25-Crore: total cost of the project",
    "queued_at": "2026-12-29T14:01:41.401662+00:00",
-   "attempts": 2
+   "attempts": 3
   },
   {
    "url": "202612291928-new-public-garden-in-dehradun-opens-for-visitors-from-januar",
    "title": "New public garden in Dehradun opens for visitors from January 1, 2027",
    "facts": "New public garden in Dehradun opens for visitors from January 1, 2027\nMinistry of Finance: Notification\nThe President of India inaugurated a new garden in Dehradun. It will be open to the public starting January 1, 2027, with specific entry fees and timings.\nFamilies and local residents can visit the facility by booking tickets online or at the venue.\nInterested visitors can book tickets starting December 29, 2026, via the official website.\nOpening date: January 1, 2027\nEntry fee: Rs 20 per person\nOnline booking available at visit.rashtrapatibhavan.gov.in\nRs 20: entry fee",
    "queued_at": "2026-12-29T14:01:41.401665+00:00",
-   "attempts": 2
+   "attempts": 3
   }
  ],
  "recent_titles": [
-  {
-   "title": "India's foreign exchange reserves decrease due to lower gold values",
-   "at": "2026-12-26T16:59:26.029566+00:00",
-   "headline": true
-  },
-  {
-   "title": "Who Ordered 1,779 Diet Cokes? Zepto Reveals Mumbai And Bengaluru Users' Shopping Records",
-   "at": "2026-12-26T16:59:26.029598+00:00"
-  },
-  {
-   "title": "Investing in US stocks: Which platform works the best for you",
-   "at": "2026-12-26T16:59:26.029601+00:00"
-  },
-  {
-   "title": "Tech Query: Tata Steel, Bharat Petroleum Corporation Limited (BPCL), Jaiprakash Power Ventures Limited (JPVL), Equitas Small Finance Bank (SFB) - What is the outlook? Where are these stocks headed?",
-   "at": "2026-12-26T16:59:26.029603+00:00"
-  },
-  {
-   "title": "Index Outlook: Slip before a rally",
-   "at": "2026-12-26T16:59:26.029605+00:00"
-  },
-  {
-   "title": "Bullion Cues: Bears retain the edge",
-   "at": "2026-12-26T16:59:26.029607+00:00"
-  },
-  {
-   "title": "Crude Check: Bears thwart recovery",
-   "at": "2026-12-26T16:59:26.029608+00:00"
-  },
-  {
-   "title": "US Market Outlook: Set for a Santa Claus rally",
-   "at": "2026-12-26T16:59:26.029610+00:00"
-  },
-  {
-   "title": "India's forex reserves fall by $1.17 billion: Why gold holdings dragged down the RBI's kitty",
-   "at": "2026-12-26T16:59:26.029612+00:00"
-  },
   {
    "title": "Consumer court penalises delivery app for hidden platform fees",
    "at": "2026-12-26T18:21:55.668655+00:00",
@@ -4083,10 +3995,167 @@
   {
    "title": "Mumbai Traffic Police Extends E-Challan Amnesty Scheme Till Jan 31: Check How To Get 20% Off",
    "at": "2026-12-29T15:59:34.234846+00:00"
+  },
+  {
+   "title": "Telecom firm ordered to pay for unfair mobile bill",
+   "at": "2026-12-29T17:34:05.670440+00:00",
+   "headline": true
+  },
+  {
+   "title": "RBI fines cooperative banks: Are your deposits safe?",
+   "at": "2026-12-29T17:34:05.670829+00:00",
+   "headline": true
+  },
+  {
+   "title": "New RBI rules to make your digital banking safer",
+   "at": "2026-12-29T17:34:05.671215+00:00",
+   "headline": true
+  },
+  {
+   "title": "Your UPI payment apps may keep working as they are",
+   "at": "2026-12-29T17:34:05.671627+00:00",
+   "headline": true
+  },
+  {
+   "title": "New head appointed for India's Income Tax department",
+   "at": "2026-12-29T17:34:05.671999+00:00",
+   "headline": true
+  },
+  {
+   "title": "Hackers breach Google systems to steal AI model code",
+   "at": "2026-12-29T17:34:05.672385+00:00",
+   "headline": true
+  },
+  {
+   "title": "Your PPF savings remain tax-free after Budget 2027",
+   "at": "2026-12-29T17:34:05.672762+00:00",
+   "headline": true
+  },
+  {
+   "title": "Cyber fraud cases against banks rise sharply in 2026",
+   "at": "2026-12-29T17:34:05.673168+00:00",
+   "headline": true
+  },
+  {
+   "title": "Illegal loan recovery call centre busted in Nashik",
+   "at": "2026-12-29T17:34:05.673535+00:00",
+   "headline": true
+  },
+  {
+   "title": "IRDAI grants registration to Jio Allianz General Insurance to commence business",
+   "at": "2026-12-29T17:34:05.673604+00:00"
+  },
+  {
+   "title": "SBI recruites 1500 Probationary Officers; plans to hire 17,000 people in FY27",
+   "at": "2026-12-29T17:34:05.673605+00:00"
+  },
+  {
+   "title": "Tax AI, Not Workers? Microsoft AI Chief Proposes Token Tax As First Step Towards Universal Basic Income",
+   "at": "2026-12-29T17:34:05.673606+00:00"
+  },
+  {
+   "title": "'Deeply Shaken': Microsoft AI Chief Says AI Will Be Smarter Than Any Human By End Of 2027",
+   "at": "2026-12-29T17:34:05.673607+00:00"
+  },
+  {
+   "title": "From Minamarg To Zojila: How IAF Helicopters Are Rescuing Stranded People And Restoring Power In Ladakh",
+   "at": "2026-12-29T17:34:05.673609+00:00"
+  },
+  {
+   "title": "Lawyers, Accountants, Managers: Microsoft AI Chief Sees Most Of Their Work Automated By Aug 2027",
+   "at": "2026-12-29T17:34:05.673610+00:00"
+  },
+  {
+   "title": "Asareeri Release Postponed: Fahadh Faasil Starrer Loses Jan 1 Slot Over Censor Hurdle",
+   "at": "2026-12-29T17:34:05.673611+00:00"
+  },
+  {
+   "title": "UN Chief Condemns US Strikes On Cuba As 'Violation Of International Law’, Urges Restraint",
+   "at": "2026-12-29T17:34:05.673612+00:00"
+  },
+  {
+   "title": "Samsung Galaxy S27 Ultra Launch Timeline Leaked: Expected India Price, Colours And Key Upgrades",
+   "at": "2026-12-29T17:34:05.673613+00:00"
+  },
+  {
+   "title": "US Expands Probe Of Tesla Door Handles to 3.7 Million Cars",
+   "at": "2026-12-29T17:34:05.673614+00:00"
+  },
+  {
+   "title": "Huma Qureshi Rents Out Andheri West Apartment — Here's What The Deal Includes",
+   "at": "2026-12-29T17:34:05.673615+00:00"
+  },
+  {
+   "title": "Trump Weighs Resuming Iran Combat Within Weeks As Vance Meets Israel's Security Chief: Report",
+   "at": "2026-12-29T17:34:05.673617+00:00"
+  },
+  {
+   "title": "Budget 2027: India's First Budget vs Today's — How Big It Has Grown Since 1947",
+   "at": "2026-12-29T17:34:05.673617+00:00"
+  },
+  {
+   "title": "How Rotary Snow Cutters Keep Kashmir’s Vande Bharat Running In Heavy Snow - Watch",
+   "at": "2026-12-29T17:34:05.673618+00:00"
+  },
+  {
+   "title": "Top Run-Scorer, Rs 1.1 Crore Salary: Harsha Bhogle Wants IPL To Fix Vaibhav Sooryavanshi's Pay Gap",
+   "at": "2026-12-29T17:34:05.673620+00:00"
+  },
+  {
+   "title": "SBI Selects 1,501 Probationary Officers To Strengthen Workforce",
+   "at": "2026-12-29T17:34:05.673621+00:00"
+  },
+  {
+   "title": "Not Just Large Caps: Geojit's 2027 Top Stocks List Has BEML, Delhivery And 14 More Surprises",
+   "at": "2026-12-29T17:34:05.673622+00:00"
+  },
+  {
+   "title": "US Markets Today: Nvidia shares struggle to stage year-end rebound, down 24% in 2026; what's weighing on the chip stock?",
+   "at": "2026-12-29T17:34:05.673623+00:00"
+  },
+  {
+   "title": "India extends sugar stockholding limits for bulk consumers till March 2027, eases norms for imports",
+   "at": "2026-12-29T17:34:05.673624+00:00"
+  },
+  {
+   "title": "Man shocked by ₹1.75 lakh mobile bill after 6-day Nepal trip; NCDRC orders telecom firm to pay ₹25,000",
+   "at": "2026-12-29T17:34:05.673625+00:00"
+  },
+  {
+   "title": "RBI penalizes 4 Karnataka cooperative banks ₹65 lakh: Why were they fined? Should customers be concerned?",
+   "at": "2026-12-29T17:34:05.673625+00:00"
+  },
+  {
+   "title": "Cyberattacks on banks: RBI issues digital banking amendment directions",
+   "at": "2026-12-29T17:34:05.673626+00:00"
+  },
+  {
+   "title": "NPCI set to extend UPI market cap deadline for the third time",
+   "at": "2026-12-29T17:34:05.673628+00:00"
+  },
+  {
+   "title": "Who Is Sunil Kumar Singh? India's New Income Tax Chief Takes Over CBDT From January 1",
+   "at": "2026-12-29T17:34:05.673629+00:00"
+  },
+  {
+   "title": "Google System Breached By Hacker Who Stole Gemini AI Model Code",
+   "at": "2026-12-29T17:34:05.673630+00:00"
+  },
+  {
+   "title": "Budget 2027: Is Your PPF Still Worth It? The Return, Tax & 15-Year Lock",
+   "at": "2026-12-29T17:34:05.673631+00:00"
+  },
+  {
+   "title": "Cybersecurity Incidents At RBI-Regulated Entities Double In 2026, Losses Jump Fivefold To Rs 419 Crore",
+   "at": "2026-12-29T17:34:05.673631+00:00"
+  },
+  {
+   "title": "Illegal Loan Recovery Call Centre Busted In Nashik; 46 SIM Cards Linked To 32 Cybercrimes",
+   "at": "2026-12-29T17:34:05.673632+00:00"
   }
  ],
  "edition": {
   "day": "2026-12-29",
-  "read": 361
+  "read": 390
  }
 }
