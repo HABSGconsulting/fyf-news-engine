@@ -1,72 +1,8 @@
 {
  "news": [],
  "policy": [],
- "desk": [
-  {
-   "url": "20261229-1928-more-rain-and-snow-expected-in-northern-india",
-   "title": "More rain and snow expected in Northern India",
-   "facts": "More rain and snow expected in Northern India\nA fresh western disturbance is approaching the northern parts of the country. This follows a late-December spell that brought snow to Jammu & Kashmir, Ladakh, and Himachal Pradesh.\nA new weather system is expected to bring rain and snow to parts of Northern India.\nResidents living in Jammu & Kashmir, Himachal Pradesh, Uttarakhand, Delhi, and Punjab.\nChanges in weather can impact travel plans and daily routines in the affected states.",
-   "queued_at": "2026-12-29T14:01:41.401638+00:00",
-   "attempts": 4
-  },
-  {
-   "url": "20261229-1928-extra-buses-in-mumbai-for-new-years-eve",
-   "title": "Extra buses in Mumbai for New Year's Eve travel",
-   "facts": "Extra buses in Mumbai for New Year's Eve travel\nTo help people travel safely during New Year's Eve celebrations, the transport authority has decided to increase bus services across the city.\nBEST will run additional buses across Mumbai starting from 10 PM on New Year's Eve.\nPeople living in or visiting Mumbai on New Year's Eve.\nThe availability of extra public transport makes it easier for residents to commute during the late-night celebrations.",
-   "queued_at": "2026-12-29T14:01:41.401658+00:00",
-   "attempts": 4
-  },
-  {
-   "url": "20261229-1928-new-football-facility-opens-in-aizawl-for-public",
-   "title": "New football facility opens in Aizawl for public use",
-   "facts": "New football facility opens in Aizawl for public use\nA new football ground was inaugurated in Aizawl. The facility is now open for public access. Users must follow set timings and pay an hourly fee to use the field.\nA new football ground has opened in Aizawl with specific operational timings and fees.\nResidents of Aizawl and local sports enthusiasts.\nFacility is located in Aizawl.\nUsers must pay an hourly fee.\nOperational timings are now in effect.\nThis provides a new public space for sports and community activities.\nRs 25-Crore: total cost of the project",
-   "queued_at": "2026-12-29T14:01:41.401662+00:00",
-   "attempts": 4
-  },
-  {
-   "url": "202612291928-new-public-garden-in-dehradun-opens-for-visitors-from-januar",
-   "title": "New public garden in Dehradun opens for visitors from January 1, 2027",
-   "facts": "New public garden in Dehradun opens for visitors from January 1, 2027\nMinistry of Finance: Notification\nThe President of India inaugurated a new garden in Dehradun. It will be open to the public starting January 1, 2027, with specific entry fees and timings.\nFamilies and local residents can visit the facility by booking tickets online or at the venue.\nInterested visitors can book tickets starting December 29, 2026, via the official website.\nOpening date: January 1, 2027\nEntry fee: Rs 20 per person\nOnline booking available at visit.rashtrapatibhavan.gov.in\nRs 20: entry fee",
-   "queued_at": "2026-12-29T14:01:41.401665+00:00",
-   "attempts": 4
-  },
-  {
-   "url": "20261230-0041-cold-wave-alert-prepare-for-dropping-temperatures-in",
-   "title": "Cold wave alert: Prepare for dropping temperatures in North India",
-   "facts": "Cold wave alert: Prepare for dropping temperatures in North India\nThe weather office has warned of a cold wave and persistent fog across northern and eastern plains. A new weather system is expected to affect the region starting January 2.\nNight temperatures in Delhi may drop to 5C as a cold wave hits the region.\nResidents of North and East India.\nDelhi night temperature may reach 5C.\nPersistent fog expected in northern and eastern plains.\nNew weather system starts January 2.\nExtreme cold can affect health and travel plans, so it is best to be prepared.\n5C: expected minimum temperature in Delhi",
-   "queued_at": "2026-12-29T19:12:26.160445+00:00",
-   "attempts": 1
-  },
-  {
-   "url": "20261230-0041-food-safety-checks-lead-to-closures-on-jammusrinagar",
-   "title": "Food safety checks lead to closures on Jammu-Srinagar highway",
-   "facts": "Food safety checks lead to closures on Jammu-Srinagar highway\nOfficials inspected 17 food businesses along the highway. They collected 7 samples for testing to ensure safety. Three eateries were found non-compliant and have been suspended.\nThree food establishments in Udhampur have been suspended for failing to meet safety standards.\nTravelers and tourists using the Jammu-Srinagar highway.\n17 food businesses were inspected\n7 food samples collected for testing\n3 eateries suspended for safety violations\nEnsuring food safety is vital for health when traveling long distances.\n17: food establishments inspected\n7: samples collected for testing\n3: eateries suspended",
-   "queued_at": "2026-12-29T19:12:26.160449+00:00",
-   "attempts": 1
-  }
- ],
+ "desk": [],
  "recent_titles": [
-  {
-   "title": "Train travelers face fines up to Rs 3,000 for damaging railway property",
-   "at": "2026-12-26T19:42:17.151165+00:00",
-   "headline": true
-  },
-  {
-   "title": "Biker Gropes Woman During Morning Jog in Bengaluru; Caught on CCTV",
-   "at": "2026-12-26T19:42:17.151191+00:00"
-  },
-  {
-   "title": "Bishnoi Gang Claims Aslam Chicken Firing Near Delhi's Jama Masjid, Threatens Another Eatery",
-   "at": "2026-12-26T19:42:17.151194+00:00"
-  },
-  {
-   "title": "Goa Elections 2027: Congress Names 11 Candidates, Who's Contesting From Panaji, Margao And Porvorim?",
-   "at": "2026-12-26T19:42:17.151196+00:00"
-  },
-  {
-   "title": "Broke A Train Switch Or Took A Pillow Home? Proposed Railway Law Could Slap Up To Rs 3,000 Fine",
-   "at": "2026-12-26T19:42:17.151198+00:00"
-  },
   {
    "title": "Check bank holiday dates before visiting your branch this week",
    "at": "2026-12-27T02:52:34.289932+00:00",
@@ -4217,10 +4153,14 @@
   {
    "title": "India Boosts Duty-Free Sugar Imports After Global Prices Slump",
    "at": "2026-12-29T19:12:04.932420+00:00"
+  },
+  {
+   "title": "Dollar reaches 22-month high as Fed minutes loom",
+   "at": "2026-12-29T20:57:46.575853+00:00"
   }
  ],
  "edition": {
   "day": "2026-12-30",
-  "read": 18
+  "read": 19
  }
 }

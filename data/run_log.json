@@ -1,44 +1,6 @@
 {
   "runs": [
     {
-      "run_id": "2026-11-09T08:29:26.184329+05:30",
-      "status": "ok",
-      "posts_published": 2,
-      "policy_published": 0,
-      "items_seen": 9,
-      "items_evaluated": 2,
-      "items_skipped": 3,
-      "views_filtered": 3,
-      "more_reads": 1,
-      "learn_links_matched": 0,
-      "policy_seen": 0,
-      "policy_evaluated": 0,
-      "policy_skipped": 0,
-      "items_detail": [
-        {
-          "title": "8th Pay Commission: Potential \u20b95.14 lakh arrears for government employees",
-          "score": 7,
-          "gate": "Impact post + Premium",
-          "content_type": "news",
-          "persona": "salaried_taxpayer",
-          "category": "macro",
-          "actionability": 1,
-          "behavioral_risk": "low"
-        },
-        {
-          "title": "Bank holiday today: Check if your branch is closed for Diwali",
-          "score": 6,
-          "gate": "Impact post",
-          "content_type": "news",
-          "persona": "retail_borrower",
-          "category": "regulatory",
-          "actionability": 1,
-          "behavioral_risk": "low"
-        }
-      ],
-      "policy_detail": []
-    },
-    {
       "run_id": "2026-11-09T14:12:08.228586+05:30",
       "status": "ok",
       "posts_published": 1,
@@ -33574,6 +33536,29 @@
         "call gemini-3.1-flash-lite": 5
       },
       "desk_notes": 3
+    },
+    {
+      "run_id": "2026-12-30T02:27:53.066732+05:30",
+      "status": "ok",
+      "posts_published": 0,
+      "policy_published": 0,
+      "items_seen": 1,
+      "items_evaluated": 0,
+      "items_skipped": 1,
+      "views_filtered": 0,
+      "learn_links_matched": 0,
+      "policy_seen": 0,
+      "policy_evaluated": 0,
+      "policy_skipped": 0,
+      "repeats_dropped": 0,
+      "items_detail": [],
+      "policy_detail": [],
+      "queued_news": 0,
+      "queued_policy": 0,
+      "ai": {
+        "call gemini-3.5-flash-lite": 3
+      },
+      "desk_notes": 6
     }
   ]
 }
