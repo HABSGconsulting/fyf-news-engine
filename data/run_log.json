@@ -1,63 +1,6 @@
 {
   "runs": [
     {
-      "run_id": "2026-11-08T20:02:47.810879+05:30",
-      "status": "ok",
-      "posts_published": 3,
-      "policy_published": 0,
-      "items_seen": 5,
-      "items_evaluated": 3,
-      "items_skipped": 0,
-      "views_filtered": 2,
-      "more_reads": 0,
-      "learn_links_matched": 0,
-      "policy_seen": 1,
-      "policy_evaluated": 1,
-      "policy_skipped": 1,
-      "items_detail": [
-        {
-          "title": "Diwali bonus tax rules: Know your exemption limits for festive payouts",
-          "score": 7,
-          "gate": "Impact post + Premium",
-          "content_type": "news",
-          "persona": "salaried_taxpayer",
-          "category": "taxation",
-          "actionability": 1,
-          "behavioral_risk": "low"
-        },
-        {
-          "title": "Your CTS cheque books remain valid: RBI clears the air",
-          "score": 6,
-          "gate": "Impact post",
-          "content_type": "news",
-          "persona": "retail_borrower",
-          "category": "regulatory",
-          "actionability": 1,
-          "behavioral_risk": "low"
-        },
-        {
-          "title": "Mutual fund risk ratings updated: Check your portfolio's new risk level",
-          "score": 9,
-          "gate": "Impact post + Premium + Blog",
-          "content_type": "news",
-          "persona": "mutual_fund_investor",
-          "category": "performance",
-          "actionability": 2,
-          "behavioral_risk": "medium"
-        }
-      ],
-      "policy_detail": [
-        {
-          "title": "Prime Minister celebrates Diwali with security forces in Bastar, Chhattisgarh.",
-          "score": 1,
-          "gate": "Skip entirely",
-          "ministry": "Prime Minister's Office",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        }
-      ]
-    },
-    {
       "run_id": "2026-11-08T21:51:00.219274+05:30",
       "status": "ok",
       "posts_published": 1,
@@ -32367,6 +32310,244 @@
         }
       ],
       "desk_notes": 3
+    },
+    {
+      "run_id": "2026-12-29T14:23:56.426600+05:30",
+      "status": "gemini_partial",
+      "posts_published": 13,
+      "policy_published": 2,
+      "items_seen": 60,
+      "items_evaluated": 13,
+      "items_skipped": 21,
+      "views_filtered": 24,
+      "learn_links_matched": 0,
+      "policy_seen": 12,
+      "policy_evaluated": 9,
+      "policy_skipped": 7,
+      "repeats_dropped": 11,
+      "items_detail": [
+        {
+          "title": "Lock-in expiries for fifty stocks scheduled during January",
+          "score": 6,
+          "gate": "Impact post",
+          "content_type": "news",
+          "persona": "long_term_investor",
+          "category": "macro",
+          "actionability": 1,
+          "behavioral_risk": "low"
+        },
+        {
+          "title": "Your own finances can face risk if a borrower defaults",
+          "score": 7,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "retail_borrower",
+          "category": "house",
+          "actionability": 2,
+          "behavioral_risk": "high"
+        },
+        {
+          "title": "Banks offer up to 7.4 percent interest on 3-year fixed deposits",
+          "score": 8,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "fixed_income_investor",
+          "category": "product",
+          "actionability": 2,
+          "behavioral_risk": "low"
+        },
+        {
+          "title": "Check RBI directory before using digital loan apps to avoid fraud",
+          "score": 10,
+          "gate": "Impact post + Premium + Blog",
+          "content_type": "news",
+          "persona": "retail_borrower",
+          "category": "regulatory",
+          "actionability": 2,
+          "behavioral_risk": "high"
+        },
+        {
+          "title": "Check important UIDAI deadlines for free Aadhaar email and document updates",
+          "score": 10,
+          "gate": "Impact post + Premium + Blog",
+          "content_type": "news",
+          "persona": "salaried_taxpayer",
+          "category": "regulatory",
+          "actionability": 2,
+          "behavioral_risk": "medium"
+        },
+        {
+          "title": "Missed the December 15 advance tax deadline? Pay now to limit interest",
+          "score": 8,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "salaried_taxpayer",
+          "category": "taxation",
+          "actionability": 2,
+          "behavioral_risk": "medium"
+        },
+        {
+          "title": "New unified portal coming for central government pensioners",
+          "score": 9,
+          "gate": "Impact post + Premium + Blog",
+          "content_type": "news",
+          "persona": "fixed_income_investor",
+          "category": null,
+          "actionability": 2,
+          "behavioral_risk": "low"
+        },
+        {
+          "title": "Trading costs rise as BSE increases margins for select stocks",
+          "score": 8,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "active_trader",
+          "category": "regulatory",
+          "actionability": 1,
+          "behavioral_risk": "medium"
+        },
+        {
+          "title": "Register your child for CBSE Class 9 and 11 by February 1",
+          "score": 8,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "salaried_taxpayer",
+          "category": "regulatory",
+          "actionability": 2,
+          "behavioral_risk": "medium"
+        },
+        {
+          "title": "Schools cannot force students to attend religious celebrations",
+          "score": 6,
+          "gate": "Impact post",
+          "content_type": "news",
+          "persona": "salaried_taxpayer",
+          "category": "regulatory",
+          "actionability": 1,
+          "behavioral_risk": "low"
+        },
+        {
+          "title": "Ice cream prices have increased for several popular tubs",
+          "score": 7,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "salaried_taxpayer",
+          "category": "macro",
+          "actionability": 0,
+          "behavioral_risk": null
+        },
+        {
+          "title": "Gurugram water supply to stop for 24 hours starting December 30",
+          "score": 8,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "retail_borrower",
+          "category": "house",
+          "actionability": 2,
+          "behavioral_risk": "medium"
+        },
+        {
+          "title": "Government plans to raise foreign investment limit in public sector banks",
+          "score": 7,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "long_term_investor",
+          "category": "macro",
+          "actionability": 1,
+          "behavioral_risk": "low"
+        }
+      ],
+      "policy_detail": [
+        {
+          "title": "",
+          "score": 1,
+          "effect": "",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "Proposed online safety rules aim to balance platform accountability and business ease",
+          "score": 7,
+          "effect": "institution",
+          "gate": "Policy Desk",
+          "ministry": "Ministry of Electronics and Information Technology",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "",
+          "score": 3,
+          "effect": "",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "Proposed safety rules aim to curb digital fraud and impersonation on platforms",
+          "score": 7,
+          "effect": "must_do",
+          "gate": "Policy Desk",
+          "ministry": "Ministry of Electronics and Information Technology",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "",
+          "score": 5,
+          "effect": "",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "",
+          "score": 2,
+          "effect": "",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "",
+          "score": 2,
+          "effect": "",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "",
+          "score": 3,
+          "effect": "",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "",
+          "score": 3,
+          "effect": "",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        }
+      ],
+      "queued_news": 19,
+      "queued_policy": 3,
+      "ai": {
+        "call gemini-3.5-flash-lite": 6,
+        "503 gemini-3.5-flash-lite": 1,
+        "call gemini-3.1-flash-lite": 8
+      },
+      "desk_notes": 14
     }
   ]
 }
