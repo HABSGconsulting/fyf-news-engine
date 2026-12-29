@@ -1,64 +1,6 @@
 {
   "runs": [
     {
-      "run_id": "2026-11-08T13:30:24.716163+05:30",
-      "status": "ok",
-      "posts_published": 0,
-      "policy_published": 0,
-      "items_seen": 25,
-      "items_evaluated": 0,
-      "items_skipped": 24,
-      "views_filtered": 1,
-      "more_reads": 0,
-      "learn_links_matched": 0,
-      "policy_seen": 5,
-      "policy_evaluated": 5,
-      "policy_skipped": 5,
-      "items_detail": [],
-      "policy_detail": [
-        {
-          "title": "District level capacity building and awareness program on Labour Codes held in Dewas, Madhya Pradesh",
-          "score": 2,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Labour and Employment",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        },
-        {
-          "title": "Prime Minister extends greetings to Shri L.K. Advani on his 100th year",
-          "score": 1,
-          "gate": "Skip entirely",
-          "ministry": "Prime Minister's Office",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        },
-        {
-          "title": "Minister of State for Defence attends closing ceremony of All India Sainik Schools National Sports Meet 2026",
-          "score": 1,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Defence",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        },
-        {
-          "title": "EPFO concludes Special Campaign 6",
-          "score": 3,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Labour and Employment",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        },
-        {
-          "title": "Defence Minister reviews infrastructure development and military deployment near LAC at Sukna",
-          "score": 3,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Defence",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        }
-      ]
-    },
-    {
       "run_id": "2026-11-08T16:15:52.534608+05:30",
       "status": "ok",
       "posts_published": 3,
@@ -32369,6 +32311,28 @@
       "items_seen": 1,
       "items_evaluated": 0,
       "items_skipped": 1,
+      "views_filtered": 0,
+      "learn_links_matched": 0,
+      "policy_seen": 0,
+      "policy_evaluated": 0,
+      "policy_skipped": 0,
+      "repeats_dropped": 0,
+      "items_detail": [],
+      "policy_detail": [],
+      "queued_news": 0,
+      "queued_policy": 0,
+      "ai": {
+        "call gemini-3.5-flash-lite": 1
+      }
+    },
+    {
+      "run_id": "2026-12-29T05:47:57.408744+05:30",
+      "status": "ok",
+      "posts_published": 0,
+      "policy_published": 0,
+      "items_seen": 2,
+      "items_evaluated": 0,
+      "items_skipped": 2,
       "views_filtered": 0,
       "learn_links_matched": 0,
       "policy_seen": 0,
