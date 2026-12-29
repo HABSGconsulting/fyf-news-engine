@@ -1,103 +1,6 @@
 {
   "runs": [
     {
-      "run_id": "2026-11-08T16:15:52.534608+05:30",
-      "status": "ok",
-      "posts_published": 3,
-      "policy_published": 0,
-      "items_seen": 9,
-      "items_evaluated": 3,
-      "items_skipped": 0,
-      "views_filtered": 3,
-      "more_reads": 3,
-      "learn_links_matched": 0,
-      "policy_seen": 6,
-      "policy_evaluated": 6,
-      "policy_skipped": 6,
-      "items_detail": [
-        {
-          "title": "Why gold prices in India aren't falling as much as global rates",
-          "score": 5,
-          "gate": "Impact post",
-          "content_type": "news",
-          "persona": "new_investor",
-          "category": "performance",
-          "actionability": 1,
-          "behavioral_risk": "low"
-        },
-        {
-          "title": "Received cash gifts this Diwali? Here is how to stay tax-compliant",
-          "score": 7,
-          "gate": "Impact post + Premium",
-          "content_type": "news",
-          "persona": "salaried_taxpayer",
-          "category": "taxation",
-          "actionability": 2,
-          "behavioral_risk": "medium"
-        },
-        {
-          "title": "ITAT ruling: Delayed PF deposits don't automatically mean tax misreporting",
-          "score": 7,
-          "gate": "Impact post + Premium",
-          "content_type": "news",
-          "persona": "business_owner",
-          "category": "regulatory",
-          "actionability": 2,
-          "behavioral_risk": "low"
-        }
-      ],
-      "policy_detail": [
-        {
-          "title": "Prime Minister speech text at Bastar security briefing",
-          "score": 1,
-          "gate": "Skip entirely",
-          "ministry": "Prime Minister's Office",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        },
-        {
-          "title": "Cultural event in Tawang, Arunachal Pradesh",
-          "score": 1,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Culture",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        },
-        {
-          "title": "Prime Minister visit to Bastar for Diwali",
-          "score": 1,
-          "gate": "Skip entirely",
-          "ministry": "Prime Minister's Office",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        },
-        {
-          "title": "Prime Minister appreciation of state-level farmer engagement",
-          "score": 1,
-          "gate": "Skip entirely",
-          "ministry": "Prime Minister's Office",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        },
-        {
-          "title": "Prime Minister Diwali greetings",
-          "score": 1,
-          "gate": "Skip entirely",
-          "ministry": "Prime Minister's Office",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        },
-        {
-          "title": "Inauguration of Deepotsav 2026 in Ayodhya",
-          "score": 1,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Culture",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        }
-      ]
-    },
-    {
       "run_id": "2026-11-08T17:42:06.457687+05:30",
       "status": "ok",
       "posts_published": 0,
@@ -32346,6 +32249,74 @@
       "ai": {
         "call gemini-3.5-flash-lite": 1
       }
+    },
+    {
+      "run_id": "2026-12-29T09:34:39.959099+05:30",
+      "status": "ok",
+      "posts_published": 3,
+      "policy_published": 0,
+      "items_seen": 53,
+      "items_evaluated": 3,
+      "items_skipped": 32,
+      "views_filtered": 13,
+      "learn_links_matched": 0,
+      "policy_seen": 1,
+      "policy_evaluated": 1,
+      "policy_skipped": 1,
+      "repeats_dropped": 11,
+      "items_detail": [
+        {
+          "title": "Managing your household budget during times of high inflation",
+          "score": 7,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "salaried_taxpayer",
+          "category": "macro",
+          "actionability": 1,
+          "behavioral_risk": "medium"
+        },
+        {
+          "title": "UP CM Kamal Yojana: 50 lakh women to receive funds on December 31",
+          "score": 9,
+          "gate": "Impact post + Premium + Blog",
+          "content_type": "news",
+          "persona": "new_investor",
+          "category": null,
+          "actionability": 2,
+          "behavioral_risk": "medium"
+        },
+        {
+          "title": "New stocks added to NSE futures and options segment",
+          "score": 6,
+          "gate": "Impact post",
+          "content_type": "news",
+          "persona": "active_trader",
+          "category": "regulatory",
+          "actionability": 1,
+          "behavioral_risk": "medium"
+        }
+      ],
+      "policy_detail": [
+        {
+          "title": "",
+          "score": 2,
+          "effect": "",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        }
+      ],
+      "queued_news": 0,
+      "queued_policy": 0,
+      "ai": {
+        "call gemini-3.5-flash-lite": 2,
+        "bad_reply gemini-3.5-flash-lite": 1,
+        "503 gemini-3.5-flash-lite": 1,
+        "call gemini-3.1-flash-lite": 9,
+        "timeout gemini-3.1-flash-lite": 1
+      },
+      "desk_notes": 3
     }
   ]
 }
