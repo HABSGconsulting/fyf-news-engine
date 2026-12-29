@@ -1,23 +1,6 @@
 {
   "runs": [
     {
-      "run_id": "2026-11-09T06:44:11.618429+05:30",
-      "status": "ok",
-      "posts_published": 0,
-      "policy_published": 0,
-      "items_seen": 3,
-      "items_evaluated": 0,
-      "items_skipped": 2,
-      "views_filtered": 1,
-      "more_reads": 0,
-      "learn_links_matched": 0,
-      "policy_seen": 0,
-      "policy_evaluated": 0,
-      "policy_skipped": 0,
-      "items_detail": [],
-      "policy_detail": []
-    },
-    {
       "run_id": "2026-11-09T08:29:26.184329+05:30",
       "status": "ok",
       "posts_published": 2,
@@ -33515,6 +33498,82 @@
         "timeout gemini-3.1-flash-lite": 1
       },
       "desk_notes": 11
+    },
+    {
+      "run_id": "2026-12-30T00:42:26.164692+05:30",
+      "status": "ok",
+      "posts_published": 5,
+      "policy_published": 0,
+      "items_seen": 16,
+      "items_evaluated": 5,
+      "items_skipped": 9,
+      "views_filtered": 2,
+      "learn_links_matched": 0,
+      "policy_seen": 0,
+      "policy_evaluated": 0,
+      "policy_skipped": 0,
+      "repeats_dropped": 2,
+      "items_detail": [
+        {
+          "title": "Know your rights for cashless accident treatment under PM-RAHAT",
+          "score": 8,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "new_investor",
+          "category": "regulatory",
+          "actionability": 1,
+          "behavioral_risk": "medium"
+        },
+        {
+          "title": "Are your credit card rewards costing you more than they save?",
+          "score": 7,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "retail_borrower",
+          "category": "behavioral",
+          "actionability": 1,
+          "behavioral_risk": "medium"
+        },
+        {
+          "title": "Cold wave alert: Prepare for dropping temperatures in North India",
+          "score": 7,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "fixed_income_investor",
+          "category": "macro",
+          "actionability": 1,
+          "behavioral_risk": "low"
+        },
+        {
+          "title": "Food safety checks lead to closures on Jammu-Srinagar highway",
+          "score": 6,
+          "gate": "Impact post",
+          "content_type": "news",
+          "persona": "new_investor",
+          "category": "regulatory",
+          "actionability": 1,
+          "behavioral_risk": "medium"
+        },
+        {
+          "title": "Government restricts sugar use for fuel to protect domestic supply",
+          "score": 7,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "salaried_taxpayer",
+          "category": "macro",
+          "actionability": 0,
+          "behavioral_risk": null
+        }
+      ],
+      "policy_detail": [],
+      "queued_news": 0,
+      "queued_policy": 0,
+      "ai": {
+        "call gemini-3.5-flash-lite": 2,
+        "503 gemini-3.5-flash-lite": 2,
+        "call gemini-3.1-flash-lite": 5
+      },
+      "desk_notes": 3
     }
   ]
 }
