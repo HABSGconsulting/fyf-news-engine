@@ -1,23 +1,6 @@
 {
   "runs": [
     {
-      "run_id": "2026-11-10T01:38:09.247833+05:30",
-      "status": "ok",
-      "posts_published": 0,
-      "policy_published": 0,
-      "items_seen": 2,
-      "items_evaluated": 0,
-      "items_skipped": 1,
-      "views_filtered": 0,
-      "more_reads": 1,
-      "learn_links_matched": 0,
-      "policy_seen": 0,
-      "policy_evaluated": 0,
-      "policy_skipped": 0,
-      "items_detail": [],
-      "policy_detail": []
-    },
-    {
       "run_id": "2026-11-10T03:08:17.870785+05:30",
       "status": "skipped",
       "posts_published": 0,
@@ -33658,6 +33641,246 @@
         "call gemini-3.1-flash-lite": 14
       },
       "desk_notes": 17
+    },
+    {
+      "run_id": "2026-12-30T16:51:07.684680+05:30",
+      "status": "ok",
+      "posts_published": 3,
+      "policy_published": 6,
+      "items_seen": 60,
+      "items_evaluated": 5,
+      "items_skipped": 41,
+      "views_filtered": 14,
+      "learn_links_matched": 0,
+      "policy_seen": 16,
+      "policy_evaluated": 16,
+      "policy_skipped": 10,
+      "repeats_dropped": 2,
+      "items_detail": [
+        {
+          "title": "Three companies make their stock market debut on the NSE and BSE",
+          "score": 7,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "long_term_investor",
+          "category": "performance",
+          "actionability": 1,
+          "behavioral_risk": "medium"
+        },
+        {
+          "title": "MoveInSync Technology Solutions files papers for a new IPO",
+          "score": 7,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "new_investor",
+          "category": "product",
+          "actionability": 1,
+          "behavioral_risk": "low"
+        },
+        {
+          "title": "SEBI chief says IPOs should focus on business growth, not just debt",
+          "score": 7,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "new_investor",
+          "category": "regulatory",
+          "actionability": 1,
+          "behavioral_risk": "low"
+        },
+        {
+          "title": "Save up to 50% on your pending traffic fines in two states",
+          "score": 10,
+          "gate": "Impact post + Premium + Blog",
+          "content_type": "news",
+          "persona": "retail_borrower",
+          "category": "regulatory",
+          "actionability": 2,
+          "behavioral_risk": "medium"
+        },
+        {
+          "title": "Jharkhand government transfers \u20b92,500 aid to eligible women",
+          "score": 8,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "salaried_taxpayer",
+          "category": null,
+          "actionability": 1,
+          "behavioral_risk": "medium"
+        }
+      ],
+      "policy_detail": [
+        {
+          "title": "RBI releases Financial Stability Report assessing resilience of the Indian financial system",
+          "score": 6,
+          "effect": "institution",
+          "gate": "Policy Desk",
+          "ministry": "Reserve Bank of India",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "",
+          "score": 2,
+          "effect": "",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "Government approves Pradhan Mantri Viksit Gram Swaraj Yojana for rural local governance",
+          "score": 7,
+          "effect": "institution",
+          "gate": "Policy Desk",
+          "ministry": "Ministry of Panchayati Raj",
+          "horizon": "Structural (3-5Y+)",
+          "material": false
+        },
+        {
+          "title": "",
+          "score": 2,
+          "effect": "",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "",
+          "score": 1,
+          "effect": "",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "Government releases 2023-24 household consumption expenditure survey data",
+          "score": 6,
+          "effect": "none",
+          "gate": "Skip entirely",
+          "ministry": "Ministry of Statistics and Programme Implementation",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "",
+          "score": 3,
+          "effect": "",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "Online service providers must follow Indian laws and ensure accountability",
+          "score": 7,
+          "effect": "must_do",
+          "gate": "Policy Desk",
+          "ministry": "Ministry of Electronics and Information Technology",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "",
+          "score": 4,
+          "effect": "",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "Progress update on skill development and training under PM-VIKAS scheme",
+          "score": 6,
+          "effect": "entitled",
+          "gate": "Policy Desk",
+          "ministry": "Ministry of Minority Affairs",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "",
+          "score": 2,
+          "effect": "",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "",
+          "score": 2,
+          "effect": "",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "Textile PLI scheme application deadline extended until February 28, 2027",
+          "score": 7,
+          "effect": "institution",
+          "gate": "Policy Desk",
+          "ministry": "Ministry of Textiles",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "",
+          "score": 1,
+          "effect": "",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "Proposal to increase medical faculty retirement age to 75 years",
+          "score": 6,
+          "effect": "institution",
+          "gate": "Policy Desk",
+          "ministry": "National Medical Commission",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "",
+          "score": 3,
+          "effect": "",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        }
+      ],
+      "queued_news": 65,
+      "queued_policy": 0,
+      "ai": {
+        "call gemini-3.5-flash-lite": 3,
+        "503 gemini-3.5-flash-lite": 2,
+        "call gemini-3.1-flash-lite": 11,
+        "timeout gemini-3.1-flash-lite": 2
+      },
+      "quarantined": [
+        {
+          "title": "Three companies make their stock market debut on the NSE and BSE",
+          "reasons": [
+            "public issue of one company: stock market debut"
+          ],
+          "source": "https://www.thehindubusinessline.com/markets/supreet-chemicals-sagar-defence-engineering-krishna-buildspace-ipo-listing-and-share-live-updates-dec-30/article71871333.ece",
+          "story": "20261230-1645-three-companies-make-their-stock-market-debut-on"
+        },
+        {
+          "title": "MoveInSync Technology Solutions files papers for a new IPO",
+          "reasons": [
+            "public issue of one company: IPO"
+          ],
+          "source": "https://www.thehindubusinessline.com/markets/nexus-ventures-qualcomm-backed-moveinsync-technology-solutions-files-ipo-papers/article71871770.ece",
+          "story": "20261230-1645-moveinsync-technology-solutions-files-papers-for-a-new"
+        }
+      ],
+      "desk_notes": 9
     }
   ]
 }
