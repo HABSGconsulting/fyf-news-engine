@@ -1,125 +1,6 @@
 {
   "runs": [
     {
-      "run_id": "2026-11-09T19:52:19.757799+05:30",
-      "status": "ok",
-      "posts_published": 2,
-      "policy_published": 1,
-      "items_seen": 5,
-      "items_evaluated": 2,
-      "items_skipped": 3,
-      "views_filtered": 0,
-      "more_reads": 0,
-      "learn_links_matched": 0,
-      "policy_seen": 10,
-      "policy_evaluated": 10,
-      "policy_skipped": 9,
-      "items_detail": [
-        {
-          "title": "Switching jobs? Understand the tax impact on your full and final settlement",
-          "score": 7,
-          "gate": "Impact post + Premium",
-          "content_type": "news",
-          "persona": "salaried_taxpayer",
-          "category": "taxation",
-          "actionability": 1,
-          "behavioral_risk": "low"
-        },
-        {
-          "title": "Diwali safety: Does your health insurance cover firecracker-related injuries?",
-          "score": 6,
-          "gate": "Impact post",
-          "content_type": "news",
-          "persona": "new_investor",
-          "category": "product",
-          "actionability": 1,
-          "behavioral_risk": "low"
-        }
-      ],
-      "policy_detail": [
-        {
-          "title": "Awareness campaign on drug de-addiction",
-          "score": 1,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Social Justice and Empowerment",
-          "horizon": "Immediate",
-          "material": false
-        },
-        {
-          "title": "Inauguration and foundation stone laying of development projects in Ahmedabad",
-          "score": 2,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Home Affairs",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        },
-        {
-          "title": "Nationwide Diwali event to promote drug-free celebrations",
-          "score": 1,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Youth Affairs and Sports",
-          "horizon": "Immediate",
-          "material": false
-        },
-        {
-          "title": "Completion of Special Campaign 6 for cleanliness in Indian Railways",
-          "score": 2,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Railways",
-          "horizon": "Immediate",
-          "material": false
-        },
-        {
-          "title": "Launch of first Yamuna river cruise service in Delhi",
-          "score": 3,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Ports, Shipping and Waterways",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        },
-        {
-          "title": "Passing out parade of Agniveers at INS Chilka",
-          "score": 1,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Defence",
-          "horizon": "Immediate",
-          "material": false
-        },
-        {
-          "title": "Completion of Special Campaign 6 for pendency disposal",
-          "score": 2,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Power",
-          "horizon": "Immediate",
-          "material": false
-        },
-        {
-          "title": "Completion of Special Campaign 6 for pendency disposal",
-          "score": 2,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of New and Renewable Energy",
-          "horizon": "Immediate",
-          "material": false
-        },
-        {
-          "title": "TRAI issues Telecommunication Interconnection (Port Charges) (Third Amendment) Regulations 2026",
-          "score": 7,
-          "gate": "Policy Desk",
-          "ministry": "Telecom Regulatory Authority of India",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        },
-        {
-          "title": "TRAI assessment of mobile network quality on rail routes in Assam",
-          "score": 3,
-          "gate": "Skip entirely",
-          "ministry": "Telecom Regulatory Authority of India",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        }
-      ]
-    },
-    {
       "run_id": "2026-11-09T23:19:38.132862+05:30",
       "status": "ok",
       "posts_published": 4,
@@ -33446,6 +33327,132 @@
         "bad_reply gemini-3.5-flash-lite": 2
       },
       "desk_notes": 2
+    },
+    {
+      "run_id": "2026-12-30T09:16:04.271612+05:30",
+      "status": "ok",
+      "posts_published": 10,
+      "policy_published": 0,
+      "items_seen": 39,
+      "items_evaluated": 10,
+      "items_skipped": 20,
+      "views_filtered": 8,
+      "learn_links_matched": 0,
+      "policy_seen": 0,
+      "policy_evaluated": 0,
+      "policy_skipped": 0,
+      "repeats_dropped": 8,
+      "items_detail": [
+        {
+          "title": "Review your credit card spending and charges before January statement",
+          "score": 9,
+          "gate": "Impact post + Premium + Blog",
+          "content_type": "news",
+          "persona": "retail_borrower",
+          "category": "behavioral",
+          "actionability": 2,
+          "behavioral_risk": "medium"
+        },
+        {
+          "title": "Check forex charges and processing timelines easily starting January 2027",
+          "score": 10,
+          "gate": "Impact post + Premium + Blog",
+          "content_type": "news",
+          "persona": "retail_borrower",
+          "category": "regulatory",
+          "actionability": 2,
+          "behavioral_risk": "low"
+        },
+        {
+          "title": "8th Pay Commission schedules stakeholder consultation meeting in Andaman for February 2027",
+          "score": 7,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "salaried_taxpayer",
+          "category": null,
+          "actionability": 1,
+          "behavioral_risk": "low"
+        },
+        {
+          "title": "Parliamentary panel urges strict safeguards for crypto investors instead of full rules",
+          "score": 6,
+          "gate": "Impact post",
+          "content_type": "regulatory_draft",
+          "persona": "new_investor",
+          "category": "regulatory",
+          "actionability": 1,
+          "behavioral_risk": "medium"
+        },
+        {
+          "title": "Budget expectations discussions begin",
+          "score": 6,
+          "gate": "Impact post",
+          "content_type": "news",
+          "persona": "salaried_taxpayer",
+          "category": "taxation",
+          "actionability": 1,
+          "behavioral_risk": "low"
+        },
+        {
+          "title": "Banks must send SMS alerts for digital transactions of \u20b9500 or more",
+          "score": 9,
+          "gate": "Impact post + Premium + Blog",
+          "content_type": "news",
+          "persona": "retail_borrower",
+          "category": "regulatory",
+          "actionability": 1,
+          "behavioral_risk": "medium"
+        },
+        {
+          "title": "Travel safely as avalanche alert issued for Lahaul and Spiti",
+          "score": 6,
+          "gate": "Impact post",
+          "content_type": "news",
+          "persona": "new_investor",
+          "category": "regulatory",
+          "actionability": 1,
+          "behavioral_risk": "medium"
+        },
+        {
+          "title": "New rules for UPI and digital payments start January 1",
+          "score": 10,
+          "gate": "Impact post + Premium + Blog",
+          "content_type": "news",
+          "persona": "retail_borrower",
+          "category": "regulatory",
+          "actionability": 2,
+          "behavioral_risk": "medium"
+        },
+        {
+          "title": "Check your holdings for these company events today",
+          "score": 7,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "long_term_investor",
+          "category": "performance",
+          "actionability": 1,
+          "behavioral_risk": "low"
+        },
+        {
+          "title": "RBI eases dollar rules for state-run oil companies",
+          "score": 7,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "salaried_taxpayer",
+          "category": "macro",
+          "actionability": 0,
+          "behavioral_risk": null
+        }
+      ],
+      "policy_detail": [],
+      "queued_news": 0,
+      "queued_policy": 0,
+      "ai": {
+        "call gemini-3.5-flash-lite": 5,
+        "503 gemini-3.5-flash-lite": 1,
+        "call gemini-3.1-flash-lite": 4
+      },
+      "desk_notes": 10
     }
   ]
 }
