@@ -1,23 +1,6 @@
 {
   "runs": [
     {
-      "run_id": "2026-11-10T10:24:03.044471+05:30",
-      "status": "gemini_failed",
-      "posts_published": 0,
-      "policy_published": 0,
-      "items_seen": 2,
-      "items_evaluated": 0,
-      "items_skipped": 0,
-      "views_filtered": 0,
-      "more_reads": 0,
-      "learn_links_matched": 0,
-      "policy_seen": 1,
-      "policy_evaluated": 0,
-      "policy_skipped": 0,
-      "items_detail": [],
-      "policy_detail": []
-    },
-    {
       "run_id": "2026-11-10T14:22:12.216474+05:30",
       "status": "ok",
       "posts_published": 0,
@@ -34656,6 +34639,28 @@
         "call gemini-3.5-flash-lite": 4
       },
       "desk_notes": 3
+    },
+    {
+      "run_id": "2026-12-31T03:05:04.460986+05:30",
+      "status": "ok",
+      "posts_published": 0,
+      "policy_published": 0,
+      "items_seen": 7,
+      "items_evaluated": 0,
+      "items_skipped": 5,
+      "views_filtered": 2,
+      "learn_links_matched": 0,
+      "policy_seen": 0,
+      "policy_evaluated": 0,
+      "policy_skipped": 0,
+      "repeats_dropped": 1,
+      "items_detail": [],
+      "policy_detail": [],
+      "queued_news": 0,
+      "queued_policy": 0,
+      "ai": {
+        "call gemini-3.5-flash-lite": 1
+      }
     }
   ]
 }
