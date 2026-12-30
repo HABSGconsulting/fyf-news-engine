@@ -1,663 +1,249 @@
 {
  "news": [
   {
-   "title": "India opens path to Tata listing vote by easing curbs on trusts",
-   "url": "https://www.thehindubusinessline.com/markets/india-opens-path-to-tata-listing-vote-by-easing-curbs-on-trusts/article71871929.ece",
-   "summary": "Maharashtra Charity Commissioner Amogh Kaloti allows the Sir Ratan Tata Trust, one of two principal trusts that together own a majority of Tata Sons, to appoint three new trustees by Jan. 15",
-   "body": "Maharashtra Charity Commissioner Amogh Kaloti allows the Sir Ratan Tata Trust, one of two principal trusts that together own a majority of Tata Sons, to appoint three new trustees by Jan. 15",
-   "source": "BusinessLine Markets",
-   "feed_type": "news",
-   "queued_at": "2026-12-30T11:16:04.140198+00:00",
-   "attempts": 0
-  },
-  {
-   "title": "Gold could rally 20% or tumble 15% in 2027: World Gold Council",
-   "url": "https://www.thehindubusinessline.com/markets/gold/gold-could-rally-20-or-tumble-15-in-2027-world-gold-council/article71871867.ece",
-   "summary": "Interest rates, dollar movements, geopolitical tensions and central bank purchases are expected to determine the precious metal’s direction over the coming year",
-   "body": "Interest rates, dollar movements, geopolitical tensions and central bank purchases are expected to determine the precious metal’s direction over the coming year",
-   "source": "BusinessLine Markets",
-   "feed_type": "news",
-   "queued_at": "2026-12-30T11:16:04.140202+00:00",
-   "attempts": 0
-  },
-  {
-   "title": "Silver outlook for 2027: Why do analysts expect volatility?",
-   "url": "https://www.thehindubusinessline.com/markets/gold/silver-outlook-for-2027-why-do-analysts-expect-volatility/article71871896.ece",
-   "summary": "Fed moves, industrial demand and supply pressures to shape prices",
-   "body": "Fed moves, industrial demand and supply pressures to shape prices",
-   "source": "BusinessLine Markets",
-   "feed_type": "news",
-   "queued_at": "2026-12-30T11:16:04.140205+00:00",
-   "attempts": 0
-  },
-  {
-   "title": "MTF book flat as cash trade rebounds",
-   "url": "https://www.thehindubusinessline.com/markets/mtf-book-flat-as-cash-trade-rebounds/article71872003.ece",
-   "summary": "Book grows 33.3% year-on-year but remains below its September peak of ₹1.56 lakh crore",
-   "body": "Book grows 33.3% year-on-year but remains below its September peak of ₹1.56 lakh crore",
-   "source": "BusinessLine Markets",
-   "feed_type": "news",
-   "queued_at": "2026-12-30T11:16:04.140208+00:00",
-   "attempts": 0
-  },
-  {
-   "title": "Cupid wipes out $1.4 billion on derivatives debut",
-   "url": "https://www.thehindubusinessline.com/markets/stock-markets/cupid-wipes-out-14-billion-on-derivatives-debut/article71871870.ece",
-   "summary": "Cupid stock tumbles as much as 26%, the most in 23 years",
-   "body": "Cupid stock tumbles as much as 26%, the most in 23 years",
-   "source": "BusinessLine Markets",
-   "feed_type": "news",
-   "queued_at": "2026-12-30T11:16:04.140210+00:00",
-   "attempts": 0
-  },
-  {
-   "title": "India's 10-year bond posts best day in a week as oil retreats",
-   "url": "https://economictimes.indiatimes.com/markets/bonds/indias-10-year-bond-posts-best-day-in-a-week-as-oil-retreats/articleshow/137170774.cms",
-   "summary": "Indian government bonds advanced on Wednesday as softer oil prices and lower US Treasury yields lifted sentiment. The benchmark 2036 bond yield dropped three basis points to 7.2707%, its lowest in a week. Despite severe liquidity tightness and expectations of partial acceptance, the central bank accepted the full sale amounts. Treasury bill yields were 6.09%, 6.62% and 6.71%, while traders watched RBI liquidity moves and heavy upcoming issuance.",
-   "body": "Indian government bonds advanced on Wednesday as softer oil prices and lower US Treasury yields lifted sentiment. The benchmark 2036 bond yield dropped three basis points to 7.2707%, its lowest in a week. Despite severe liquidity tightness and expectations of partial acceptance, the central bank accepted the full sale amounts. Treasury bill yields were 6.09%, 6.62% and 6.71%, while traders watched RBI liquidity moves and heavy upcoming issuance.",
-   "source": "Economic Times Markets",
-   "feed_type": "news",
-   "queued_at": "2026-12-30T13:11:10.159667+00:00",
-   "attempts": 0
-  },
-  {
-   "title": "SMBC set to take the driver's seat at Yes Bank: What you need to know about the Rs 69,928 crore deal",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/smbc-set-to-take-the-drivers-seat-at-yes-bank-what-you-need-to-know-about-the-rs-69928-crore-deal/slideshow/137170740.cms",
-   "summary": "Japan’s SMBC is set to become Yes Bank’s promoter through a Rs 69,928 crore deal, raising its stake to 62% and reshaping the lender’s ownership, capital base and management control.",
-   "body": "Japan’s SMBC is set to become Yes Bank’s promoter through a Rs 69,928 crore deal, raising its stake to 62% and reshaping the lender’s ownership, capital base and management control.",
-   "source": "Economic Times Markets",
-   "feed_type": "news",
-   "queued_at": "2026-12-30T13:11:10.159670+00:00",
-   "attempts": 0
-  },
-  {
-   "title": "Suzlon Energy among 9 stocks hitting 52-week low; slipped up to 17% in a month",
-   "url": "https://economictimes.indiatimes.com/markets/stocks/news/suzlon-energy-among-9-stocks-hitting-52-week-low-slipped-up-to-17-in-a-month/slideshow/137168734.cms",
-   "summary": "Nine BSE 100 stocks, including Suzlon Energy, Ashok Leyland and Jio Financial Services, hit fresh 52-week lows on Wednesday. Several have declined up to 17% over the past month.",
-   "body": "Nine BSE 100 stocks, including Suzlon Energy, Ashok Leyland and Jio Financial Services, hit fresh 52-week lows on Wednesday. Several have declined up to 17% over the past month.",
-   "source": "Economic Times Markets",
-   "feed_type": "news",
-   "queued_at": "2026-12-30T13:11:10.159674+00:00",
-   "attempts": 0
-  },
-  {
-   "title": "94% of active large-cap funds beat the benchmark in 2026: Should you choose them over index funds in 2027? Expert views",
-   "url": "https://www.livemint.com/money/personal-finance/94-of-active-large-cap-funds-beat-the-benchmark-in-2026-should-you-choose-them-over-index-funds-in-2027-expert-views-11798634356434.html",
-   "summary": "94% of active large-cap and mid-cap mutual funds beat their benchmarks in 2026, compared with just 12% of large-cap funds in 2025. Experts explain whether investors should choose active funds over index funds in 2027 and what to consider before investing.",
-   "body": "94% of active large-cap and mid-cap mutual funds beat their benchmarks in 2026, compared with just 12% of large-cap funds in 2025. Experts explain whether investors should choose active funds over index funds in 2027 and what to consider before investing.",
-   "source": "Mint Personal Finance",
-   "feed_type": "news",
-   "queued_at": "2026-12-30T13:11:10.159679+00:00",
-   "attempts": 0
-  },
-  {
-   "title": "Planning to buy a house in 2027? Check these 5 home loan factors, including down payment, EMI and interest rates",
-   "url": "https://www.livemint.com/money/personal-finance/planning-to-buy-a-house-in-2027-check-these-5-home-loan-factors-including-down-payment-emi-and-interest-rates-11798629168944.html",
-   "summary": "Planning to buy a house in 2027? From arranging the down payment and calculating affordable EMIs to interest rates and hidden costs, here are five financial factors to consider before taking a home loan.",
-   "body": "Planning to buy a house in 2027? From arranging the down payment and calculating affordable EMIs to interest rates and hidden costs, here are five financial factors to consider before taking a home loan.",
-   "source": "Mint Personal Finance",
-   "feed_type": "news",
-   "queued_at": "2026-12-30T13:11:10.159682+00:00",
-   "attempts": 0
-  },
-  {
-   "title": "Still paying for Aadhaar Updates? One free update window shuts tomorrow, 31 Dec: Are you missing these 3 key deadlines?",
-   "url": "https://www.livemint.com/money/still-paying-for-aadhaar-updates-one-free-update-window-shuts-tomorrow-31-dec-are-you-missing-these-3-key-deadlines-11798628684379.html",
-   "summary": "Aadhaar holders, one free update deadline ends December 31. Check three important UIDAI deadlines in 2027 for email, documents and children's biometrics.",
-   "body": "Aadhaar holders, one free update deadline ends December 31. Check three important UIDAI deadlines in 2027 for email, documents and children's biometrics.",
-   "source": "Mint Personal Finance",
-   "feed_type": "news",
-   "queued_at": "2026-12-30T13:11:10.159717+00:00",
-   "attempts": 0
-  },
-  {
-   "title": "Bad loans in Indian banking system to stay stable in March 2028: RBI",
-   "url": "https://www.thehindubusinessline.com/money-and-banking/bad-loans-in-indian-banking-system-to-stay-stable-in-march-2028-rbi/article71872615.ece",
-   "summary": "The GNPA ratio for the banks improved to a multi-decade high of 1.6% in September this year from 1.8% in March",
-   "body": "The GNPA ratio for the banks improved to a multi-decade high of 1.6% in September this year from 1.8% in March",
-   "source": "BusinessLine Money & Banking",
-   "feed_type": "news",
-   "queued_at": "2026-12-30T13:11:10.159722+00:00",
-   "attempts": 0
-  },
-  {
-   "title": "Japan’s SMBC to up stake in YES BANK from 24.90% to 62%",
-   "url": "https://www.thehindubusinessline.com/money-and-banking/japans-smbcto-up-stake-in-yes-bank-from-2490-to-62/article71872487.ece",
-   "summary": "The issue and offer price imply 1.30x YES BANK’s reported book value per share as at September 30, 2026; open offer of up to 26% of expanded share capital, subject to applicable regulations",
-   "body": "The issue and offer price imply 1.30x YES BANK’s reported book value per share as at September 30, 2026; open offer of up to 26% of expanded share capital, subject to applicable regulations",
-   "source": "BusinessLine Money & Banking",
-   "feed_type": "news",
-   "queued_at": "2026-12-30T13:11:10.159726+00:00",
-   "attempts": 0
-  },
-  {
-   "title": "Can you secure your tomorrow without compromising today?",
-   "url": "https://www.cnbctv18.com/personal-finance/can-you-secure-your-tomorrow-without-compromising-today-20062957.htm",
-   "summary": "Financial planning involves balancing competing priorities. M. Anand, President & CDO, SBI Life Insurance shares his perspective on managing growth, financial certainty and important life goals.",
-   "body": "Financial planning involves balancing competing priorities. M. Anand, President & CDO, SBI Life Insurance shares his perspective on managing growth, financial certainty and important life goals.",
-   "source": "CNBC-TV18 Personal Finance",
-   "feed_type": "news",
-   "queued_at": "2026-12-30T13:11:10.159731+00:00",
-   "attempts": 0
-  },
-  {
-   "title": "Can India Still Reach WTC Final? Qualification Scenario After Australia-New Zealand 3rd Test Draw",
-   "url": "https://www.ndtvprofit.com/sports/can-india-still-reach-wtc-final-qualification-scenario-after-australia-new-zealand-3rd-test-draw-12530854#publisher=newsstand",
-   "summary": "South Africa, New Zealand, Australia and India remain in contention after the rain-affected Boxing Day Test in Melbourne.",
-   "body": "South Africa, New Zealand, Australia and India remain in contention after the rain-affected Boxing Day Test in Melbourne.",
+   "title": "50 Wickets In 5 Matches! Virender Sehwag's Son Vedant Creates Cooch Behar Trophy Buzz",
+   "url": "https://www.ndtvprofit.com/sports/50-wickets-in-5-matches-virender-sehwags-son-vedant-creates-cooch-behar-trophy-buzz-12531856#publisher=newsstand",
+   "summary": "While younger son Vedant has impressed with the ball, elder son Aaryavir scored 361 runs in the U-19 Asia Cup before going unsold at the IPL 2027 auction.",
+   "body": "While younger son Vedant has impressed with the ball, elder son Aaryavir scored 361 runs in the U-19 Asia Cup before going unsold at the IPL 2027 auction.",
    "source": "NDTV Profit",
    "feed_type": "news",
-   "queued_at": "2026-12-30T13:11:10.159735+00:00",
+   "queued_at": "2026-12-30T15:35:04.770003+00:00",
    "attempts": 0
   },
   {
-   "title": "India Opened Space To Foreign Investors. Here's How Many Got Through, And How Long It Took",
-   "url": "https://www.ndtvprofit.com/business/india-opened-space-to-foreign-investors-heres-how-many-got-through-and-how-long-it-took-12531026#publisher=newsstand",
-   "summary": "The government also outlined plans for the Small Satellite Launch Complex at Kulasekarapattinam.",
-   "body": "The government also outlined plans for the Small Satellite Launch Complex at Kulasekarapattinam.",
+   "title": "AI-Written Judgment Costs Travel Agency Its Rs 1.08-Crore Win Against Akasa Air",
+   "url": "https://www.ndtvprofit.com/business/ai-written-judgment-costs-travel-agency-its-rs-1-08-crore-win-against-akasa-air-12531809#publisher=newsstand",
+   "summary": "Akasa Air Wins Relief After Delhi HC Finds Contradictions In AI-Assisted Court Judgment",
+   "body": "Akasa Air Wins Relief After Delhi HC Finds Contradictions In AI-Assisted Court Judgment",
    "source": "NDTV Profit",
    "feed_type": "news",
-   "queued_at": "2026-12-30T13:11:10.159738+00:00",
+   "queued_at": "2026-12-30T15:35:04.770026+00:00",
    "attempts": 0
   },
   {
-   "title": "Prabhas' Spirit Pre-Teaser Gets CBFC Clearance, 3-Minute Promo Sparks Excitement",
-   "url": "https://www.ndtvprofit.com/entertainment/prabhas-spirit-pre-teaser-gets-cbfc-clearance-3-minute-promo-sparks-excitement-12530491#publisher=newsstand",
-   "summary": "Spirit is set to release during Diwali 2027, on October 29.",
-   "body": "Spirit is set to release during Diwali 2027, on October 29.",
+   "title": "US Stock Market Today: Nasdaq Gains, Dow Dips As AI Recovery Meets Cuba Jitters",
+   "url": "https://www.ndtvprofit.com/markets/us-stock-market-today-nasdaq-gains-dow-dips-as-ai-recovery-meets-cuba-jitters-12531634#publisher=newsstand",
+   "summary": "Wall Street stocks trade cautiously as tech shares recover and US-Cuba tensions unsettle markets.",
+   "body": "Wall Street stocks trade cautiously as tech shares recover and US-Cuba tensions unsettle markets.",
    "source": "NDTV Profit",
    "feed_type": "news",
-   "queued_at": "2026-12-30T13:11:10.159741+00:00",
+   "queued_at": "2026-12-30T15:35:04.770031+00:00",
    "attempts": 0
   },
   {
-   "title": "Neville Tata's Appointment As SDTT Trustee Comes Under Charity Commissioner's Scrutiny",
-   "url": "https://www.ndtvprofit.com/business/neville-tatas-appointment-as-sdtt-trustee-comes-under-charity-commissioners-scrutiny-12530980#publisher=newsstand",
-   "summary": "Neville Tata was appointed to the trust for a three-year term at the meeting, effective November 12, 2025.",
-   "body": "Neville Tata was appointed to the trust for a three-year term at the meeting, effective November 12, 2025.",
+   "title": "Irandu Vaanam Box Office Collection Day 6: Vishnu Vishal-Mamitha Baiju Starrer Crosses Rs 50-Crore Net",
+   "url": "https://www.ndtvprofit.com/entertainment/cinema-kollywood-movie-irandu-vaanam-box-office-collection-day-6-vishnu-vishal-mamitha-baiju-tamil-film-india-wednesday-earnings-12531677#publisher=newsstand",
+   "summary": "Irandu Vaanam released on December 25.",
+   "body": "Irandu Vaanam released on December 25.",
    "source": "NDTV Profit",
    "feed_type": "news",
-   "queued_at": "2026-12-30T13:11:10.159744+00:00",
+   "queued_at": "2026-12-30T15:35:04.770035+00:00",
    "attempts": 0
   },
   {
-   "title": "Who Is Tommy Simsek? Meet The Former CSK Physio Taking Charge Of Team India",
-   "url": "https://www.ndtvprofit.com/sports/who-is-tommy-simsek-meet-the-former-csk-physio-taking-charge-of-team-india-12530981#publisher=newsstand",
-   "summary": "Simsek has previously worked with Chennai Super Kings, Joburg Super Kings, Melbourne Stars, New Zealand and Sri Lanka.",
-   "body": "Simsek has previously worked with Chennai Super Kings, Joburg Super Kings, Melbourne Stars, New Zealand and Sri Lanka.",
+   "title": "Outlook 2027: Higher Base Meets Less Friendly Discount Rates",
+   "url": "https://www.ndtvprofit.com/markets/outlook-2027-higher-base-meets-less-friendly-discount-rates-12531735#publisher=newsstand",
+   "summary": "Higher discount rates compress the multiples that investors are willing to pay for future cash flows.",
+   "body": "Higher discount rates compress the multiples that investors are willing to pay for future cash flows.",
    "source": "NDTV Profit",
    "feed_type": "news",
-   "queued_at": "2026-12-30T13:11:10.159747+00:00",
+   "queued_at": "2026-12-30T15:35:04.770038+00:00",
    "attempts": 0
   },
   {
-   "title": "Budget 2027: After 8th Pay Commission, Can Government Peon Earn More Than IT Fresher?",
-   "url": "https://www.ndtvprofit.com/business/budget-2027-after-8th-pay-commission-can-government-peon-earn-more-than-it-fresher-12530666#publisher=newsstand",
-   "summary": "8th Pay Commission",
-   "body": "8th Pay Commission",
+   "title": "Who Is Bilkis Naz Mirza? From Ahmedabad Metro To Gujarat's First Woman Selected As Bullet Train Pilot",
+   "url": "https://www.ndtvprofit.com/india/who-is-bilkis-naz-mirza-from-ahmedabad-metro-to-gujarats-first-woman-selected-as-bullet-train-pilot-12531748#publisher=newsstand",
+   "summary": "She is currently undergoing specialised training in Surat covering high-speed train operations, signalling and safety procedures.",
+   "body": "She is currently undergoing specialised training in Surat covering high-speed train operations, signalling and safety procedures.",
    "source": "NDTV Profit",
    "feed_type": "news",
-   "queued_at": "2026-12-30T13:11:10.159750+00:00",
+   "queued_at": "2026-12-30T15:35:04.770042+00:00",
    "attempts": 0
   },
   {
-   "title": "India Is World's 6th-Largest Economy With GDP Of $4.37 Trillion, Says NCERT's Class 10 Textbook",
-   "url": "https://www.ndtvprofit.com/education/india-is-worlds-6th-largest-economy-with-gdp-of-4-06-trillion-says-ncert-class-10-social-science-textbook-12530918#publisher=newsstand",
-   "summary": "The textbook says India has contributed significantly to the world economy and has a map showing how each state contributes to the country's overall economy",
-   "body": "The textbook says India has contributed significantly to the world economy and has a map showing how each state contributes to the country's overall economy",
+   "title": "School Holiday: Schools Up To Class 8 In Noida And Greater Noida To Remain Shut For A Week Due To Cold Wave",
+   "url": "https://www.ndtvprofit.com/education/schools-shut-in-noida-and-greater-noida-for-a-week-up-to-class-8-due-to-cold-wave-12531407#publisher=newsstand",
+   "summary": "Schools will remain closed for students from pre-primary to class 8 for a week as severe cold weather continues to affect the National Capital Region",
+   "body": "Schools will remain closed for students from pre-primary to class 8 for a week as severe cold weather continues to affect the National Capital Region",
    "source": "NDTV Profit",
    "feed_type": "news",
-   "queued_at": "2026-12-30T13:11:10.159752+00:00",
+   "queued_at": "2026-12-30T15:35:04.770045+00:00",
    "attempts": 0
   },
   {
-   "title": "Borrowing To Spend? Indians' Household Debt Hits 45.9% Of GDP, Most Not For Homes: RBI",
-   "url": "https://www.ndtvprofit.com/economy/borrowing-to-spend-indians-household-debt-hits-45-9-of-gdp-most-not-for-homes-rbi-12530804#publisher=newsstand",
-   "summary": "RBI flags rising household borrowing, with consumption loans driving non-housing debt.",
-   "body": "RBI flags rising household borrowing, with consumption loans driving non-housing debt.",
+   "title": "Foreign ESOPs, RSUs Or Bank Accounts Left Out Of Tax Returns? FAST-DS Window Now Open Till Jan 31",
+   "url": "https://www.ndtvprofit.com/personal-finance/relief-for-taxpayers-fast-ds-foreign-asset-disclosure-deadline-pushed-to-january-31-12531678#publisher=newsstand",
+   "summary": "The extended deadline gives eligible taxpayers additional time to review overseas holdings.",
+   "body": "The extended deadline gives eligible taxpayers additional time to review overseas holdings.",
    "source": "NDTV Profit",
    "feed_type": "news",
-   "queued_at": "2026-12-30T13:11:10.159755+00:00",
+   "queued_at": "2026-12-30T15:35:04.770049+00:00",
    "attempts": 0
   },
   {
-   "title": "Indian Railways' New Timetable From Jan 1: Vande Bharat Sleeper Among 31 New Train Pairs; Full List",
-   "url": "https://www.ndtvprofit.com/india/indian-railways-new-timetable-from-jan-1-vande-bharat-sleeper-among-31-new-train-pairs-full-list-12530747#publisher=newsstand",
-   "summary": "Vande Bharat Sleeper",
-   "body": "Vande Bharat Sleeper",
+   "title": "54-Hour Online Banking Shutdown From January 1: Is This Bank Taking Cybersecurity Measure On New Year's Day?",
+   "url": "https://www.ndtvprofit.com/world/54-hour-online-banking-shutdown-from-january-1-why-is-japans-mizuho-bank-taking-this-step-on-new-years-day-12531641#publisher=newsstand",
+   "summary": "Mizuho Bank",
+   "body": "Mizuho Bank",
    "source": "NDTV Profit",
    "feed_type": "news",
-   "queued_at": "2026-12-30T13:11:10.159758+00:00",
+   "queued_at": "2026-12-30T15:35:04.770054+00:00",
    "attempts": 0
   },
   {
-   "title": "AI Boom, Tighter Money, Cyberattacks: The 3 Risks RBI Is Watching Most Closely",
-   "url": "https://www.ndtvprofit.com/economy/ai-boom-tighter-money-cyberattacks-the-3-risks-rbi-is-watching-most-closely-12530622#publisher=newsstand",
-   "summary": "The RBI flagged growing risks from artificial intelligence (AI)-linked investments.",
-   "body": "The RBI flagged growing risks from artificial intelligence (AI)-linked investments.",
+   "title": "Planning A New Year Visit To Vaishno Devi? Know The Colour-Coded RFID Card System",
+   "url": "https://www.ndtvprofit.com/india/planning-a-new-year-visit-to-vaishno-devi-know-the-colour-coded-rfid-card-system-12531627#publisher=newsstand",
+   "summary": "Ahead of New Year, the Shrine Board has heightened security",
+   "body": "Ahead of New Year, the Shrine Board has heightened security",
    "source": "NDTV Profit",
    "feed_type": "news",
-   "queued_at": "2026-12-30T13:11:10.159761+00:00",
+   "queued_at": "2026-12-30T15:35:04.770057+00:00",
    "attempts": 0
   },
   {
-   "title": "Budget 2027: Rich Pay Up To 39% Tax; Is Surcharge Due For Cut?",
-   "url": "https://www.ndtvprofit.com/business/budget-2027-the-rich-pay-up-to-39-tax-is-the-surcharge-due-for-a-cut-12530392#publisher=newsstand",
-   "summary": "A cut in the surcharge would boost the take-home income of the wealthiest taxpayers.",
-   "body": "A cut in the surcharge would boost the take-home income of the wealthiest taxpayers.",
+   "title": "Matcha Or Masala Chai? Sachin Tendulkar's New Year Reel Has Fans Divided",
+   "url": "https://www.ndtvprofit.com/lifestyle/matcha-or-masala-chai-sachin-tendulkars-new-year-reel-has-fans-divided-12531529#publisher=newsstand",
+   "summary": "The Master Blaster explores a new flavour in a video that has caught the attention of social media users.",
+   "body": "The Master Blaster explores a new flavour in a video that has caught the attention of social media users.",
    "source": "NDTV Profit",
    "feed_type": "news",
-   "queued_at": "2026-12-30T13:11:10.159763+00:00",
+   "queued_at": "2026-12-30T15:35:04.770060+00:00",
    "attempts": 0
   },
   {
-   "title": "Dhurandhar Director Aditya Dhar's B62 Studios Leases Bandra Offices For Rs 23.8 Lakh A Month",
-   "url": "https://www.ndtvprofit.com/entertainment/aditya-dhars-b62-studios-leases-three-bandra-offices-for-rs-23-81-lakh-monthly-12530776#publisher=newsstand",
-   "summary": "Aditya Dhar's all three units are located at The Presidential in Bandra West.",
-   "body": "Aditya Dhar's all three units are located at The Presidential in Bandra West.",
+   "title": "What Did Nathan Smith Hand Devon Conway? MCG Video Sparks Sandpaper Talk",
+   "url": "https://www.ndtvprofit.com/sports/what-did-nathan-smith-hand-devon-conway-mcg-video-sparks-sandpaper-talk-12531645#publisher=newsstand",
+   "summary": "The incident comes as fresh claims by Usman Khawaja have brought the 2018 Sandpapergate controversy back into focus.",
+   "body": "The incident comes as fresh claims by Usman Khawaja have brought the 2018 Sandpapergate controversy back into focus.",
    "source": "NDTV Profit",
    "feed_type": "news",
-   "queued_at": "2026-12-30T13:11:10.159766+00:00",
+   "queued_at": "2026-12-30T15:35:04.770062+00:00",
    "attempts": 0
   },
   {
-   "title": "Bigger Loans, Same Gold: RBI Spots Cracks In NBFC Gold Loan Books As Prices Correct",
-   "url": "https://www.ndtvprofit.com/business/bigger-loans-same-gold-rbi-spots-cracks-in-nbfc-gold-loan-books-as-prices-correct-12530775#publisher=newsstand",
-   "summary": "While NBFCs have historically lent predominantly for consumption, banks have also seen a sharp tilt, driven largely by private sector banks, where consumption-oriented gold loans increased nearly two-and-a-half times between June 2024 and June 2026.",
-   "body": "While NBFCs have historically lent predominantly for consumption, banks have also seen a sharp tilt, driven largely by private sector banks, where consumption-oriented gold loans increased nearly two-and-a-half times between June 2024 and June 2026.",
+   "title": "Buy, Sell Or Hold: Tata Chemicals, Hindustan Copper, BHEL, Indian Hotels And Kaynes Tech — Ask Profit",
+   "url": "https://www.ndtvprofit.com/markets/buy-sell-or-hold-tata-chemicals-hindustan-copper-bhel-indian-hotels-and-kaynes-tech-ask-profit-12531605#publisher=newsstand",
+   "summary": "Market experts shared buy, sell and hold recommendations for an array of stocks.",
+   "body": "Market experts shared buy, sell and hold recommendations for an array of stocks.",
    "source": "NDTV Profit",
    "feed_type": "news",
-   "queued_at": "2026-12-30T13:11:10.159769+00:00",
+   "queued_at": "2026-12-30T15:35:04.770066+00:00",
    "attempts": 0
   },
   {
-   "title": "Live Organs, Vaccines, Medicines: Air India's New Cargo Service To Fly Healthcare Across India",
-   "url": "https://www.ndtvprofit.com/business/live-organs-vaccines-medicines-air-india-s-new-cargo-service-to-fly-healthcare-across-india-12530744#publisher=newsstand",
-   "summary": "Air India has introduced Pharma Domestic, a dedicated cargo service for pharmaceutical and healthcare shipments, including vaccines, medicines, live human organs and medical supplies.",
-   "body": "Air India has introduced Pharma Domestic, a dedicated cargo service for pharmaceutical and healthcare shipments, including vaccines, medicines, live human organs and medical supplies.",
+   "title": "Dada Box Office Collection Day 7: Nandamuri Balakrishna Starrer Crosses Rs 30-Crore Gross In India",
+   "url": "https://www.ndtvprofit.com/entertainment/dada-box-office-collection-day-7-nandamuri-balakrishna-starrer-crosses-rs-30-crore-gross-in-india-12531539#publisher=newsstand",
+   "summary": "Dada arrived in theatres on December 24, 2026.",
+   "body": "Dada arrived in theatres on December 24, 2026.",
    "source": "NDTV Profit",
    "feed_type": "news",
-   "queued_at": "2026-12-30T13:11:10.159772+00:00",
+   "queued_at": "2026-12-30T15:35:04.770068+00:00",
    "attempts": 0
   },
   {
-   "title": "PM Modi To Give 71,000+ Job Letters, Rs 3,900 Crore Incentives At 21st Rozgar Mela On Jan 2",
-   "url": "https://www.ndtvprofit.com/india/pm-modi-to-give-71-000-job-letters-rs-3-900-crore-incentives-at-21st-rozgar-mela-on-jan-2-12530765#publisher=newsstand",
-   "summary": "The incentive disbursement is expected to benefit over 16 lakh first-time employees and more than one lakh employers who have generated over 47 lakh jobs.",
-   "body": "The incentive disbursement is expected to benefit over 16 lakh first-time employees and more than one lakh employers who have generated over 47 lakh jobs.",
+   "title": "Second-Hand Vehicle Rules Change From January 1: The 6-Month Deadline Sellers Must Know",
+   "url": "https://www.ndtvprofit.com/india/second-hand-vehicle-rules-change-from-january-1-the-6-month-deadline-sellers-must-know-12531448#publisher=newsstand",
+   "summary": "From January 1, a used vehicle left with an authorised dealer and not sold in six months will pass to the dealer. Owners get 10 days to take it back.",
+   "body": "From January 1, a used vehicle left with an authorised dealer and not sold in six months will pass to the dealer. Owners get 10 days to take it back.",
    "source": "NDTV Profit",
    "feed_type": "news",
-   "queued_at": "2026-12-30T13:11:10.159774+00:00",
+   "queued_at": "2026-12-30T15:35:04.770071+00:00",
    "attempts": 0
   },
   {
-   "title": "UP Food Safety Raid At Aligarh Dairy: 2,500 Litres Of Milk, 1 Quintal Paneer Destroyed",
-   "url": "https://www.ndtvprofit.com/india/up-food-safety-raid-at-aligarh-dairy-2-500-litres-of-milk-1-quintal-paneer-destroyed-12530640#publisher=newsstand",
-   "summary": "Paneer production was actively under way when the team arrived",
-   "body": "Paneer production was actively under way when the team arrived",
+   "title": "Bombs And Business? Reports Link Jared Kushner's Company To Cuban Hotel Plans Amid US Offensive",
+   "url": "https://www.ndtvprofit.com/world/bombs-and-business-reports-link-jared-kushners-company-to-cuban-hotel-plans-amid-us-offensive-12531507#publisher=newsstand",
+   "summary": "Jared Kushner has denied reports linking his investment firm to potential hotel projects in Cuba.",
+   "body": "Jared Kushner has denied reports linking his investment firm to potential hotel projects in Cuba.",
    "source": "NDTV Profit",
    "feed_type": "news",
-   "queued_at": "2026-12-30T13:11:10.159780+00:00",
+   "queued_at": "2026-12-30T15:35:04.770074+00:00",
    "attempts": 0
   },
   {
-   "title": "Reality Box Office Collection Day 5: Kiran Abbavaram Film Crosses Over Rs 30-Crore Gross",
-   "url": "https://www.ndtvprofit.com/entertainment/reality-box-office-collection-day-5-kiran-abbavaram-film-crosses-over-rs-30-crore-gross-12530635#publisher=newsstand",
-   "summary": "Reality was released on December 25, 2026.",
-   "body": "Reality was released on December 25, 2026.",
+   "title": "Bandra, Juhu, Andheri Eateries Face Action In FDA Crackdown; Bandstand Pantry, Burger King Unit On List",
+   "url": "https://www.ndtvprofit.com/india/bandra-juhu-andheri-eateries-face-action-in-fda-crackdown-bandstand-pantry-burger-king-unit-on-list-12531483#publisher=newsstand",
+   "summary": "Tukaram Mundhe vows crackdown will continue",
+   "body": "Tukaram Mundhe vows crackdown will continue",
    "source": "NDTV Profit",
    "feed_type": "news",
-   "queued_at": "2026-12-30T13:11:10.159783+00:00",
+   "queued_at": "2026-12-30T15:35:04.770077+00:00",
    "attempts": 0
   },
   {
-   "title": "She Sold Momos On A Delhi Street By Day, Studied For NEET At Night. Now She's At Lady Hardinge",
-   "url": "https://www.ndtvprofit.com/trending/from-a-momo-cart-to-mbbs-how-beauty-jha-raised-her-neet-score-from-545-to-660-without-coaching-12530642#publisher=newsstand",
-   "summary": "Beauty Jha says she has seen hardship up close, so becoming a doctor is not the end of her dream.",
-   "body": "Beauty Jha says she has seen hardship up close, so becoming a doctor is not the end of her dream.",
+   "title": "Why Global Giants Are Selling Their India Tech Centres To TCS, Wipro And HCLTech",
+   "url": "https://www.ndtvprofit.com/markets/why-global-giants-are-selling-their-india-tech-centres-to-tcs-wipro-and-hcltech-12531488#publisher=newsstand",
+   "summary": "In 2026 alone, six multinational technology centres in India were sold to IT services firms or entered sale talks with them, according to the India Investment Banking Landscape: 2027 Outlook report by Sandeep Gogia, MD and Co-head, Investment Banking at Equirus Capital.",
+   "body": "In 2026 alone, six multinational technology centres in India were sold to IT services firms or entered sale talks with them, according to the India Investment Banking Landscape: 2027 Outlook report by Sandeep Gogia, MD and Co-head, Investment Banking at Equirus Capital.",
    "source": "NDTV Profit",
    "feed_type": "news",
-   "queued_at": "2026-12-30T13:11:10.159786+00:00",
+   "queued_at": "2026-12-30T15:35:04.770079+00:00",
    "attempts": 0
   },
   {
-   "title": "RBI Flags Cyber, AI As Top Risks To Financial Stability As Bank Security Incidents Pile Up",
-   "url": "https://www.ndtvprofit.com/business/rbi-flags-cyber-ai-as-top-risks-to-financial-stability-as-bank-security-incidents-pile-up-12530518#publisher=newsstand",
-   "summary": "RBI warns that rising cyber threats and AI-related vulnerabilities could challenge financial stability.",
-   "body": "RBI warns that rising cyber threats and AI-related vulnerabilities could challenge financial stability.",
-   "source": "NDTV Profit",
-   "feed_type": "news",
-   "queued_at": "2026-12-30T13:11:10.159788+00:00",
-   "attempts": 0
-  },
-  {
-   "title": "Rate Hikes, Crude At $90, AI Cyber Threats: What Could Move Sensex And Nifty In 2027",
-   "url": "https://www.ndtvprofit.com/markets/rate-hikes-crude-at-90-ai-cyber-threats-what-could-move-sensex-and-nifty-in-2027-12530593#publisher=newsstand",
-   "summary": "The Sensex and Nifty ended 2026 below their opening levels.",
-   "body": "The Sensex and Nifty ended 2026 below their opening levels.",
-   "source": "NDTV Profit",
-   "feed_type": "news",
-   "queued_at": "2026-12-30T13:11:10.159791+00:00",
-   "attempts": 0
-  },
-  {
-   "title": "Rahul Ghose stock picks: Will Nifty fall to 24,700? HFCL, Netweb Technologies, Black Box top buys for short-term",
-   "url": "https://www.livemint.com/market/stock-market-news/rahul-ghose-stock-picks-will-nifty-fall-to-24-700-hfcl-netweb-technologies-black-box-top-buys-for-shortterm-11798634532289.html",
-   "summary": "Rahul Ghose has said that Nifty has a crucial support in the range of 24,800 to 24,700 zone. If Nifty slips below this range, selling may intensify. The expert has also recommended 3 stocks to buy tomorrow for short term: HFCL, Netweb Technologies, Black Box.",
-   "body": "Rahul Ghose has said that Nifty has a crucial support in the range of 24,800 to 24,700 zone. If Nifty slips below this range, selling may intensify. The expert has also recommended 3 stocks to buy tomorrow for short term: HFCL, Netweb Technologies, Black Box.",
+   "title": "US Stock markets holiday 31st Dec 2026: Are Nasdaq, S&P 500 and Dow Jones open or closed on New Year's Eve?",
+   "url": "https://www.livemint.com/market/stock-market-news/us-stock-markets-holiday-31st-dec-2026-are-nasdaq-s-p-500-and-dow-jones-open-or-closed-on-new-years-eve-11798640525934.html",
+   "summary": "US markets will observe 10 full-day holidays in 2027, with an early close on November 26. New Year’s Eve, December 31, 2027, will be a regular trading day. In 2026, the S&amp;P 500 gained about 8% and the Nasdaq Composite about 7.3% through December 29.",
+   "body": "US markets will observe 10 full-day holidays in 2027, with an early close on November 26. New Year’s Eve, December 31, 2027, will be a regular trading day. In 2026, the S&amp;P 500 gained about 8% and the Nasdaq Composite about 7.3% through December 29.",
    "source": "Mint Markets",
    "feed_type": "news",
-   "queued_at": "2026-12-30T13:11:10.159794+00:00",
+   "queued_at": "2026-12-30T15:35:04.770082+00:00",
    "attempts": 0
   },
   {
-   "title": "RBL Bank shares to be in focus after Delhi tax authorities drop ₹164 crore GST demand; stock up 30% in 2026",
-   "url": "https://www.livemint.com/market/stock-market-news/rbl-bank-shares-to-be-in-focus-after-delhi-tax-authorities-drop-rs-164-crore-gst-demand-stock-up-30-in-2026-11798634900172.html",
-   "summary": "RBL Bank received relief from a ₹164.13 crore GST demand for FY23 after Delhi’s Assistant Commissioner of State Tax dropped the full amount, including interest and penalties.&nbsp;",
-   "body": "RBL Bank received relief from a ₹164.13 crore GST demand for FY23 after Delhi’s Assistant Commissioner of State Tax dropped the full amount, including interest and penalties.&nbsp;",
+   "title": "Vedanta Aluminium, Vedanta, Tata Steel, SAIL, Jindal Steel: Best metal socks to buy for long term; check targets",
+   "url": "https://www.livemint.com/market/stock-market-news/vedanta-aluminium-vedanta-tata-steel-sail-jindal-steel-best-metal-socks-to-buy-for-long-term-check-targets-11798639797770.html",
+   "summary": "Metal stocks to buy in India: Emkay Global has shared metal stocks list to invest in India. The brokerage has recommended buy rating on Vedanta Aluminium, Vedanta, Tata Steel, SAIL, and Jindal Steel stocks.&nbsp;",
+   "body": "Metal stocks to buy in India: Emkay Global has shared metal stocks list to invest in India. The brokerage has recommended buy rating on Vedanta Aluminium, Vedanta, Tata Steel, SAIL, and Jindal Steel stocks.&nbsp;",
    "source": "Mint Markets",
    "feed_type": "news",
-   "queued_at": "2026-12-30T13:11:10.159797+00:00",
+   "queued_at": "2026-12-30T15:35:04.770099+00:00",
    "attempts": 0
   },
   {
-   "title": "Nifty 50 prediction for tomorrow, 31 December: Can bulls stage a last-minute comeback before 2026 ends? Expert weigh in",
-   "url": "https://www.livemint.com/market/stock-market-news/nifty-50-prediction-for-tomorrow-31-december-can-bulls-stage-a-last-minute-comeback-before-2026-ends-expert-weigh-in-11798632565086.html",
-   "summary": "The Nifty 50 is staring at a make-or-break test in the last trading session of 2026. A breach of 25,000 could drag the index towards 24,600, warn market experts.",
-   "body": "The Nifty 50 is staring at a make-or-break test in the last trading session of 2026. A breach of 25,000 could drag the index towards 24,600, warn market experts.",
+   "title": "Tejas Networks: Tata Group stock to be in focus after signing $77 million international 4G equipment deal",
+   "url": "https://www.livemint.com/market/stock-market-news/tejas-networks-tata-group-stock-to-be-in-focus-after-signing-77-million-international-4g-equipment-deal-11798637443783.html",
+   "summary": "Tejas Networks signed an approximately $77 million agreement to supply 4G base station equipment, software and services to an international customer over three financial years starting FY28. The deal is subject to conditions precedent. Its shares have fallen 37% in six months.",
+   "body": "Tejas Networks signed an approximately $77 million agreement to supply 4G base station equipment, software and services to an international customer over three financial years starting FY28. The deal is subject to conditions precedent. Its shares have fallen 37% in six months.",
    "source": "Mint Markets",
    "feed_type": "news",
-   "queued_at": "2026-12-30T13:11:10.159799+00:00",
+   "queued_at": "2026-12-30T15:35:04.770102+00:00",
    "attempts": 0
   },
   {
-   "title": "Cupid shares plunge 23% to a 3-month low, down 39% from recent peak. What led to the sell-off in multibagger stock?",
-   "url": "https://www.livemint.com/market/stock-market-news/cupid-shares-plunge-23-to-a-3-month-low-down-39-from-recent-peak-what-led-to-the-sell-off-in-multibagger-stock-11798631873441.html",
-   "summary": "Cupid shares fell to ₹292 on December 30, down 39% from their December 10 record high of ₹475. The stock’s slide intensified after its inclusion in the exchanges’ LT-ASM framework and coincided with its entry into NSE’s F&amp;O segment.&nbsp;",
-   "body": "Cupid shares fell to ₹292 on December 30, down 39% from their December 10 record high of ₹475. The stock’s slide intensified after its inclusion in the exchanges’ LT-ASM framework and coincided with its entry into NSE’s F&amp;O segment.&nbsp;",
-   "source": "Mint Markets",
-   "feed_type": "news",
-   "queued_at": "2026-12-30T13:11:10.159802+00:00",
-   "attempts": 0
-  },
-  {
-   "title": "Lodha, Bharat Dynamics shares: Top 2 stocks to buy or sell in near term; check target price, stop loss by Nagaraj Shetti",
-   "url": "https://www.livemint.com/market/stock-market-news/lodha-bharat-dynamics-shares-top-2-stocks-to-buy-or-sell-in-near-term-check-target-price-stop-loss-by-nagaraj-shetti-11798628814712.html",
-   "summary": "Indian markets reversed early gains on Wednesday, with the Nifty 50 falling 0.78% and the Sensex 0.77% amid weakness in financial stocks and broader risk aversion. Technical analysts flagged support near 25,000–24,900 and recommended buying Lodha Developers and selling Bharat Dynamics.",
-   "body": "Indian markets reversed early gains on Wednesday, with the Nifty 50 falling 0.78% and the Sensex 0.77% amid weakness in financial stocks and broader risk aversion. Technical analysts flagged support near 25,000–24,900 and recommended buying Lodha Developers and selling Bharat Dynamics.",
-   "source": "Mint Markets",
-   "feed_type": "news",
-   "queued_at": "2026-12-30T13:11:10.159805+00:00",
-   "attempts": 0
-  },
-  {
-   "title": "Arrow Greentech share price ends 1.4% higher despite market sell-off; 453% return in 5 years | Check technical targets",
-   "url": "https://www.livemint.com/market/stock-market-news/arrow-greentech-share-price-ends-higher-despite-market-sell-off-453-return-in-5-years-check-technical-targets-11798619291670.html",
-   "summary": "Arrow Greentech shares rose 4.05% on Wednesday, bucking a weaker market and trading above their weekly average volume.&nbsp;",
-   "body": "Arrow Greentech shares rose 4.05% on Wednesday, bucking a weaker market and trading above their weekly average volume.&nbsp;",
-   "source": "Mint Markets",
-   "feed_type": "news",
-   "queued_at": "2026-12-30T13:11:10.159807+00:00",
-   "attempts": 0
-  },
-  {
-   "title": "Up 155% in 2026! Multibagger defence stock jumps 5% from today's low despite weak trends on Dalal Street; buy or sell?",
-   "url": "https://www.livemint.com/market/stock-market-news/up-155-in-2026-multibagger-defence-stock-jumps-5-from-todays-low-despite-weak-trends-on-dalal-street-buy-or-sell-11798625655491.html",
-   "summary": "Multibagger defence stock bounced back strongly from today's low of ₹1,030.70 and finished at ₹1,086.10 per share levels despite selling pressure in the Indian stock market",
-   "body": "Multibagger defence stock bounced back strongly from today's low of ₹1,030.70 and finished at ₹1,086.10 per share levels despite selling pressure in the Indian stock market",
-   "source": "Mint Markets",
-   "feed_type": "news",
-   "queued_at": "2026-12-30T13:11:10.159810+00:00",
-   "attempts": 0
-  },
-  {
-   "title": "Improving quality of agri produce will be India’s major focus in 2027, says Shivraj Singh Chouhan",
-   "url": "https://www.thehindubusinessline.com/economy/agri-business/improving-quality-of-agri-produce-will-be-indias-major-focus-in-2027-says-shivraj-singh-chouhan/article71872703.ece",
-   "summary": "Krishi Vigyan Kendras will hold meetings of progressive farmers and live demonstrations of technologies to create awareness on quality",
-   "body": "Krishi Vigyan Kendras will hold meetings of progressive farmers and live demonstrations of technologies to create awareness on quality",
+   "title": "Cupid sinks 23% on F&O debut, drags linked stocks",
+   "url": "https://www.thehindubusinessline.com/markets/stock-markets/cupid-sinks-28-on-fo-debut-drags-linked-stocks/article71872362.ece",
+   "summary": "The fall erased about ₹11,700 crore in market value, leaving Cupid with a market capitalisation of ₹39,270.82 crore",
+   "body": "The fall erased about ₹11,700 crore in market value, leaving Cupid with a market capitalisation of ₹39,270.82 crore",
    "source": "BusinessLine Markets",
    "feed_type": "news",
-   "queued_at": "2026-12-30T13:11:10.159813+00:00",
+   "queued_at": "2026-12-30T15:35:04.770106+00:00",
    "attempts": 0
   },
   {
-   "title": "Chhattisgarh’s tilapia exports to US may get a boost from trade deal",
-   "url": "https://www.thehindubusinessline.com/economy/agri-business/chhattisgarhs-tilapia-exports-to-us-may-get-a-boost-from-trade-deal/article71872239.ece",
-   "summary": "So far, 382 tonnes of tilapia produced by tribal communities in Korba and Kanker districts have been exported to the US",
-   "body": "So far, 382 tonnes of tilapia produced by tribal communities in Korba and Kanker districts have been exported to the US",
+   "title": "27 debt mutual fund schemes with ₹4.18 lakh crore AUM breach risk thresholds: RBI",
+   "url": "https://www.thehindubusinessline.com/markets/27-debt-mutual-fund-schemes-with-418-lakh-crore-aum-breach-risk-thresholds-rbi/article71872718.ece",
+   "summary": "The report also highlights liquidity risks in mid-cap and small-cap equity MF schemes",
+   "body": "The report also highlights liquidity risks in mid-cap and small-cap equity MF schemes",
    "source": "BusinessLine Markets",
    "feed_type": "news",
-   "queued_at": "2026-12-30T13:11:10.159816+00:00",
+   "queued_at": "2026-12-30T15:35:04.770108+00:00",
    "attempts": 0
   },
   {
-   "title": "Domestic LPG cylinder prices remain unchanged, Govt dismisses reports of price hike",
-   "url": "https://www.thehindubusinessline.com/markets/commodities/domestic-lpg-cylinder-prices-remain-unchanged-govt-dismisses-reports-of-price-hike/article71872544.ece",
-   "summary": "In a separate clarification issued alongside the post, the ministry reiterated that there has been no change in domestic LPG cylinder prices",
-   "body": "In a separate clarification issued alongside the post, the ministry reiterated that there has been no change in domestic LPG cylinder prices",
+   "title": "Shares of Sagar Defence, Supreet Chem, Krishna Buildspace end flat on listing day",
+   "url": "https://www.thehindubusinessline.com/markets/shares-of-sagar-defence-supreet-chem-krishna-buildspace-end-flat-on-listing-day/article71873212.ece",
+   "summary": "Sagar Defence, as against the issue price of ₹98, the stock closed at ₹97.11, lower by 0.91 per cent, after making a promising listing with 7 per cent gains at ₹104.90 on the BSE",
+   "body": "Sagar Defence, as against the issue price of ₹98, the stock closed at ₹97.11, lower by 0.91 per cent, after making a promising listing with 7 per cent gains at ₹104.90 on the BSE",
    "source": "BusinessLine Markets",
    "feed_type": "news",
-   "queued_at": "2026-12-30T13:11:10.159819+00:00",
-   "attempts": 0
-  },
-  {
-   "title": "MTF book growth slows to 13-month low of 33.3% in November",
-   "url": "https://www.thehindubusinessline.com/markets/mtf-book-growth-slows-to-13-month-low-of-333-in-november/article71872384.ece",
-   "summary": "Leveraged positions remain below September’s record high despite an 11.6 per cent rebound in cash market turnover",
-   "body": "Leveraged positions remain below September’s record high despite an 11.6 per cent rebound in cash market turnover",
-   "source": "BusinessLine Markets",
-   "feed_type": "news",
-   "queued_at": "2026-12-30T13:11:10.159822+00:00",
-   "attempts": 0
-  },
-  {
-   "title": "Sensex falls 636 points, Nifty slips below 25,100 as late selling wipes out early gains",
-   "url": "https://www.thehindubusinessline.com/markets/sensex-falls-636-points-nifty-slips-below-25100-as-late-selling-wipes-out-early-gains/article71872509.ece",
-   "summary": "BSE Sensex ended at 81,546.42, down 635.56 points, or 0.77%, after touching a high of 82,940.27; NSE Nifty 50 fell 196.20 points, or 0.78%, to 25,078.65",
-   "body": "BSE Sensex ended at 81,546.42, down 635.56 points, or 0.77%, after touching a high of 82,940.27; NSE Nifty 50 fell 196.20 points, or 0.78%, to 25,078.65",
-   "source": "BusinessLine Markets",
-   "feed_type": "news",
-   "queued_at": "2026-12-30T13:11:10.159824+00:00",
-   "attempts": 0
-  },
-  {
-   "title": "Sensex today | Stock Market Highlights: Sensex ends 635 pts down at 81,546, Nifty closes at 25,078; BSE, Shriram Finance lose most",
-   "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-highlights-30th-december-2026/article71869139.ece",
-   "summary": "Sensex, Nifty, Share Prices Highlights: The Sensex closed at 81,546 on Tuesday, down 635 points or 0.77%, while the Nifty 50 ended at 25,078, down 196 points or 0.78%.",
-   "body": "Sensex, Nifty, Share Prices Highlights: The Sensex closed at 81,546 on Tuesday, down 635 points or 0.77%, while the Nifty 50 ended at 25,078, down 196 points or 0.78%.",
-   "source": "BusinessLine Markets",
-   "feed_type": "news",
-   "queued_at": "2026-12-30T13:11:10.159827+00:00",
+   "queued_at": "2026-12-30T15:35:04.770111+00:00",
    "attempts": 0
   }
  ],
- "policy": [
-  {
-   "title": "नई परमाणु ऊर्जा परियोजनाएँ",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357198",
-   "summary": "",
-   "body": "",
-   "source": "PIB Ministry of Finance",
-   "feed_type": "policy",
-   "queued_at": "2026-12-30T13:11:10.159831+00:00",
-   "attempts": 0
-  },
-  {
-   "title": "पीएम-एसटीआईएसी प्राथमिकता परियोजनाएं",
-   "url": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=2357214",
-   "summary": "",
-   "body": "",
-   "source": "PIB Ministry of Finance",
-   "feed_type": "policy",
-   "queued_at": "2026-12-30T13:11:10.159834+00:00",
-   "attempts": 0
-  }
- ],
+ "policy": [],
  "desk": [],
  "recent_titles": [
-  {
-   "title": "Your equity and mutual fund investments face potential tax reviews in Budget 2027",
-   "at": "2026-12-27T14:49:40.899450+00:00",
-   "headline": true
-  },
-  {
-   "title": "Your bank reinforces systems as cyber attacks rise across Asia",
-   "at": "2026-12-27T14:49:40.899688+00:00",
-   "headline": true
-  },
-  {
-   "title": "India records over ten lakh cyber incidents as threats spread",
-   "at": "2026-12-27T14:49:40.899921+00:00",
-   "headline": true
-  },
-  {
-   "title": "Reports suggest a potential change in ownership for Yes Bank",
-   "at": "2026-12-27T14:49:40.900148+00:00",
-   "headline": true
-  },
-  {
-   "title": "Saraswat Bank faces temporary digital banking service outage",
-   "at": "2026-12-27T14:49:40.900392+00:00",
-   "headline": true
-  },
-  {
-   "title": "UGC NET December 2026 answer key challenge window is open",
-   "at": "2026-12-27T14:49:40.900634+00:00",
-   "headline": true
-  },
-  {
-   "title": "Government changes wheat sale rules to help control food prices",
-   "at": "2026-12-27T14:49:40.900888+00:00",
-   "headline": true
-  },
-  {
-   "title": "Gold or silver in 2027? Retail investors pick gold, but Wall Street sees silver prices gaining more next year",
-   "at": "2026-12-27T14:49:40.900964+00:00"
-  },
-  {
-   "title": "Singapore couple quit jobs in 30s after buying US house for ₹42 lakh, now own 28 properties worth ₹392 crore, here's how",
-   "at": "2026-12-27T14:49:40.900967+00:00"
-  },
-  {
-   "title": "Vaibhav Sooryavanshi Tears Into 'Jofra Archer Lookalike' Chamindu Wickramasinghe In 33-Run Over | Watch",
-   "at": "2026-12-27T14:49:40.900968+00:00"
-  },
-  {
-   "title": "North Korea Tourism Push? Kim Jong Un Cheers As Daughter Skis At Opening Of New Resort",
-   "at": "2026-12-27T14:49:40.900970+00:00"
-  },
-  {
-   "title": "'My Kids Were Scared': Virat Kohli Slams Rogue Fans For Mobbing Car During Family Trip",
-   "at": "2026-12-27T14:49:40.900972+00:00"
-  },
-  {
-   "title": "Gold At Rs 1.53 Lakh? Why The Yellow Metal Remains Top Hedge Bet For Your Portfolio In 2027",
-   "at": "2026-12-27T14:49:40.900973+00:00"
-  },
-  {
-   "title": "He Only Stepped Out To Charge His Phone: How A J&K Hotel Power Cut Turned Fatal",
-   "at": "2026-12-27T14:49:40.900975+00:00"
-  },
-  {
-   "title": "Dada Box Office Collection Day 4: Nandamuri Balakrishna Starrer Continues Its Weekend Run",
-   "at": "2026-12-27T14:49:40.900977+00:00"
-  },
-  {
-   "title": "Irandu Vaanam Box Office Collection Day 3: Tamil Film Gains Pace With Weekend Boost, Check Earnings",
-   "at": "2026-12-27T14:49:40.900978+00:00"
-  },
-  {
-   "title": "'Dream Even Bigger, Suhana': Shah Rukh Khan's Proud Dad Moment As He Shares King Training BTS",
-   "at": "2026-12-27T14:49:40.900979+00:00"
-  },
-  {
-   "title": "Reality Box Office Collection Day 3: Kiran Abbavaram Starrer Shows Steady Performance, Check Earnings",
-   "at": "2026-12-27T14:49:40.900981+00:00"
-  },
-  {
-   "title": "Salman Khan Turns 61: Bollywood Star Reveals Workouts Keep Him Fit With 'Zero Strict Diets'",
-   "at": "2026-12-27T14:49:40.900982+00:00"
-  },
-  {
-   "title": "Mohammed Shami Appointed RLD National General Secretary Ahead Of 2027 UP Election",
-   "at": "2026-12-27T14:49:40.900984+00:00"
-  },
-  {
-   "title": "Al Nassr vs Al Wasl Live Streaming: When And Where To Watch Cristiano Ronaldo's AFC Champions League Match?",
-   "at": "2026-12-27T14:49:40.900985+00:00"
-  },
-  {
-   "title": "Athimanoharam Box Office Collection Day 4: Mohanlal Starrer Refuses To Slow Down, Keeps The Buzz Alive",
-   "at": "2026-12-27T14:49:40.900988+00:00"
-  },
-  {
-   "title": "Thagappan Box Office Collection Day 3: Jiiva's Film Mints Rs 1.32 Crore, Total Collection Stands At Rs 3.67 Crore",
-   "at": "2026-12-27T14:49:40.900989+00:00"
-  },
-  {
-   "title": "King Box Office Collection Day 4: Shah Rukh Khan Starrer Stays Strong, Crosses Rs 145 Crore Net",
-   "at": "2026-12-27T14:49:40.900991+00:00"
-  },
-  {
-   "title": "YES Bank stock in focus on Monday over fundraising plan: Board to meet soon to explore preferential allotment for funds",
-   "at": "2026-12-27T14:49:40.900992+00:00"
-  },
-  {
-   "title": "Wall St Week Ahead-Investors eye Fed minutes to close out volatile US stocks year",
-   "at": "2026-12-27T14:49:40.900994+00:00"
-  },
-  {
-   "title": "IndusInd Bank shares jump 17% in 2026, set to end 2-year slump; what's driving recovery and how much upside ahead?",
-   "at": "2026-12-27T14:49:40.900995+00:00"
-  },
-  {
-   "title": "US stock markets this week: Wall Street ends 2nd straight week in green - Will Santa rally extend another week?",
-   "at": "2026-12-27T14:49:40.900997+00:00"
-  },
-  {
-   "title": "PSU dividend stocks: ONGC, PFC, Coal India, NMDC — high yield or rising payouts, what matters more?",
-   "at": "2026-12-27T14:49:40.900998+00:00"
-  },
-  {
-   "title": "Anthropic spooked Indian IT's investors. Now it and OpenAI are part of the fix as AI eats into core business",
-   "at": "2026-12-27T14:49:40.901000+00:00"
-  },
-  {
-   "title": "Eternal stock in focus on Monday after hitting ₹500 cr order milestone across Blinkit, Zomato, District on Christmas",
-   "at": "2026-12-27T14:49:40.901001+00:00"
-  },
-  {
-   "title": "SME migrations to mainboard remain subdued in 2026",
-   "at": "2026-12-27T14:49:40.901003+00:00"
-  },
-  {
-   "title": "Budget 2027 expectations: Will stock market investors get relief from STT and LTCG tax on equity investments?",
-   "at": "2026-12-27T14:49:40.901004+00:00"
-  },
-  {
-   "title": "Asia Nations Face New Cyber Attacks As Hackers Expand Targets",
-   "at": "2026-12-27T14:49:40.901006+00:00"
-  },
-  {
-   "title": "10.75 Lakh Cyber Incidents In Six Months: How AI-Fuelled Cyberattacks Rattled India In 226",
-   "at": "2026-12-27T14:49:40.901007+00:00"
-  },
-  {
-   "title": "Japan's Sumitomo Mitsui Plans To Acquire Yes Bank For $8.1 Billion: Report",
-   "at": "2026-12-27T14:49:40.901009+00:00"
-  },
-  {
-   "title": "Saraswat Bank Hit With Cyber Scare: Mumbai-Based Lender Temporarily Halts Mobile, Internet Banking Services",
-   "at": "2026-12-27T14:49:40.901010+00:00"
-  },
-  {
-   "title": "UGC NET December 2026 Provisional Answer Key Released; Challenge Window Open Till Dec 29",
-   "at": "2026-12-27T14:49:40.901012+00:00"
-  },
-  {
-   "title": "Govt trims wheat auction quota for processors amid tepid demand, opens sales to traders via rakes",
-   "at": "2026-12-27T14:49:40.901013+00:00"
-  },
   {
    "title": "Your bank may stop sending SMS alerts for small UPI payments",
    "at": "2026-12-27T16:39:41.792417+00:00",
@@ -5422,10 +5008,290 @@
   {
    "title": "Patanjali Foods shares: What's behind mega 27% stock crash? At 52-week low ahead of board meeting for buyback",
    "at": "2026-12-30T13:12:19.975635+00:00"
+  },
+  {
+   "title": "Check these three Aadhaar update deadlines to avoid extra charges",
+   "at": "2026-12-30T15:38:22.121792+00:00",
+   "headline": true
+  },
+  {
+   "title": "Government to distribute job letters and incentives on January 2",
+   "at": "2026-12-30T15:38:22.122594+00:00",
+   "headline": true
+  },
+  {
+   "title": "Uttarakhand women: First instalment of Baini-Bhuli Yojana released",
+   "at": "2026-12-30T15:38:22.123762+00:00",
+   "headline": true
+  },
+  {
+   "title": "Tax deadline extended: New date for foreign asset disclosure is January 31",
+   "at": "2026-12-30T15:38:22.124282+00:00",
+   "headline": true
+  },
+  {
+   "title": "RBI warns: Using gold loans for daily expenses carries risks",
+   "at": "2026-12-30T15:38:22.124807+00:00",
+   "headline": true
+  },
+  {
+   "title": "Why you should think twice before surrendering your insurance policy",
+   "at": "2026-12-30T15:38:22.125360+00:00",
+   "headline": true
+  },
+  {
+   "title": "Complaints against general insurance companies have risen sharply",
+   "at": "2026-12-30T15:38:22.125855+00:00",
+   "headline": true
+  },
+  {
+   "title": "JEE Main 2027 exam city details are now available",
+   "at": "2026-12-30T15:38:22.126366+00:00",
+   "headline": true
+  },
+  {
+   "title": "India opens path to Tata listing vote by easing curbs on trusts",
+   "at": "2026-12-30T15:38:22.126485+00:00"
+  },
+  {
+   "title": "Gold could rally 20% or tumble 15% in 2027: World Gold Council",
+   "at": "2026-12-30T15:38:22.126487+00:00"
+  },
+  {
+   "title": "Silver outlook for 2027: Why do analysts expect volatility?",
+   "at": "2026-12-30T15:38:22.126489+00:00"
+  },
+  {
+   "title": "MTF book flat as cash trade rebounds",
+   "at": "2026-12-30T15:38:22.126490+00:00"
+  },
+  {
+   "title": "Cupid wipes out $1.4 billion on derivatives debut",
+   "at": "2026-12-30T15:38:22.126492+00:00"
+  },
+  {
+   "title": "India's 10-year bond posts best day in a week as oil retreats",
+   "at": "2026-12-30T15:38:22.126494+00:00"
+  },
+  {
+   "title": "94% of active large-cap funds beat the benchmark in 2026: Should you choose them over index funds in 2027? Expert views",
+   "at": "2026-12-30T15:38:22.126495+00:00"
+  },
+  {
+   "title": "Planning to buy a house in 2027? Check these 5 home loan factors, including down payment, EMI and interest rates",
+   "at": "2026-12-30T15:38:22.126497+00:00"
+  },
+  {
+   "title": "Bad loans in Indian banking system to stay stable in March 2028: RBI",
+   "at": "2026-12-30T15:38:22.126498+00:00"
+  },
+  {
+   "title": "Japan’s SMBC to up stake in YES BANK from 24.90% to 62%",
+   "at": "2026-12-30T15:38:22.126499+00:00"
+  },
+  {
+   "title": "Can you secure your tomorrow without compromising today?",
+   "at": "2026-12-30T15:38:22.126500+00:00"
+  },
+  {
+   "title": "Can India Still Reach WTC Final? Qualification Scenario After Australia-New Zealand 3rd Test Draw",
+   "at": "2026-12-30T15:38:22.126502+00:00"
+  },
+  {
+   "title": "India Opened Space To Foreign Investors. Here's How Many Got Through, And How Long It Took",
+   "at": "2026-12-30T15:38:22.126503+00:00"
+  },
+  {
+   "title": "Prabhas' Spirit Pre-Teaser Gets CBFC Clearance, 3-Minute Promo Sparks Excitement",
+   "at": "2026-12-30T15:38:22.126504+00:00"
+  },
+  {
+   "title": "Neville Tata's Appointment As SDTT Trustee Comes Under Charity Commissioner's Scrutiny",
+   "at": "2026-12-30T15:38:22.126506+00:00"
+  },
+  {
+   "title": "Who Is Tommy Simsek? Meet The Former CSK Physio Taking Charge Of Team India",
+   "at": "2026-12-30T15:38:22.126507+00:00"
+  },
+  {
+   "title": "Budget 2027: After 8th Pay Commission, Can Government Peon Earn More Than IT Fresher?",
+   "at": "2026-12-30T15:38:22.126508+00:00"
+  },
+  {
+   "title": "India Is World's 6th-Largest Economy With GDP Of $4.37 Trillion, Says NCERT's Class 10 Textbook",
+   "at": "2026-12-30T15:38:22.126509+00:00"
+  },
+  {
+   "title": "Borrowing To Spend? Indians' Household Debt Hits 45.9% Of GDP, Most Not For Homes: RBI",
+   "at": "2026-12-30T15:38:22.126511+00:00"
+  },
+  {
+   "title": "AI Boom, Tighter Money, Cyberattacks: The 3 Risks RBI Is Watching Most Closely",
+   "at": "2026-12-30T15:38:22.126512+00:00"
+  },
+  {
+   "title": "Budget 2027: Rich Pay Up To 39% Tax; Is Surcharge Due For Cut?",
+   "at": "2026-12-30T15:38:22.126514+00:00"
+  },
+  {
+   "title": "Dhurandhar Director Aditya Dhar's B62 Studios Leases Bandra Offices For Rs 23.8 Lakh A Month",
+   "at": "2026-12-30T15:38:22.126515+00:00"
+  },
+  {
+   "title": "Live Organs, Vaccines, Medicines: Air India's New Cargo Service To Fly Healthcare Across India",
+   "at": "2026-12-30T15:38:22.126516+00:00"
+  },
+  {
+   "title": "UP Food Safety Raid At Aligarh Dairy: 2,500 Litres Of Milk, 1 Quintal Paneer Destroyed",
+   "at": "2026-12-30T15:38:22.126518+00:00"
+  },
+  {
+   "title": "Reality Box Office Collection Day 5: Kiran Abbavaram Film Crosses Over Rs 30-Crore Gross",
+   "at": "2026-12-30T15:38:22.126519+00:00"
+  },
+  {
+   "title": "She Sold Momos On A Delhi Street By Day, Studied For NEET At Night. Now She's At Lady Hardinge",
+   "at": "2026-12-30T15:38:22.126520+00:00"
+  },
+  {
+   "title": "Rate Hikes, Crude At $90, AI Cyber Threats: What Could Move Sensex And Nifty In 2027",
+   "at": "2026-12-30T15:38:22.126522+00:00"
+  },
+  {
+   "title": "Rahul Ghose stock picks: Will Nifty fall to 24,700? HFCL, Netweb Technologies, Black Box top buys for short-term",
+   "at": "2026-12-30T15:38:22.126523+00:00"
+  },
+  {
+   "title": "RBL Bank shares to be in focus after Delhi tax authorities drop ₹164 crore GST demand; stock up 30% in 2026",
+   "at": "2026-12-30T15:38:22.126525+00:00"
+  },
+  {
+   "title": "Nifty 50 prediction for tomorrow, 31 December: Can bulls stage a last-minute comeback before 2026 ends? Expert weigh in",
+   "at": "2026-12-30T15:38:22.126526+00:00"
+  },
+  {
+   "title": "Cupid shares plunge 23% to a 3-month low, down 39% from recent peak. What led to the sell-off in multibagger stock?",
+   "at": "2026-12-30T15:38:22.126527+00:00"
+  },
+  {
+   "title": "Lodha, Bharat Dynamics shares: Top 2 stocks to buy or sell in near term; check target price, stop loss by Nagaraj Shetti",
+   "at": "2026-12-30T15:38:22.126528+00:00"
+  },
+  {
+   "title": "Arrow Greentech share price ends 1.4% higher despite market sell-off; 453% return in 5 years | Check technical targets",
+   "at": "2026-12-30T15:38:22.126529+00:00"
+  },
+  {
+   "title": "Up 155% in 2026! Multibagger defence stock jumps 5% from today's low despite weak trends on Dalal Street; buy or sell?",
+   "at": "2026-12-30T15:38:22.126530+00:00"
+  },
+  {
+   "title": "Improving quality of agri produce will be India’s major focus in 2027, says Shivraj Singh Chouhan",
+   "at": "2026-12-30T15:38:22.126532+00:00"
+  },
+  {
+   "title": "Chhattisgarh’s tilapia exports to US may get a boost from trade deal",
+   "at": "2026-12-30T15:38:22.126533+00:00"
+  },
+  {
+   "title": "MTF book growth slows to 13-month low of 33.3% in November",
+   "at": "2026-12-30T15:38:22.126534+00:00"
+  },
+  {
+   "title": "Sensex falls 636 points, Nifty slips below 25,100 as late selling wipes out early gains",
+   "at": "2026-12-30T15:38:22.126535+00:00"
+  },
+  {
+   "title": "Sensex today | Stock Market Highlights: Sensex ends 635 pts down at 81,546, Nifty closes at 25,078; BSE, Shriram Finance lose most",
+   "at": "2026-12-30T15:38:22.126536+00:00"
+  },
+  {
+   "title": "US Stock Market live: S&P 500, Nasdaq rise at open as AI stocks rebound ahead of Fed minutes",
+   "at": "2026-12-30T15:38:22.126537+00:00"
+  },
+  {
+   "title": "Matrimony firm fails to provide promised matches for client’s son, consumer commission orders ₹65,000 payout - Case",
+   "at": "2026-12-30T15:38:22.126539+00:00"
+  },
+  {
+   "title": "PPF vs NSC vs SCSS interest rates in 2027: Could PPF investors get higher returns from January? Here's what to know",
+   "at": "2026-12-30T15:38:22.126540+00:00"
+  },
+  {
+   "title": "Risk premium framework: Deposit insurance premium received by DICGC down 38.8% to ₹8,807 cr in H1FY27",
+   "at": "2026-12-30T15:38:22.126541+00:00"
+  },
+  {
+   "title": "Consumption-related loans warrant attention: FSR",
+   "at": "2026-12-30T15:38:22.126542+00:00"
+  },
+  {
+   "title": "Rupee hits longest losing streak in 25 years",
+   "at": "2026-12-30T15:38:22.126543+00:00"
+  },
+  {
+   "title": "Adani Ports hits the high notes as ITC, TCS drag in Nifty 50’s 2026 scorecard",
+   "at": "2026-12-30T15:38:22.126544+00:00"
+  },
+  {
+   "title": "Snap Agrees To Pay As Much As $500 Million To Settle With States",
+   "at": "2026-12-30T15:38:22.126545+00:00"
+  },
+  {
+   "title": "Still paying for Aadhaar Updates? One free update window shuts tomorrow, 31 Dec: Are you missing these 3 key deadlines?",
+   "at": "2026-12-30T15:38:22.126546+00:00"
+  },
+  {
+   "title": "Indian Railways' New Timetable From Jan 1: Vande Bharat Sleeper Among 31 New Train Pairs; Full List",
+   "at": "2026-12-30T15:38:22.126547+00:00"
+  },
+  {
+   "title": "Bigger Loans, Same Gold: RBI Spots Cracks In NBFC Gold Loan Books As Prices Correct",
+   "at": "2026-12-30T15:38:22.126548+00:00"
+  },
+  {
+   "title": "PM Modi To Give 71,000+ Job Letters, Rs 3,900 Crore Incentives At 21st Rozgar Mela On Jan 2",
+   "at": "2026-12-30T15:38:22.126550+00:00"
+  },
+  {
+   "title": "RBI Flags Cyber, AI As Top Risks To Financial Stability As Bank Security Incidents Pile Up",
+   "at": "2026-12-30T15:38:22.126551+00:00"
+  },
+  {
+   "title": "Domestic LPG cylinder prices remain unchanged, Govt dismisses reports of price hike",
+   "at": "2026-12-30T15:38:22.126552+00:00"
+  },
+  {
+   "title": "Baini Bhuli Yojana Uttarakhand 1st instalment: ₹10,000 disbursed; How to check status online for money transfer",
+   "at": "2026-12-30T15:38:22.126554+00:00"
+  },
+  {
+   "title": "Income tax alert! Govt decides to extend last date for filing declarations under FAST-DS 2026 - check new deadline",
+   "at": "2026-12-30T15:38:22.126555+00:00"
+  },
+  {
+   "title": "Nearly 45% of gold loans used for consumption, RBI warns of risks",
+   "at": "2026-12-30T15:38:22.126556+00:00"
+  },
+  {
+   "title": "Banks, NBFCs deploy AI the least on cyber security: RBI",
+   "at": "2026-12-30T15:38:22.126557+00:00"
+  },
+  {
+   "title": "Rising costs, early policy surrenders weigh on insurers: FSR",
+   "at": "2026-12-30T15:38:22.126558+00:00"
+  },
+  {
+   "title": "Grievances against general insurers surge 2.7 fold in four years: RBI",
+   "at": "2026-12-30T15:38:22.126560+00:00"
+  },
+  {
+   "title": "JEE Main 2027 Session 1 City Intimation Slip Released, Exams Begin On January 20",
+   "at": "2026-12-30T15:38:22.126561+00:00"
   }
  ],
  "edition": {
   "day": "2026-12-30",
-  "read": 338
+  "read": 378
  }
 }

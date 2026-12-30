@@ -1,15 +1,6 @@
 {
   "runs": [
     {
-      "run_id": "2026-11-10T04:38:36.661063+05:30",
-      "status": "skipped",
-      "posts_published": 0,
-      "policy_published": 0,
-      "items_seen": 0,
-      "items_skipped": 0,
-      "more_reads": 0
-    },
-    {
       "run_id": "2026-11-10T05:21:23.625894+05:30",
       "status": "skipped",
       "posts_published": 0,
@@ -34211,6 +34202,214 @@
         }
       ],
       "desk_notes": 17
+    },
+    {
+      "run_id": "2026-12-30T21:09:30.054469+05:30",
+      "status": "ok",
+      "posts_published": 8,
+      "policy_published": 2,
+      "items_seen": 60,
+      "items_evaluated": 8,
+      "items_skipped": 32,
+      "views_filtered": 15,
+      "learn_links_matched": 0,
+      "policy_seen": 11,
+      "policy_evaluated": 11,
+      "policy_skipped": 9,
+      "repeats_dropped": 6,
+      "items_detail": [
+        {
+          "title": "Check these three Aadhaar update deadlines to avoid extra charges",
+          "score": 10,
+          "gate": "Impact post + Premium + Blog",
+          "content_type": "news",
+          "persona": "salaried_taxpayer",
+          "category": "regulatory",
+          "actionability": 2,
+          "behavioral_risk": "medium"
+        },
+        {
+          "title": "Government to distribute job letters and incentives on January 2",
+          "score": 9,
+          "gate": "Impact post + Premium + Blog",
+          "content_type": "news",
+          "persona": "salaried_taxpayer",
+          "category": null,
+          "actionability": 1,
+          "behavioral_risk": "medium"
+        },
+        {
+          "title": "Uttarakhand women: First instalment of Baini-Bhuli Yojana released",
+          "score": 8,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "new_investor",
+          "category": null,
+          "actionability": 1,
+          "behavioral_risk": "medium"
+        },
+        {
+          "title": "Tax deadline extended: New date for foreign asset disclosure is January 31",
+          "score": 10,
+          "gate": "Impact post + Premium + Blog",
+          "content_type": "news",
+          "persona": "salaried_taxpayer",
+          "category": "taxation",
+          "actionability": 2,
+          "behavioral_risk": "medium"
+        },
+        {
+          "title": "RBI warns: Using gold loans for daily expenses carries risks",
+          "score": 6,
+          "gate": "Impact post",
+          "content_type": "news",
+          "persona": "retail_borrower",
+          "category": null,
+          "actionability": 1,
+          "behavioral_risk": "medium"
+        },
+        {
+          "title": "Why you should think twice before surrendering your insurance policy",
+          "score": 6,
+          "gate": "Impact post",
+          "content_type": "news",
+          "persona": "mutual_fund_investor",
+          "category": "performance",
+          "actionability": 1,
+          "behavioral_risk": "medium"
+        },
+        {
+          "title": "Complaints against general insurance companies have risen sharply",
+          "score": 7,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "retail_borrower",
+          "category": "regulatory",
+          "actionability": 1,
+          "behavioral_risk": "medium"
+        },
+        {
+          "title": "JEE Main 2027 exam city details are now available",
+          "score": 9,
+          "gate": "Impact post + Premium + Blog",
+          "content_type": "news",
+          "persona": "salaried_taxpayer",
+          "category": "regulatory",
+          "actionability": 2,
+          "behavioral_risk": "medium"
+        }
+      ],
+      "policy_detail": [
+        {
+          "title": "",
+          "score": 2,
+          "effect": "",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "",
+          "score": 2,
+          "effect": "",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "",
+          "score": 5,
+          "effect": "",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "",
+          "score": 4,
+          "effect": "",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "",
+          "score": 5,
+          "effect": "",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "",
+          "score": 3,
+          "effect": "",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "",
+          "score": 2,
+          "effect": "",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "\u0926\u093f\u0932\u094d\u0932\u0940-\u090f\u0928\u0938\u0940\u0906\u0930 \u092e\u0947\u0902 \u092a\u0941\u0930\u093e\u0928\u0947 \u0935\u093e\u0939\u0928 \u0938\u094d\u0915\u094d\u0930\u0948\u092a \u0915\u0930\u0928\u0947 \u092a\u0930 \u0915\u0930 \u0914\u0930 \u0936\u0941\u0932\u094d\u0915 \u092e\u0947\u0902 \u091b\u0942\u091f",
+          "score": 8,
+          "effect": "saves",
+          "gate": "Policy Desk",
+          "ministry": "\u0938\u0921\u093c\u0915 \u092a\u0930\u093f\u0935\u0939\u0928 \u090f\u0935\u0902 \u0930\u093e\u091c\u092e\u093e\u0930\u094d\u0917 \u092e\u0902\u0924\u094d\u0930\u093e\u0932\u092f",
+          "horizon": "Immediate",
+          "material": true
+        },
+        {
+          "title": "\u092c\u0926\u0930\u092a\u0941\u0930 \u091f\u094b\u0932 \u092a\u094d\u0932\u093e\u091c\u093e \u092a\u0930 \u092e\u0932\u094d\u091f\u0940-\u0932\u0947\u0928 \u092b\u094d\u0930\u0940 \u092b\u094d\u0932\u094b \u091f\u094b\u0932\u093f\u0902\u0917 \u0936\u0941\u0930\u0942, \u092b\u093e\u0938\u094d\u091f\u0948\u0917 \u091c\u0930\u0942\u0930\u0940",
+          "score": 7,
+          "effect": "must_do",
+          "gate": "Policy Desk",
+          "ministry": "\u092d\u093e\u0930\u0924\u0940\u092f \u0930\u093e\u0937\u094d\u091f\u094d\u0930\u0940\u092f \u0930\u093e\u091c\u092e\u093e\u0930\u094d\u0917 \u092a\u094d\u0930\u093e\u0927\u093f\u0915\u0930\u0923",
+          "horizon": "Immediate",
+          "material": false
+        },
+        {
+          "title": "",
+          "score": 2,
+          "effect": "",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "",
+          "score": 2,
+          "effect": "",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        }
+      ],
+      "queued_news": 24,
+      "queued_policy": 0,
+      "ai": {
+        "call gemini-3.5-flash-lite": 7,
+        "503 gemini-3.5-flash-lite": 4,
+        "call gemini-3.1-flash-lite": 14,
+        "timeout gemini-3.1-flash-lite": 1,
+        "503 gemini-3.1-flash-lite": 4
+      },
+      "desk_notes": 9
     }
   ]
 }
