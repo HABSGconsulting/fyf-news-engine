@@ -1,23 +1,6 @@
 {
   "runs": [
     {
-      "run_id": "2026-11-11T06:59:44.093218+05:30",
-      "status": "ok",
-      "posts_published": 0,
-      "policy_published": 0,
-      "items_seen": 6,
-      "items_evaluated": 0,
-      "items_skipped": 1,
-      "views_filtered": 1,
-      "more_reads": 4,
-      "learn_links_matched": 0,
-      "policy_seen": 0,
-      "policy_evaluated": 0,
-      "policy_skipped": 0,
-      "items_detail": [],
-      "policy_detail": []
-    },
-    {
       "run_id": "2026-11-11T08:32:36.201255+05:30",
       "status": "ok",
       "posts_published": 0,
@@ -35661,6 +35644,143 @@
         "bad_reply gemini-3.5-flash-lite": 1
       },
       "desk_notes": 8
+    },
+    {
+      "run_id": "2027-01-01T00:33:44.884623+05:30",
+      "status": "ok",
+      "posts_published": 2,
+      "policy_published": 10,
+      "items_seen": 13,
+      "items_evaluated": 2,
+      "items_skipped": 10,
+      "views_filtered": 1,
+      "learn_links_matched": 0,
+      "policy_seen": 10,
+      "policy_evaluated": 10,
+      "policy_skipped": 0,
+      "repeats_dropped": 0,
+      "items_detail": [
+        {
+          "title": "Your pension account servicing changes as Paytm's registration is cancelled",
+          "score": 8,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "new_investor",
+          "category": "regulatory",
+          "actionability": 2,
+          "behavioral_risk": "medium"
+        },
+        {
+          "title": "You might claim a tax rebate on equity short-term gains for Assessment Year 2024-25",
+          "score": 9,
+          "gate": "Impact post + Premium + Blog",
+          "content_type": "news",
+          "persona": "salaried_taxpayer",
+          "category": "taxation",
+          "actionability": 1,
+          "behavioral_risk": "medium"
+        }
+      ],
+      "policy_detail": [
+        {
+          "title": "Digital portal launched for past foreign investment filings",
+          "score": 6,
+          "effect": "institution",
+          "gate": "Policy Desk",
+          "ministry": "Reserve Bank of India",
+          "horizon": "Immediate",
+          "material": false
+        },
+        {
+          "title": "New digital and fraud risk rules for rural co-operative banks",
+          "score": 6,
+          "effect": "institution",
+          "gate": "Policy Desk",
+          "ministry": "Reserve Bank of India",
+          "horizon": "Immediate",
+          "material": false
+        },
+        {
+          "title": "Updated digital banking and outsourcing rules for urban co-operative banks",
+          "score": 6,
+          "effect": "institution",
+          "gate": "Policy Desk",
+          "ministry": "Reserve Bank of India",
+          "horizon": "Immediate",
+          "material": false
+        },
+        {
+          "title": "Digital channel and cybersecurity rules updated for regional rural banks",
+          "score": 6,
+          "effect": "institution",
+          "gate": "Policy Desk",
+          "ministry": "Reserve Bank of India",
+          "horizon": "Immediate",
+          "material": false
+        },
+        {
+          "title": "Digital banking and IT outsourcing rules updated for local area banks",
+          "score": 6,
+          "effect": "institution",
+          "gate": "Policy Desk",
+          "ministry": "Reserve Bank of India",
+          "horizon": "Immediate",
+          "material": false
+        },
+        {
+          "title": "Digital channel and outsourcing rules updated for payments banks",
+          "score": 6,
+          "effect": "institution",
+          "gate": "Policy Desk",
+          "ministry": "Reserve Bank of India",
+          "horizon": "Immediate",
+          "material": false
+        },
+        {
+          "title": "Small finance banks must follow updated tech and fraud risk rules",
+          "score": 7,
+          "effect": "institution",
+          "gate": "Policy Desk",
+          "ministry": "Reserve Bank of India",
+          "horizon": "Immediate",
+          "material": false
+        },
+        {
+          "title": "Commercial banks must follow updated tech and fraud risk rules",
+          "score": 7,
+          "effect": "institution",
+          "gate": "Policy Desk",
+          "ministry": "Reserve Bank of India",
+          "horizon": "Immediate",
+          "material": false
+        },
+        {
+          "title": "RBI issues consolidated guidelines for government-sponsored credit schemes",
+          "score": 7,
+          "effect": "institution",
+          "gate": "Policy Desk",
+          "ministry": "Reserve Bank of India",
+          "horizon": "Immediate",
+          "material": false
+        },
+        {
+          "title": "RBI amends commercial banks undertaking financial services directions for IIBX",
+          "score": 6,
+          "effect": "institution",
+          "gate": "Policy Desk",
+          "ministry": "Reserve Bank of India",
+          "horizon": "Immediate",
+          "material": false
+        }
+      ],
+      "queued_news": 0,
+      "queued_policy": 0,
+      "ai": {
+        "call gemini-3.5-flash-lite": 6,
+        "503 gemini-3.5-flash-lite": 1,
+        "call gemini-3.1-flash-lite": 2
+      },
+      "desk_notes": 12
     }
   ]
 }
