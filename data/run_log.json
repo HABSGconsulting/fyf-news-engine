@@ -1,15 +1,6 @@
 {
   "runs": [
     {
-      "run_id": "2026-11-11T02:55:38.785683+05:30",
-      "status": "skipped",
-      "posts_published": 0,
-      "policy_published": 0,
-      "items_seen": 0,
-      "items_skipped": 0,
-      "more_reads": 0
-    },
-    {
       "run_id": "2026-11-11T06:59:44.093218+05:30",
       "status": "ok",
       "posts_published": 0,
@@ -35571,6 +35562,103 @@
         "503 gemini-3.5-flash-lite": 1,
         "call gemini-3.1-flash-lite": 2,
         "503 gemini-3.1-flash-lite": 1
+      },
+      "desk_notes": 8
+    },
+    {
+      "run_id": "2026-12-31T23:03:03.080805+05:30",
+      "status": "ok",
+      "posts_published": 5,
+      "policy_published": 0,
+      "items_seen": 32,
+      "items_evaluated": 5,
+      "items_skipped": 21,
+      "views_filtered": 5,
+      "learn_links_matched": 0,
+      "policy_seen": 2,
+      "policy_evaluated": 2,
+      "policy_skipped": 2,
+      "repeats_dropped": 4,
+      "items_detail": [
+        {
+          "title": "BSNL pensioners press for 15% fitment benefit and pension revision",
+          "score": 6,
+          "gate": "Impact post",
+          "content_type": "news",
+          "persona": "fixed_income_investor",
+          "category": null,
+          "actionability": 1,
+          "behavioral_risk": "low"
+        },
+        {
+          "title": "Bank of India old cheque books without specific codes stop working",
+          "score": 9,
+          "gate": "Impact post + Premium + Blog",
+          "content_type": "news",
+          "persona": "retail_borrower",
+          "category": "regulatory",
+          "actionability": 2,
+          "behavioral_risk": "medium"
+        },
+        {
+          "title": "RBI Financial Stability Report flags inflation risks, raising rate hike fears",
+          "score": 7,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "retail_borrower",
+          "category": "macro",
+          "actionability": 1,
+          "behavioral_risk": "medium"
+        },
+        {
+          "title": "Punjab National Bank raises lending rates by 20 basis points",
+          "score": 8,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "retail_borrower",
+          "category": "macro",
+          "actionability": 1,
+          "behavioral_risk": "medium"
+        },
+        {
+          "title": "Duty-free cotton imports extended until June 2027",
+          "score": 7,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "business_owner",
+          "category": "macro",
+          "actionability": 1,
+          "behavioral_risk": "low"
+        }
+      ],
+      "policy_detail": [
+        {
+          "title": "",
+          "score": 2,
+          "effect": "",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "",
+          "score": 2,
+          "effect": "",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        }
+      ],
+      "queued_news": 0,
+      "queued_policy": 0,
+      "ai": {
+        "call gemini-3.5-flash-lite": 9,
+        "503 gemini-3.5-flash-lite": 1,
+        "call gemini-3.1-flash-lite": 2,
+        "503 gemini-3.1-flash-lite": 2,
+        "bad_reply gemini-3.5-flash-lite": 1
       },
       "desk_notes": 8
     }
