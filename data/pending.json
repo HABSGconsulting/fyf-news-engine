@@ -1,5 +1,276 @@
 {
- "news": [],
+ "news": [
+  {
+   "title": "Bitcoin jumps above $51,000, liquidates bearish bets: What will determine its next move?",
+   "url": "https://www.livemint.com/market/cryptocurrency/bitcoin-jumps-above-51-000-liquidates-bearish-bets-what-will-determine-its-next-move-11798694953121.html",
+   "summary": "Bitcoin briefly climbed to $51,691, triggering $777 million in crypto liquidations, including about $600 million in short-seller losses.&nbsp;",
+   "body": "Bitcoin briefly climbed to $51,691, triggering $777 million in crypto liquidations, including about $600 million in short-seller losses.&nbsp;",
+   "source": "Mint Markets",
+   "feed_type": "news",
+   "queued_at": "2026-12-31T08:38:35.669658+00:00",
+   "attempts": 0
+  },
+  {
+   "title": "Cupid share price crashes another 20% after F&O debut. Should you buy multibagger stock after 51% fall or avoid?",
+   "url": "https://www.livemint.com/market/stock-market-news/cupid-share-price-stock-crashes-another-20-after-f-o-debut-should-you-buy-the-multibagger-after-51-fall-or-avoid-11798694977769.html",
+   "summary": "Cupid share price has hit another 20% lower circuit after crashing 23% on their F&amp;O debut, wiping out nearly ₹19,600 crore in market value in the two sessions. Should investors buy the multibagger stock after its 51% fall from record high? Here's what analysts say",
+   "body": "Cupid share price has hit another 20% lower circuit after crashing 23% on their F&amp;O debut, wiping out nearly ₹19,600 crore in market value in the two sessions. Should investors buy the multibagger stock after its 51% fall from record high? Here's what analysts say",
+   "source": "Mint Markets",
+   "feed_type": "news",
+   "queued_at": "2026-12-31T08:38:35.669679+00:00",
+   "attempts": 0
+  },
+  {
+   "title": "US Markets Today: Dow Jones, Nasdaq Futures trade mixed after FOMC meeting minutes; will Fed hike interest in Jan?",
+   "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-dow-jones-nasdaq-futures-trade-mixed-after-fomc-meeting-minutes-will-fed-hike-interest-in-jan-11798695354411.html",
+   "summary": "US Markets Today: US stock futures traded mixed as investors assessed the the FOMC meeting minutes. The Nasdaq futures gained 0.08%, while Dow futures and the S&amp;P 500 futures slipped slipped 0.25% and 0.13%, respectively.&nbsp;",
+   "body": "US Markets Today: US stock futures traded mixed as investors assessed the the FOMC meeting minutes. The Nasdaq futures gained 0.08%, while Dow futures and the S&amp;P 500 futures slipped slipped 0.25% and 0.13%, respectively.&nbsp;",
+   "source": "Mint Markets",
+   "feed_type": "news",
+   "queued_at": "2026-12-31T08:38:35.669683+00:00",
+   "attempts": 0
+  },
+  {
+   "title": "IRCTC dividend alert! Last chance to buy railway stock for extra money | Check amount, record date, yield, returns",
+   "url": "https://www.livemint.com/market/stock-market-news/irctc-dividend-alert-last-day-to-buy-railway-stock-for-6-cash-reward-check-record-date-yield-history-returns-11798694476406.html",
+   "summary": "IRCTC dividend: The railway stock was trading at ₹430.75, up 0.45% or ₹1.95 on the NSE in morning trade, as compared to previous session's closing price of ₹428.80.",
+   "body": "IRCTC dividend: The railway stock was trading at ₹430.75, up 0.45% or ₹1.95 on the NSE in morning trade, as compared to previous session's closing price of ₹428.80.",
+   "source": "Mint Markets",
+   "feed_type": "news",
+   "queued_at": "2026-12-31T08:38:35.669688+00:00",
+   "attempts": 0
+  },
+  {
+   "title": "Last dividend stock record date of 2026: IRCON, RVNL - Check amount, payout timeline",
+   "url": "https://www.livemint.com/market/stock-market-news/last-dividend-stock-record-date-of-2026-ircon-rvnl-check-amount-payout-timeline-railway-psu-dividend-11798692838003.html",
+   "summary": "IRCON International and RVNL set December 31 as the record date for their interim dividends. IRCON approved ₹2 per share and RVNL ₹1 per share; both said payments would be made within 30 days of declaration.&nbsp;",
+   "body": "IRCON International and RVNL set December 31 as the record date for their interim dividends. IRCON approved ₹2 per share and RVNL ₹1 per share; both said payments would be made within 30 days of declaration.&nbsp;",
+   "source": "Mint Markets",
+   "feed_type": "news",
+   "queued_at": "2026-12-31T08:38:35.669691+00:00",
+   "attempts": 0
+  },
+  {
+   "title": "MCX copper rate today: Prices up 7% per kg after Donald Trump's fresh tariff announcement - What investors should know",
+   "url": "https://www.livemint.com/market/commodities/mcx-copper-rate-today-prices-up-7-per-kg-after-donald-trumps-fresh-tariff-announcement-what-investors-should-know-11798694208934.html",
+   "summary": "Copper rate today per kg in India today: Copper futures on the Multi Commodity Exchange (MCX) for the January contract gained more than 7% to hit a high of ₹1,253.15 per kg.",
+   "body": "Copper rate today per kg in India today: Copper futures on the Multi Commodity Exchange (MCX) for the January contract gained more than 7% to hit a high of ₹1,253.15 per kg.",
+   "source": "Mint Markets",
+   "feed_type": "news",
+   "queued_at": "2026-12-31T08:38:35.669695+00:00",
+   "attempts": 0
+  },
+  {
+   "title": "Hindalco shares rise 5% amid rally in Sensex, Nifty | Experts remain bullish; check target, stop-loss, returns",
+   "url": "https://www.livemint.com/market/stock-market-news/hindalco-shares-rise-5-amid-rally-in-sensex-nifty-experts-remain-bullish-check-target-stop-loss-returns-11798689734682.html",
+   "summary": "The Aditya Birla Group stock opened at ₹891 apiece on NSE today, as compared to previous close of ₹875.05 on Wednesday and touched an intraday high of ₹920.80 on December 31.",
+   "body": "The Aditya Birla Group stock opened at ₹891 apiece on NSE today, as compared to previous close of ₹875.05 on Wednesday and touched an intraday high of ₹920.80 on December 31.",
+   "source": "Mint Markets",
+   "feed_type": "news",
+   "queued_at": "2026-12-31T08:38:35.669698+00:00",
+   "attempts": 0
+  },
+  {
+   "title": "Why is Yes Bank share price falling today? Stock takes U-turn, crashes 6% after 16% rally in 2 weeks - Check key reasons",
+   "url": "https://www.livemint.com/market/stock-market-news/why-is-yes-bank-share-price-falling-today-stock-takes-u-turn-crashes-6-after-16-rally-in-2-weeks-check-key-reasons-11798690560527.html",
+   "summary": "Yes Bank shares fell as much as 6% in Thursday trading, despite gaining nearly 17% Yes over the previous two weeks. The decline followed board approval of a deal under which Japan’s SMBC could invest up to ₹53,180 crore, raise its stake to 62% and take control of the lender.",
+   "body": "Yes Bank shares fell as much as 6% in Thursday trading, despite gaining nearly 17% Yes over the previous two weeks. The decline followed board approval of a deal under which Japan’s SMBC could invest up to ₹53,180 crore, raise its stake to 62% and take control of the lender.",
+   "source": "Mint Markets",
+   "feed_type": "news",
+   "queued_at": "2026-12-31T08:38:35.669703+00:00",
+   "attempts": 0
+  },
+  {
+   "title": "Vedanta shares rise 5% as Anil Agarwal's group targets ₹4.70 lakh crore revenue in 2 years: Buy, sell or hold?",
+   "url": "https://www.livemint.com/market/stock-market-news/vedanta-shares-rise-5-as-anil-agarwals-group-targets-rs-4-70-lakh-crore-revenue-in-2-years-buy-sell-or-hold-11798690912801.html",
+   "summary": "Vedanta shares gained 5% after the Vedanta Group announced its revenue and profit goals. Notably, Vedanta Group has now set a target of achieving $50 billion in revenue and $20 billion in profit within two years. Vedanta was demerged into 5 separate listed companies in June 2026.",
+   "body": "Vedanta shares gained 5% after the Vedanta Group announced its revenue and profit goals. Notably, Vedanta Group has now set a target of achieving $50 billion in revenue and $20 billion in profit within two years. Vedanta was demerged into 5 separate listed companies in June 2026.",
+   "source": "Mint Markets",
+   "feed_type": "news",
+   "queued_at": "2026-12-31T08:38:35.669708+00:00",
+   "attempts": 0
+  },
+  {
+   "title": "NALCO shares: Down 9% in one month! Navratna PSU stock jumps 5% despite Trump's tariff jolt; here's why",
+   "url": "https://www.livemint.com/market/stock-market-news/nalco-shares-down-9-in-one-month-navratna-psu-stock-jumps-5-despite-trumps-tariff-jolt-heres-why-11798689545441.html",
+   "summary": "NALCO shares: Despite Trump's tariff jolt effective from 1 January 2027 on refined copper, the Navratna PSU stock opened with an upside gap at ₹279.10 and touched an intraday high of ₹286.90",
+   "body": "NALCO shares: Despite Trump's tariff jolt effective from 1 January 2027 on refined copper, the Navratna PSU stock opened with an upside gap at ₹279.10 and touched an intraday high of ₹286.90",
+   "source": "Mint Markets",
+   "feed_type": "news",
+   "queued_at": "2026-12-31T08:38:35.669712+00:00",
+   "attempts": 0
+  },
+  {
+   "title": "Hindustan Copper share price jumps nearly 10% after Trump imposes tariffs on copper imports; MCX copper futures surge 9%",
+   "url": "https://www.livemint.com/market/stock-market-news/hindustan-copper-share-price-jumps-nearly-10-after-trump-imposes-tariffs-on-copper-imports-mcx-copper-futures-surge-9-11798690139074.html",
+   "summary": "Hindustan Copper share price surged nearly 10% after US President Donald Trump announced a 15% tariff on refined copper imports from January 1, 2027. Meanwhile, copper futures on the MCX jumped as much as 9%.",
+   "body": "Hindustan Copper share price surged nearly 10% after US President Donald Trump announced a 15% tariff on refined copper imports from January 1, 2027. Meanwhile, copper futures on the MCX jumped as much as 9%.",
+   "source": "Mint Markets",
+   "feed_type": "news",
+   "queued_at": "2026-12-31T08:38:35.669715+00:00",
+   "attempts": 0
+  },
+  {
+   "title": "End of a streak: decoding 2026’s markets in 5 charts",
+   "url": "https://www.livemint.com/market/stock-market-news/end-of-a-streak-decoding-2026-markets-in-5-charts-11798684523313.html",
+   "summary": "War, oil and foreign outflows snapped the market’s decade-long winning streak in 2026, even as IPO fundraising hit a record high. Now, with flows returning, earnings must do the heavy lifting in 2027.&nbsp;",
+   "body": "War, oil and foreign outflows snapped the market’s decade-long winning streak in 2026, even as IPO fundraising hit a record high. Now, with flows returning, earnings must do the heavy lifting in 2027.&nbsp;",
+   "source": "Mint Markets",
+   "feed_type": "news",
+   "queued_at": "2026-12-31T08:38:35.669718+00:00",
+   "attempts": 0
+  },
+  {
+   "title": "Polycab shares jump 9% as US tariff lifts copper prices",
+   "url": "https://www.thehindubusinessline.com/markets/stock-markets/polycab-shares-jump-9-as-us-tariff-lifts-copper-prices/article71875759.ece",
+   "summary": "US President Donald Trump signed a proclamation on December 30 imposing a 15% tariff on refined copper imports starting January 1, 2027",
+   "body": "US President Donald Trump signed a proclamation on December 30 imposing a 15% tariff on refined copper imports starting January 1, 2027",
+   "source": "BusinessLine Markets",
+   "feed_type": "news",
+   "queued_at": "2026-12-31T08:38:35.669722+00:00",
+   "attempts": 0
+  },
+  {
+   "title": "TCS shares gain 3% ahead of January 12 results",
+   "url": "https://www.thehindubusinessline.com/markets/stock-markets/tcs-shares-gain-3-ahead-of-january-12-results/article71875828.ece",
+   "summary": "The move came a day after India’s IT services company told stock exchanges it would announce results for the October-December quarter of FY27 on January 12, after market hours.",
+   "body": "The move came a day after India’s IT services company told stock exchanges it would announce results for the October-December quarter of FY27 on January 12, after market hours.",
+   "source": "BusinessLine Markets",
+   "feed_type": "news",
+   "queued_at": "2026-12-31T08:38:35.669725+00:00",
+   "attempts": 0
+  },
+  {
+   "title": "Sensex today | Stock Market Live: Sensex surges 510 points, Nifty gains 150 points",
+   "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-31-december-2026/article71872574.ece",
+   "summary": "Sensex, Nifty, Share Prices Live: Indian markets start last session of 2026 on a subdued note",
+   "body": "Sensex, Nifty, Share Prices Live: Indian markets start last session of 2026 on a subdued note",
+   "source": "BusinessLine Markets",
+   "feed_type": "news",
+   "queued_at": "2026-12-31T08:38:35.669728+00:00",
+   "attempts": 0
+  },
+  {
+   "title": "Stocks to Watch, Dec 31: Zydus Life, Bajaj Steel, IndoStar, Uravi Defence",
+   "url": "https://www.thehindubusinessline.com/markets/buzzing-stocks-zydus-life-bajaj-steel-indostar-uravi-defence-heg-advanced-tejas-networks-gallantt-ispat/article71875107.ece",
+   "summary": "Stock rally continues as pharma, steel and energy names chart notable orders, partnerships and capacity additions across Europe and India",
+   "body": "Stock rally continues as pharma, steel and energy names chart notable orders, partnerships and capacity additions across Europe and India",
+   "source": "BusinessLine Markets",
+   "feed_type": "news",
+   "queued_at": "2026-12-31T08:38:35.669732+00:00",
+   "attempts": 0
+  },
+  {
+   "title": "Today’s Gold Rate in India December 31: Gold prices up in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur",
+   "url": "https://www.thehindubusinessline.com/gold-rate-today/gold-price-today-in-coimbatore-nagpur-visakhapatnam-surat-jaipur-lucknow-chandigarh-gold-rates-other-cities-december-31-2026/article71875872.ece",
+   "summary": "22, 24 carat Gold prices up across other cities on December 31",
+   "body": "22, 24 carat Gold prices up across other cities on December 31",
+   "source": "BusinessLine Markets",
+   "feed_type": "news",
+   "queued_at": "2026-12-31T08:38:35.669735+00:00",
+   "attempts": 0
+  },
+  {
+   "title": "Today’s Gold Rate in India December 31: Gold prices up in Delhi, Mumbai, Kolkata, Chennai, Bengaluru",
+   "url": "https://www.thehindubusinessline.com/gold-rate-today/gold-price-today-in-delhi-mumbai-kolkata-chennai-bengaluru-hyderabad-pune-gold-rates-metro-cities-december-31-2026/article71875871.ece",
+   "summary": "22, 24 carat Gold prices up across metro cities on December 31",
+   "body": "22, 24 carat Gold prices up across metro cities on December 31",
+   "source": "BusinessLine Markets",
+   "feed_type": "news",
+   "queued_at": "2026-12-31T08:38:35.669738+00:00",
+   "attempts": 0
+  },
+  {
+   "title": "Yes Bank shares slip 5% after SMBC deal announcement",
+   "url": "https://www.thehindubusinessline.com/markets/stock-markets/yes-bank-shares-drop-over-8-as-investors-book-profits-after-smbc-deal/article71875513.ece",
+   "summary": "The stock opened at ₹22.02, unchanged, and slid up to 8.22% to ₹20.21. About 39.42 cr shares worth ₹818.01 cr traded. Market cap: ₹65,639.75 cr",
+   "body": "The stock opened at ₹22.02, unchanged, and slid up to 8.22% to ₹20.21. About 39.42 cr shares worth ₹818.01 cr traded. Market cap: ₹65,639.75 cr",
+   "source": "BusinessLine Markets",
+   "feed_type": "news",
+   "queued_at": "2026-12-31T08:38:35.669741+00:00",
+   "attempts": 0
+  },
+  {
+   "title": "Nifty tops 25,200, Sensex up 542 points",
+   "url": "https://www.thehindubusinessline.com/markets/nifty-tops-25200-sensex-up-542-points/article71875861.ece",
+   "summary": "Among gainers, BSE Ltd rose 4.03 per cent to ₹4,126 and metals company Hindalco Industries gained 3.59 per cent to ₹906.45",
+   "body": "Among gainers, BSE Ltd rose 4.03 per cent to ₹4,126 and metals company Hindalco Industries gained 3.59 per cent to ₹906.45",
+   "source": "BusinessLine Markets",
+   "feed_type": "news",
+   "queued_at": "2026-12-31T08:38:35.669745+00:00",
+   "attempts": 0
+  },
+  {
+   "title": "HDFC Bank shares gain on year’s last day",
+   "url": "https://www.thehindubusinessline.com/markets/stock-markets/hdfc-bank-shares-gain-on-years-last-day/article71875798.ece",
+   "summary": "The stock opened at ₹836.50 and traded between ₹831 and ₹844.50",
+   "body": "The stock opened at ₹836.50 and traded between ₹831 and ₹844.50",
+   "source": "BusinessLine Markets",
+   "feed_type": "news",
+   "queued_at": "2026-12-31T08:38:35.669748+00:00",
+   "attempts": 0
+  },
+  {
+   "title": "Hindustan Copper eyes Chilean mines, targets three-fold production increase by 2030",
+   "url": "https://www.thehindubusinessline.com/companies/hindustan-copper-eyes-chilean-mines-targets-three-fold-production-increase-by-2030/article71875393.ece",
+   "summary": "Exploring Chilean copper blocks, HCL targets a rapid ramp-up in Jharkhand mines to fuel India’s 2047 self-reliance goal and curb import dependence",
+   "body": "Exploring Chilean copper blocks, HCL targets a rapid ramp-up in Jharkhand mines to fuel India’s 2047 self-reliance goal and curb import dependence",
+   "source": "BusinessLine Markets",
+   "feed_type": "news",
+   "queued_at": "2026-12-31T08:38:35.669751+00:00",
+   "attempts": 0
+  },
+  {
+   "title": "From cautious to bullish: Global brokerages raise India bets as 2026 progresses",
+   "url": "https://www.thehindubusinessline.com/markets/from-cautious-to-bullish-global-brokerages-raise-india-bets-as-2026-progresses/article71875452.ece",
+   "summary": "The views of HSBC, Jefferies, and Goldman Sachs shifted over the year as geopolitical developments, crude prices, and India’s growth outlook shaped their assessment",
+   "body": "The views of HSBC, Jefferies, and Goldman Sachs shifted over the year as geopolitical developments, crude prices, and India’s growth outlook shaped their assessment",
+   "source": "BusinessLine Markets",
+   "feed_type": "news",
+   "queued_at": "2026-12-31T08:38:35.669754+00:00",
+   "attempts": 0
+  },
+  {
+   "title": "Oil top gainer among commodities in 2026, precious metals take a beating",
+   "url": "https://www.thehindubusinessline.com/markets/commodities/oil-top-gainer-among-commodities-in-2026-precious-metals-take-a-beating/article71875351.ece",
+   "summary": "Brent and US crude are set for their biggest annual gains since 2021, while gold, silver and palladium suffer steep losses amid a stronger dollar and higher interest rates.",
+   "body": "Brent and US crude are set for their biggest annual gains since 2021, while gold, silver and palladium suffer steep losses amid a stronger dollar and higher interest rates.",
+   "source": "BusinessLine Markets",
+   "feed_type": "news",
+   "queued_at": "2026-12-31T08:38:35.669757+00:00",
+   "attempts": 0
+  },
+  {
+   "title": "RBI likely tapped $5 bn of FX swaps to ease cash crunch and hedging costs, bankers say",
+   "url": "https://www.thehindubusinessline.com/markets/forex/rbi-likely-tapped-5-bn-of-fx-swaps-to-ease-cash-crunch-and-hedging-costs-bankers-say/article71875403.ece",
+   "summary": "RBI appears to be routing the ⁠swaps through state-run banks, contributing to a sharp decline in forward premiums across maturities, say sources",
+   "body": "RBI appears to be routing the ⁠swaps through state-run banks, contributing to a sharp decline in forward premiums across maturities, say sources",
+   "source": "BusinessLine Markets",
+   "feed_type": "news",
+   "queued_at": "2026-12-31T08:38:35.669761+00:00",
+   "attempts": 0
+  },
+  {
+   "title": "Copper surges over 9% on Trump tariffs, wiping out annual losses",
+   "url": "https://www.thehindubusinessline.com/markets/commodities/copper-surges-over-9-on-trump-tariffs-wiping-out-annual-losses/article71875406.ece",
+   "summary": "Trump on Wednesday imposed a 15% tariff on refined copper imports from January 1, 2027, which would rise to 30% a year later.",
+   "body": "Trump on Wednesday imposed a 15% tariff on refined copper imports from January 1, 2027, which would rise to 30% a year later.",
+   "source": "BusinessLine Markets",
+   "feed_type": "news",
+   "queued_at": "2026-12-31T08:38:35.669764+00:00",
+   "attempts": 0
+  },
+  {
+   "title": "Sensex, Nifty open higher; Hindalco jumps nearly 4%",
+   "url": "https://www.thehindubusinessline.com/markets/sensex-nifty-open-higher-hindalco-jumps-nearly-4/article71875261.ece",
+   "summary": "Investors weighed domestic institutional support against global monetary concerns, geopolitical risks and uncertainty over earnings and currency stability heading into 2027",
+   "body": "Investors weighed domestic institutional support against global monetary concerns, geopolitical risks and uncertainty over earnings and currency stability heading into 2027",
+   "source": "BusinessLine Markets",
+   "feed_type": "news",
+   "queued_at": "2026-12-31T08:38:35.669767+00:00",
+   "attempts": 0
+  }
+ ],
  "policy": [],
  "desk": [],
  "recent_titles": [
@@ -5261,10 +5532,315 @@
   {
    "title": "Gold set for worst year since 2013 as war and rate hikes bite",
    "at": "2026-12-31T03:55:03.736262+00:00"
+  },
+  {
+   "title": "Central government employee unions demand higher fitment factor under 8th Pay Commission",
+   "at": "2026-12-31T08:40:10.452362+00:00",
+   "headline": true
+  },
+  {
+   "title": "EPFO outlines five eligibility criteria for Pradhan Mantri Viksit Bharat Rozgar Yojana",
+   "at": "2026-12-31T08:40:10.453014+00:00",
+   "headline": true
+  },
+  {
+   "title": "Consumer court orders IndiGo to pay ₹60,583 for denying boarding to passenger",
+   "at": "2026-12-31T08:40:10.453743+00:00",
+   "headline": true
+  },
+  {
+   "title": "Most non-housing retail loans are now taken for daily consumption",
+   "at": "2026-12-31T08:40:10.454534+00:00",
+   "headline": true
+  },
+  {
+   "title": "You can now renew your car and two-wheeler insurance on Bima Sugam",
+   "at": "2026-12-31T08:40:10.455232+00:00",
+   "headline": true
+  },
+  {
+   "title": "You may soon withdraw your EPF money via UPI and ATMs",
+   "at": "2026-12-31T08:40:10.455852+00:00",
+   "headline": true
+  },
+  {
+   "title": "ICICI Bank digital services faced temporary disruption",
+   "at": "2026-12-31T08:40:10.456947+00:00",
+   "headline": true
+  },
+  {
+   "title": "New bank rules to protect you from digital fraud starting 2027",
+   "at": "2026-12-31T08:40:10.457605+00:00",
+   "headline": true
+  },
+  {
+   "title": "Check these important year-end deadlines today, December 31",
+   "at": "2026-12-31T08:40:10.458248+00:00",
+   "headline": true
+  },
+  {
+   "title": "Vedanta Aluminium buyback window opens January 1",
+   "at": "2026-12-31T08:40:10.458844+00:00",
+   "headline": true
+  },
+  {
+   "title": "Avoid sharing your mobile hotspot with strangers to prevent digital fraud",
+   "at": "2026-12-31T08:40:10.459547+00:00",
+   "headline": true
+  },
+  {
+   "title": "US stock market holiday schedule for New Year 2027",
+   "at": "2026-12-31T08:40:10.460184+00:00",
+   "headline": true
+  },
+  {
+   "title": "Key regulatory changes in the Indian stock market during 2026",
+   "at": "2026-12-31T08:40:10.460853+00:00",
+   "headline": true
+  },
+  {
+   "title": "Meta stock outlook: What should investors watch next?",
+   "at": "2026-12-31T08:40:10.460981+00:00"
+  },
+  {
+   "title": "India bonds buckle on last day of worst year in four",
+   "at": "2026-12-31T08:40:10.460983+00:00"
+  },
+  {
+   "title": "Top FMCG stocks to buy for 2027: ITC, HUL, Godrej Consumer among analysts' picks",
+   "at": "2026-12-31T08:40:10.460985+00:00"
+  },
+  {
+   "title": "Will auto stocks accelerate in 2027 after a muted 2026? Here are Jefferies' top picks",
+   "at": "2026-12-31T08:40:10.460987+00:00"
+  },
+  {
+   "title": "From Liquidity to Leverage: How 2026 changed the risk-return equation for Indian bonds",
+   "at": "2026-12-31T08:40:10.460989+00:00"
+  },
+  {
+   "title": "Smallcap stocks strike back! 10 multibaggers that gave up to 462% returns in 2026. Do you own any?",
+   "at": "2026-12-31T08:40:10.460991+00:00"
+  },
+  {
+   "title": "Paytm among 5 stocks flashing White Marubozu signal",
+   "at": "2026-12-31T08:40:10.460992+00:00"
+  },
+  {
+   "title": "NTPC Green Energy plans second debt sale for FY27 in January, bankers say",
+   "at": "2026-12-31T08:40:10.460994+00:00"
+  },
+  {
+   "title": "Lenskart among 6 stocks flashing RSI Trending Up signal",
+   "at": "2026-12-31T08:40:10.460996+00:00"
+  },
+  {
+   "title": "Bank holiday tomorrow, January 1, 2027: Check cities where banks will remain closed on New Year’s Day",
+   "at": "2026-12-31T08:40:10.460997+00:00"
+  },
+  {
+   "title": "PM Kisan Scheme 25th instalment: Complete e-KYC, Aadhaar linking and land verification by 31 December to receive money",
+   "at": "2026-12-31T08:40:10.460999+00:00"
+  },
+  {
+   "title": "Why sectoral funds may make more sense than picking individual stocks",
+   "at": "2026-12-31T08:40:10.461000+00:00"
+  },
+  {
+   "title": "8th Pay Commission report delay likely: Mishra seeks January 2026 salary revision, 3.833 fitment factor and arrears",
+   "at": "2026-12-31T08:40:10.461002+00:00"
+  },
+  {
+   "title": "Bank holidays in 2027: Check RBI holiday calendar from January to December, with dates, festivals and regional closures",
+   "at": "2026-12-31T08:40:10.461004+00:00"
+  },
+  {
+   "title": "RBI clears B K Divakara’s three-year reappointment at CSB Bank",
+   "at": "2026-12-31T08:40:10.461005+00:00"
+  },
+  {
+   "title": "Mutual funds in 2026: Small-caps lead returns, large-caps stage a comeback and SIFs emerge",
+   "at": "2026-12-31T08:40:10.461007+00:00"
+  },
+  {
+   "title": "7 money habits financially successful people build in their 20s and 30s",
+   "at": "2026-12-31T08:40:10.461008+00:00"
+  },
+  {
+   "title": "Bitcoin's wild ride, ETF outflows to stablecoin boom: Big crypto trends that shaped 2026",
+   "at": "2026-12-31T08:40:10.461010+00:00"
+  },
+  {
+   "title": "Why you shouldn't keep all your money in one bank account",
+   "at": "2026-12-31T08:40:10.461011+00:00"
+  },
+  {
+   "title": "Gold price outlook 2027: SBI MF explains when investors should buy",
+   "at": "2026-12-31T08:40:10.461013+00:00"
+  },
+  {
+   "title": "Bima Sugam expands Bima Vahan: Car, bike insurance renewals now available with 10 insurers",
+   "at": "2026-12-31T08:40:10.461014+00:00"
+  },
+  {
+   "title": "Jammu And Kashmir: Massive Avalanche Hits Gurez Area Of Bandipora; 28 Dead, 63 Missing",
+   "at": "2026-12-31T08:40:10.461016+00:00"
+  },
+  {
+   "title": "Bengaluru Resident Flags 5-Month Roadwork Delay Around Banashankari BDA Complex, Seeks Civic Action",
+   "at": "2026-12-31T08:40:10.461018+00:00"
+  },
+  {
+   "title": "Kerala Couple-Swapping Racket: WhatsApp Group 'Fantasy World’, Drug Tip-Off And Arrests - What We Know",
+   "at": "2026-12-31T08:40:10.461019+00:00"
+  },
+  {
+   "title": "Stock Market Today: Sensex Jumps Over 300 Points, Nifty 50 Above 25,100; BSE, Hindalco, TCS Lead",
+   "at": "2026-12-31T08:40:10.461021+00:00"
+  },
+  {
+   "title": "ICICI Bank Services Down: Multiple Customers Report Issue With App, Login And Mobile Banking",
+   "at": "2026-12-31T08:40:10.461022+00:00"
+  },
+  {
+   "title": "Gold And Silver Rate Live On December 31: Gold, Silver Prices Rally On Last Trading Day Of 2026; Check City-wise 18K, 24K, 22K Gold Prices In Maharashtra, Delhi & More",
+   "at": "2026-12-31T08:40:10.461024+00:00"
+  },
+  {
+   "title": "Flipkart Retains Sriram Venkataraman As Group CFO After Earlier Exit Announcement",
+   "at": "2026-12-31T08:40:10.461025+00:00"
+  },
+  {
+   "title": "Multibagger Stocks Of 2026: Shares That Turned Rs 1 Lakh Into Rs 5 Lakh",
+   "at": "2026-12-31T08:40:10.461027+00:00"
+  },
+  {
+   "title": "Afcons To Inox Wind: Rs 1 Lakh Invested In These 10 Stocks At The Start Of The Year Is Now Worth As Little As Rs 35,760",
+   "at": "2026-12-31T08:40:10.461028+00:00"
+  },
+  {
+   "title": "Jumanji: Open World X Review: Dwayne Johnson's Film Wins Praise For Humour, Action; 'A Perfect Holiday Watch!'",
+   "at": "2026-12-31T08:40:10.461029+00:00"
+  },
+  {
+   "title": "Gold Vs Silver: Which Precious Metal Should You Buy In 2027? Check Expert Views, Investment Strategy",
+   "at": "2026-12-31T08:40:10.461031+00:00"
+  },
+  {
+   "title": "Banking Stocks vs IT Stocks vs Auto Stocks: Which Sector Outperformed In 2026?",
+   "at": "2026-12-31T08:40:10.461032+00:00"
+  },
+  {
+   "title": "Delhi Teen, 16, Earns Rs 2.5 Lakh Through Freelancing And AI, Now Seeks Investment Advice",
+   "at": "2026-12-31T08:40:10.461034+00:00"
+  },
+  {
+   "title": "Pradeep Purnekar Murder Case: Khushboo Purnekar Forcibly Shifted To JJ Hospital Amid Hunger Strike. Here's What Thane Police Said",
+   "at": "2026-12-31T08:40:10.461036+00:00"
+  },
+  {
+   "title": "Defence Stocks In 2026: Biggest Gainers, Losers And Companies That Made Headlines",
+   "at": "2026-12-31T08:40:10.461037+00:00"
+  },
+  {
+   "title": "Arshad Warsi Says Amitabh Bachchan Made Him A Crorepati Without Playing Kaun Banega Crorepati",
+   "at": "2026-12-31T08:40:10.461038+00:00"
+  },
+  {
+   "title": "Jumanji: Open World Box Office Collection Day 1: Dwayne Johnson Starrer Film Off To A Good Start, Check Earnings",
+   "at": "2026-12-31T08:40:10.461040+00:00"
+  },
+  {
+   "title": "PANW stock price today: Palo Alto Networks hits record high, nearly triples in 2026; what's driving the rally?",
+   "at": "2026-12-31T08:40:10.461041+00:00"
+  },
+  {
+   "title": "Jeena Sikho Lifecare shares rally 18% after recent crash, biggest 1-day surge since June. What triggered the turnaround?",
+   "at": "2026-12-31T08:40:10.461043+00:00"
+  },
+  {
+   "title": "Small-cap stock falls 7% today after 23% fall in 2026; nears 52-week low | Brokerages remain bullish | Target, SL",
+   "at": "2026-12-31T08:40:10.461044+00:00"
+  },
+  {
+   "title": "Polycab India vs KEI Industries vs Havells India vs RR Kabel vs Finolex Cables: Best cable stocks to buy? Target, SL",
+   "at": "2026-12-31T08:40:10.461046+00:00"
+  },
+  {
+   "title": "Gold, silver MCX rates today: Why precious metals are rising? 24 carat gold prices in Delhi, Mumbai, Chennai, Kolkata",
+   "at": "2026-12-31T08:40:10.461047+00:00"
+  },
+  {
+   "title": "Why Hindustan Copper, Polycab India, KEI Industries shares are rising today? Explained",
+   "at": "2026-12-31T08:40:10.461049+00:00"
+  },
+  {
+   "title": "SAIL vs Vedanta Iron & Steel vs JSW Steel vs Tata Steel vs Jindal Steel: Best steel stock to buy? Target, stop-loss",
+   "at": "2026-12-31T08:40:10.461050+00:00"
+  },
+  {
+   "title": "8th Pay Commission: Is unions' demand for 3.833 fitment factor realistic? Here's what govt's fiscal headroom reveals",
+   "at": "2026-12-31T08:40:10.461052+00:00"
+  },
+  {
+   "title": "PM Viksit Bharat Rozgar Yojana: Who is eligible? EPFO explains five criteria employees must meet",
+   "at": "2026-12-31T08:40:10.461053+00:00"
+  },
+  {
+   "title": "Valid visa, confirmed tickets, yet no boarding: IndiGo told to pay passenger ₹60,583 | What Consumer court observed",
+   "at": "2026-12-31T08:40:10.461055+00:00"
+  },
+  {
+   "title": "Kamal yojana status check payment status online: 4 ways to check if you received ₹10,000 in your bank account",
+   "at": "2026-12-31T08:40:10.461057+00:00"
+  },
+  {
+   "title": "Over 75% of non-housing retail loans taken for consumption: RBI",
+   "at": "2026-12-31T08:40:10.461058+00:00"
+  },
+  {
+   "title": "Motor insurance renewals, rollovers now available on Bima Sugam",
+   "at": "2026-12-31T08:40:10.461060+00:00"
+  },
+  {
+   "title": "EPFO 3.0 rollout: Can you withdraw PF money through UPI and ATMs from early 2027? What to expect",
+   "at": "2026-12-31T08:40:10.461061+00:00"
+  },
+  {
+   "title": "Gold loan vs personal loan in 2026: Which saved you more money on a ₹1 lakh loan?",
+   "at": "2026-12-31T08:40:10.461063+00:00"
+  },
+  {
+   "title": "ICICI Bank outage: Mobile app, login services face disruption, Downdetector shows",
+   "at": "2026-12-31T08:40:10.461065+00:00"
+  },
+  {
+   "title": "When the customer presses the button: Why banks must rethink fraud prevention",
+   "at": "2026-12-31T08:40:10.461066+00:00"
+  },
+  {
+   "title": "December 31 deadline: Key things you must check today before entering 2027",
+   "at": "2026-12-31T08:40:10.461078+00:00"
+  },
+  {
+   "title": "Vedanta Aluminium Buyback Opens On January 1, Closes On January 7; Check Price, Entitlement",
+   "at": "2026-12-31T08:40:10.461080+00:00"
+  },
+  {
+   "title": "Hotspot Scam? X User's Post On Suspicious Activity On Malad Back Road Sparks Debate, Mumbai Police Responds",
+   "at": "2026-12-31T08:40:10.461082+00:00"
+  },
+  {
+   "title": "Is US stock market open on New Year's Eve, New Year's Day? What Indian & global investors should know | Holiday details",
+   "at": "2026-12-31T08:40:10.461083+00:00"
+  },
+  {
+   "title": "Stock Market 2026 Review: STT hike, CAS, change in weekly expiries - What changed for investors?",
+   "at": "2026-12-31T08:40:10.461085+00:00"
   }
  ],
  "edition": {
   "day": "2026-12-31",
-  "read": 94
+  "read": 194
  }
 }

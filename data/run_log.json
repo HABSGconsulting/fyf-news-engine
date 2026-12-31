@@ -1,83 +1,6 @@
 {
   "runs": [
     {
-      "run_id": "2026-11-10T21:26:37.409608+05:30",
-      "status": "ok",
-      "posts_published": 1,
-      "policy_published": 0,
-      "items_seen": 9,
-      "items_evaluated": 1,
-      "items_skipped": 3,
-      "views_filtered": 1,
-      "more_reads": 1,
-      "learn_links_matched": 0,
-      "policy_seen": 6,
-      "policy_evaluated": 6,
-      "policy_skipped": 6,
-      "items_detail": [
-        {
-          "title": "Is your employer depositing your PF? Check your EPF account today",
-          "score": 9,
-          "gate": "Impact post + Premium + Blog",
-          "content_type": "news",
-          "persona": "salaried_taxpayer",
-          "category": "taxation",
-          "actionability": 2,
-          "behavioral_risk": "low"
-        }
-      ],
-      "policy_detail": [
-        {
-          "title": "Ministerial speech regarding educational opportunities and personal success stories.",
-          "score": 1,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Education",
-          "horizon": "Immediate",
-          "material": false
-        },
-        {
-          "title": "General awareness campaign regarding livelihood security and risk management.",
-          "score": 1,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Labour and Employment",
-          "horizon": "Immediate",
-          "material": false
-        },
-        {
-          "title": "State-level roadmap for millet-based agricultural transformation in Odisha.",
-          "score": 2,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Agriculture and Farmers Welfare",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        },
-        {
-          "title": "Roundtable discussion on increasing procurement from SC/ST MSMEs by CPSEs.",
-          "score": 3,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of MSME",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        },
-        {
-          "title": "Performance report on OPD consultations across new AIIMS facilities.",
-          "score": 2,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Health and Family Welfare",
-          "horizon": "Immediate",
-          "material": false
-        },
-        {
-          "title": "Completion of administrative cleanliness drive (Special Campaign 6.0).",
-          "score": 1,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Defence",
-          "horizon": "Immediate",
-          "material": false
-        }
-      ]
-    },
-    {
       "run_id": "2026-11-10T22:51:28.292684+05:30",
       "status": "gemini_policy_failed",
       "posts_published": 2,
@@ -34622,6 +34545,291 @@
         }
       ],
       "desk_notes": 9
+    },
+    {
+      "run_id": "2026-12-31T14:11:46.698510+05:30",
+      "status": "ok",
+      "posts_published": 12,
+      "policy_published": 9,
+      "items_seen": 60,
+      "items_evaluated": 13,
+      "items_skipped": 32,
+      "views_filtered": 13,
+      "learn_links_matched": 0,
+      "policy_seen": 13,
+      "policy_evaluated": 13,
+      "policy_skipped": 4,
+      "repeats_dropped": 15,
+      "items_detail": [
+        {
+          "title": "Central government employee unions demand higher fitment factor under 8th Pay Commission",
+          "score": 7,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "salaried_taxpayer",
+          "category": "macro",
+          "actionability": 1,
+          "behavioral_risk": "low"
+        },
+        {
+          "title": "EPFO outlines five eligibility criteria for Pradhan Mantri Viksit Bharat Rozgar Yojana",
+          "score": 9,
+          "gate": "Impact post + Premium + Blog",
+          "content_type": "news",
+          "persona": "salaried_taxpayer",
+          "category": "regulatory",
+          "actionability": 2,
+          "behavioral_risk": "medium"
+        },
+        {
+          "title": "Consumer court orders IndiGo to pay \u20b960,583 for denying boarding to passenger",
+          "score": 7,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "new_investor",
+          "category": "regulatory",
+          "actionability": 1,
+          "behavioral_risk": "medium"
+        },
+        {
+          "title": "Most non-housing retail loans are now taken for daily consumption",
+          "score": 8,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "retail_borrower",
+          "category": "macro",
+          "actionability": 1,
+          "behavioral_risk": "medium"
+        },
+        {
+          "title": "You can now renew your car and two-wheeler insurance on Bima Sugam",
+          "score": 8,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "new_investor",
+          "category": "product",
+          "actionability": 1,
+          "behavioral_risk": "low"
+        },
+        {
+          "title": "You may soon withdraw your EPF money via UPI and ATMs",
+          "score": 7,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "salaried_taxpayer",
+          "category": "regulatory",
+          "actionability": 1,
+          "behavioral_risk": "low"
+        },
+        {
+          "title": "ICICI Bank digital services faced temporary disruption",
+          "score": 9,
+          "gate": "Impact post + Premium + Blog",
+          "content_type": "news",
+          "persona": "retail_borrower",
+          "category": "regulatory",
+          "actionability": 1,
+          "behavioral_risk": "high"
+        },
+        {
+          "title": "New bank rules to protect you from digital fraud starting 2027",
+          "score": 9,
+          "gate": "Impact post + Premium + Blog",
+          "content_type": "news",
+          "persona": "retail_borrower",
+          "category": "regulatory",
+          "actionability": 1,
+          "behavioral_risk": "medium"
+        },
+        {
+          "title": "Check these important year-end deadlines today, December 31",
+          "score": 9,
+          "gate": "Impact post + Premium + Blog",
+          "content_type": "news",
+          "persona": "salaried_taxpayer",
+          "category": "taxation",
+          "actionability": 2,
+          "behavioral_risk": "medium"
+        },
+        {
+          "title": "Vedanta Aluminium buyback window opens January 1",
+          "score": 8,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "long_term_investor",
+          "category": "product",
+          "actionability": 1,
+          "behavioral_risk": "low"
+        },
+        {
+          "title": "Avoid sharing your mobile hotspot with strangers to prevent digital fraud",
+          "score": 10,
+          "gate": "Impact post + Premium + Blog",
+          "content_type": "news",
+          "persona": "new_investor",
+          "category": "behavioral",
+          "actionability": 2,
+          "behavioral_risk": "medium"
+        },
+        {
+          "title": "US stock market holiday schedule for New Year 2027",
+          "score": 6,
+          "gate": "Impact post",
+          "content_type": "news",
+          "persona": "active_trader",
+          "category": "macro",
+          "actionability": 1,
+          "behavioral_risk": "low"
+        },
+        {
+          "title": "Key regulatory changes in the Indian stock market during 2026",
+          "score": 8,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "active_trader",
+          "category": "regulatory",
+          "actionability": 1,
+          "behavioral_risk": "low"
+        }
+      ],
+      "policy_detail": [
+        {
+          "title": "SEBI mandates monitoring agencies for public issues to track fund usage",
+          "score": 7,
+          "effect": "saves",
+          "gate": "Policy Desk",
+          "ministry": "Securities and Exchange Board of India",
+          "horizon": "Immediate",
+          "material": false
+        },
+        {
+          "title": "New rules for monitoring use of funds raised by listed companies",
+          "score": 7,
+          "effect": "saves",
+          "gate": "Policy Desk",
+          "ministry": "Securities and Exchange Board of India",
+          "horizon": "Immediate",
+          "material": false
+        },
+        {
+          "title": "SEBI updates definitions and investor approval rules for Alternative Investment Funds",
+          "score": 7,
+          "effect": "saves",
+          "gate": "Policy Desk",
+          "ministry": "Securities and Exchange Board of India",
+          "horizon": "Immediate",
+          "material": false
+        },
+        {
+          "title": "New governance rules for public interest directors in stock exchanges and clearing corporations",
+          "score": 6,
+          "effect": "institution",
+          "gate": "Policy Desk",
+          "ministry": "Securities and Exchange Board of India",
+          "horizon": "Immediate",
+          "material": false
+        },
+        {
+          "title": "SEBI updates custodian regulations for safekeeping of assets",
+          "score": 6,
+          "effect": "institution",
+          "gate": "Policy Desk",
+          "ministry": "Securities and Exchange Board of India",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "New governance and operational rules for depositories",
+          "score": 6,
+          "effect": "institution",
+          "gate": "Policy Desk",
+          "ministry": "Securities and Exchange Board of India",
+          "horizon": "Immediate",
+          "material": false
+        },
+        {
+          "title": "RBI sets up structured customer service interface for cross-border and FX services",
+          "score": 6,
+          "effect": "institution",
+          "gate": "Policy Desk",
+          "ministry": "Reserve Bank of India",
+          "horizon": "Immediate",
+          "material": false
+        },
+        {
+          "title": "",
+          "score": 2,
+          "effect": "",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "",
+          "score": 3,
+          "effect": "",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "",
+          "score": 3,
+          "effect": "",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "Online sale of NDPS drugs prohibited; stricter monitoring of pharmacy sales mandated",
+          "score": 8,
+          "effect": "must_do",
+          "gate": "Policy Desk",
+          "ministry": "Ministry of Health and Family Welfare",
+          "horizon": "Near-term (0-12M)",
+          "material": true
+        },
+        {
+          "title": "",
+          "score": 1,
+          "effect": "",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "New scheme approved to strengthen rural local governance and financial management",
+          "score": 7,
+          "effect": "institution",
+          "gate": "Policy Desk",
+          "ministry": "Ministry of Panchayati Raj",
+          "horizon": "Structural (3-5Y+)",
+          "material": false
+        }
+      ],
+      "queued_news": 27,
+      "queued_policy": 0,
+      "ai": {
+        "call gemini-3.5-flash-lite": 8,
+        "bad_reply gemini-3.5-flash-lite": 2,
+        "503 gemini-3.5-flash-lite": 1,
+        "call gemini-3.1-flash-lite": 11
+      },
+      "quarantined": [
+        {
+          "title": "Vedanta Aluminium buyback window opens January 1",
+          "reasons": [
+            "public issue of one company: buyback"
+          ],
+          "source": "https://www.ndtvprofit.com/markets/vedanta-aluminium-buyback-opens-on-january-1-closes-on-january-7-check-price-entitlement-12533951#publisher=newsstand",
+          "story": "20261231-1407-vedanta-aluminium-buyback-window-opens-january-1"
+        }
+      ],
+      "desk_notes": 21
     }
   ]
 }
