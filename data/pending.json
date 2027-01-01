@@ -1,7 +1,22 @@
 {
  "news": [],
  "policy": [],
- "desk": [],
+ "desk": [
+  {
+   "url": "20270102-0033-new-rules-may-speed-up-your-piped-gas",
+   "title": "New rules may speed up your piped gas connection",
+   "facts": "New rules may speed up your piped gas connection\nThe government introduced a new order to ensure gas companies meet their connection targets. Companies will now face a penalty for every missed household connection. The regulator will review performance every three months to ensure faster network growth.\nGas distributors must pay a penalty of ₹750 for every household connection target they miss.\nHouseholds waiting for piped natural gas (PNG) connections.\nPenalty is ₹750 per missed connection.\nPerformance reviews happen every three months.\nFirst assessment cycle begins February 1, 2027.\nPolicy aims to reduce reliance on LPG cylinders.\nThis move aims to make it easier for families to get piped gas, which is often more convenient than LPG cylinders.\n₹750: penalty per missed connection",
+   "queued_at": "2027-01-01T19:05:07.812340+00:00",
+   "attempts": 1
+  },
+  {
+   "url": "20270102-0033-bank-officials-arrested-by-cbi-in-bribery-case",
+   "title": "Bank officials arrested by CBI in bribery case",
+   "facts": "Bank officials arrested by CBI in bribery case\nThe Central Bureau of Investigation arrested three bank officials following a trap operation across Chandigarh, Zirakpur, and Panchkula. Investigators recovered ten lakh rupees during these coordinated raids regarding an alleged demand to close a vigilance case.\nThree bank officials were arrested after a CBI raid involving a bribery demand.\nBank customers and retail borrowers.\nCBI recovered ten lakh rupees in the operation.\nLocations included Chandigarh, Zirakpur, and Panchkula.\nThree bank officials were taken into custody.\nIt shows law enforcement action against corruption inside banking institutions.\nRs 10 lakh: amount recovered by CBI",
+   "queued_at": "2027-01-01T19:05:07.812368+00:00",
+   "attempts": 1
+  }
+ ],
  "recent_titles": [
   {
    "title": "Know your rights for cashless accident treatment under PM-RAHAT",
@@ -5122,10 +5137,78 @@
   {
    "title": "IFSCA notifies IPO-free direct listing framework for unlisted firms at GIFT City",
    "at": "2027-01-01T17:45:52.864032+00:00"
+  },
+  {
+   "title": "New rules may speed up your piped gas connection",
+   "at": "2027-01-01T19:04:54.910451+00:00",
+   "headline": true
+  },
+  {
+   "title": "Find your forgotten bank money using RBI's updated search tool",
+   "at": "2027-01-01T19:04:54.911032+00:00",
+   "headline": true
+  },
+  {
+   "title": "Assam government employees to receive higher Dearness Allowance",
+   "at": "2027-01-01T19:04:54.911604+00:00",
+   "headline": true
+  },
+  {
+   "title": "Bank officials arrested by CBI in bribery case",
+   "at": "2027-01-01T19:04:54.912144+00:00",
+   "headline": true
+  },
+  {
+   "title": "Indian Real Estate Draws Record $9.1 Billion In 2026, Residential Bets More Than Double In Q4",
+   "at": "2027-01-01T19:04:54.912240+00:00"
+  },
+  {
+   "title": "Services At Your Doorstep, Better Roads: What’s In Odisha’s '27 For 27’ Plan",
+   "at": "2027-01-01T19:04:54.912243+00:00"
+  },
+  {
+   "title": "PNB Deposits Grow 11.16% As Global Business Crosses Rs 32.5 Lakh Crore",
+   "at": "2027-01-01T19:04:54.912245+00:00"
+  },
+  {
+   "title": "Elon Musk's $953.2 Billion Year-End Tally Nearly Matches Walmart's Market Cap-Here's What Drove The 31% Surge",
+   "at": "2027-01-01T19:04:54.912247+00:00"
+  },
+  {
+   "title": "BYD Becomes Brazil's Fourth-Largest Automaker As Market Share Nearly Doubles To 8.4%",
+   "at": "2027-01-01T19:04:54.912249+00:00"
+  },
+  {
+   "title": "Vaishno Devi Footfall Hits 14-Year High Of 96.6 Lakh In 2026, Sharpest Surge Since 2012",
+   "at": "2027-01-01T19:04:54.912251+00:00"
+  },
+  {
+   "title": "YES Bank To Seek Shareholder Nod On Jan 23 For SMBC Board Control: What's On EGM Agenda?",
+   "at": "2027-01-01T19:04:54.912253+00:00"
+  },
+  {
+   "title": "'Do You Love Me Like A Dog': Netizens React To Alia's Bhow Bhow Chiki Laka' Song From Love & War",
+   "at": "2027-01-01T19:04:54.912254+00:00"
+  },
+  {
+   "title": "Govt tightens PNG rules: Gas distributors face ₹750 penalty for every missed household target",
+   "at": "2027-01-01T19:04:54.912256+00:00"
+  },
+  {
+   "title": "Hunting For Unclaimed Money? RBI’s UDGAM 2.0 Opens Centralised Search Across 40 Banks",
+   "at": "2027-01-01T19:04:54.912257+00:00"
+  },
+  {
+   "title": "DA Hike: Assam Govt Raises Dearness Allowance To 63%, Arrears From July 2026",
+   "at": "2027-01-01T19:04:54.912259+00:00"
+  },
+  {
+   "title": "Union Bank Of India Officials Arrested In Rs 1-Crore Bribery Case: What CBI Raid Found",
+   "at": "2027-01-01T19:04:54.912260+00:00"
   }
  ],
  "edition": {
-  "day": "2027-01-01",
-  "read": 342
+  "day": "2027-01-02",
+  "read": 17
  }
 }
