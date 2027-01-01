@@ -1,44 +1,6 @@
 {
   "runs": [
     {
-      "run_id": "2026-11-12T08:02:24.643354+05:30",
-      "status": "ok",
-      "posts_published": 2,
-      "policy_published": 0,
-      "items_seen": 9,
-      "items_evaluated": 2,
-      "items_skipped": 4,
-      "views_filtered": 1,
-      "more_reads": 2,
-      "learn_links_matched": 0,
-      "policy_seen": 0,
-      "policy_evaluated": 0,
-      "policy_skipped": 0,
-      "items_detail": [
-        {
-          "title": "RBI clarifies cash transfer limits for non-bank account holders",
-          "score": 9,
-          "gate": "Impact post + Premium + Blog",
-          "content_type": "news",
-          "persona": "new_investor",
-          "category": "regulatory",
-          "actionability": 2,
-          "behavioral_risk": "low"
-        },
-        {
-          "title": "Bihar government announces DA hike for employees and pensioners",
-          "score": 6,
-          "gate": "Impact post",
-          "content_type": "news",
-          "persona": "salaried_taxpayer",
-          "category": "macro",
-          "actionability": 1,
-          "behavioral_risk": "low"
-        }
-      ],
-      "policy_detail": []
-    },
-    {
       "run_id": "2026-11-12T09:46:57.088151+05:30",
       "status": "gemini_failed",
       "posts_published": 0,
@@ -36390,6 +36352,99 @@
         }
       ],
       "desk_notes": 10
+    },
+    {
+      "run_id": "2027-01-01T23:16:10.720343+05:30",
+      "status": "ok",
+      "posts_published": 3,
+      "policy_published": 0,
+      "items_seen": 23,
+      "items_evaluated": 4,
+      "items_skipped": 17,
+      "views_filtered": 2,
+      "learn_links_matched": 0,
+      "policy_seen": 2,
+      "policy_evaluated": 2,
+      "policy_skipped": 2,
+      "repeats_dropped": 0,
+      "items_detail": [
+        {
+          "title": "Your family may benefit from government job letters and hiring incentives",
+          "score": 9,
+          "gate": "Impact post + Premium + Blog",
+          "content_type": "news",
+          "persona": "salaried_taxpayer",
+          "category": "macro",
+          "actionability": 1,
+          "behavioral_risk": "low"
+        },
+        {
+          "title": "India's foreign exchange reserves rose to over seven hundred billion dollars",
+          "score": 6,
+          "gate": "Impact post",
+          "content_type": "news",
+          "persona": "long_term_investor",
+          "category": "macro",
+          "actionability": 0,
+          "behavioral_risk": null
+        },
+        {
+          "title": "A single fake currency complaint led police to a printing unit",
+          "score": 7,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "new_investor",
+          "category": "behavioral",
+          "actionability": 1,
+          "behavioral_risk": "medium"
+        },
+        {
+          "title": "Unlisted firms can now list directly at GIFT City without an IPO",
+          "score": 6,
+          "gate": "Impact post",
+          "content_type": "news",
+          "persona": "business_owner",
+          "category": "regulatory",
+          "actionability": 0,
+          "behavioral_risk": null
+        }
+      ],
+      "policy_detail": [
+        {
+          "title": "",
+          "score": 1,
+          "effect": "",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "",
+          "score": 1,
+          "effect": "",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        }
+      ],
+      "queued_news": 0,
+      "queued_policy": 0,
+      "ai": {
+        "call gemini-3.5-flash-lite": 5
+      },
+      "quarantined": [
+        {
+          "title": "Unlisted firms can now list directly at GIFT City without an IPO",
+          "reasons": [
+            "public issue of one company: IPO"
+          ],
+          "source": "https://www.thehindubusinessline.com/markets/ifsca-notifies-ipo-free-direct-listing-framework-for-unlisted-firms-at-gift-city/article71881374.ece",
+          "story": "20270101-2314-unlisted-firms-can-now-list-directly-at-gift"
+        }
+      ],
+      "desk_notes": 3
     }
   ]
 }
