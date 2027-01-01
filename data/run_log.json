@@ -1,157 +1,6 @@
 {
   "runs": [
     {
-      "run_id": "2026-11-11T16:57:02.837784+05:30",
-      "status": "ok",
-      "posts_published": 2,
-      "policy_published": 7,
-      "items_seen": 5,
-      "items_evaluated": 2,
-      "items_skipped": 0,
-      "views_filtered": 1,
-      "more_reads": 2,
-      "learn_links_matched": 0,
-      "policy_seen": 14,
-      "policy_evaluated": 14,
-      "policy_skipped": 7,
-      "items_detail": [
-        {
-          "title": "Insurance claim denied? Why evidence matters for your family's financial security",
-          "score": 5,
-          "gate": "Impact post",
-          "content_type": "news",
-          "persona": "fixed_income_investor",
-          "category": "regulatory",
-          "actionability": 1,
-          "behavioral_risk": "low"
-        },
-        {
-          "title": "Own gold jewellery? Why the 500g limit doesn't exempt you from proof",
-          "score": 9,
-          "gate": "Impact post + Premium + Blog",
-          "content_type": "news",
-          "persona": "salaried_taxpayer",
-          "category": "taxation",
-          "actionability": 2,
-          "behavioral_risk": "medium"
-        }
-      ],
-      "policy_detail": [
-        {
-          "title": "Cabinet approves continuation of Stand-Up India scheme",
-          "score": 3,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Finance",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        },
-        {
-          "title": "Cabinet approves continuation of Stand-Up India scheme",
-          "score": 3,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Finance",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        },
-        {
-          "title": "Cabinet approves continuation of Credit Guarantee Fund for Micro Units",
-          "score": 7,
-          "gate": "Policy Desk",
-          "ministry": "Ministry of MSME",
-          "horizon": "Cyclical (1-3Y)",
-          "material": false
-        },
-        {
-          "title": "Cabinet approves continuation of Credit Guarantee Fund for Micro Units",
-          "score": 7,
-          "gate": "Policy Desk",
-          "ministry": "Ministry of MSME",
-          "horizon": "Cyclical (1-3Y)",
-          "material": false
-        },
-        {
-          "title": "Cabinet approves Nutrient Based Subsidy (NBS) rates for P&K fertilizers for Rabi 2026-27",
-          "score": 7,
-          "gate": "Policy Desk",
-          "ministry": "Ministry of Chemicals and Fertilizers",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        },
-        {
-          "title": "Cabinet approves Nutrient Based Subsidy (NBS) rates for P&K fertilizers for Rabi 2026-27",
-          "score": 7,
-          "gate": "Policy Desk",
-          "ministry": "Ministry of Chemicals and Fertilizers",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        },
-        {
-          "title": "Cabinet approves expansion of Aqua Line Metro corridor from Noida Sector-51 to Greater Noida Sector-04",
-          "score": 6,
-          "gate": "Policy Desk",
-          "ministry": "Ministry of Housing and Urban Affairs",
-          "horizon": "Structural (3-5Y+)",
-          "material": false
-        },
-        {
-          "title": "Cabinet approves expansion of Aqua Line Metro corridor from Noida Sector-51 to Greater Noida Sector-04",
-          "score": 6,
-          "gate": "Policy Desk",
-          "ministry": "Ministry of Housing and Urban Affairs",
-          "horizon": "Structural (3-5Y+)",
-          "material": false
-        },
-        {
-          "title": "Cabinet approves development of 'Yuge Yugeen Bharat Museum' in New Delhi",
-          "score": 2,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Culture",
-          "horizon": "Structural (3-5Y+)",
-          "material": false
-        },
-        {
-          "title": "Lok Sabha Speaker pays tribute to Maulana Abul Kalam Azad",
-          "score": 1,
-          "gate": "Skip entirely",
-          "ministry": "Parliament",
-          "horizon": "Immediate",
-          "material": false
-        },
-        {
-          "title": "Cabinet approves development of 'Yuge Yugeen Bharat Museum' in New Delhi",
-          "score": 2,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Culture",
-          "horizon": "Structural (3-5Y+)",
-          "material": false
-        },
-        {
-          "title": "Minister of Science and Technology leads delegation to Italy for scientific cooperation",
-          "score": 2,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Science and Technology",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        },
-        {
-          "title": "Ministry of Defence signs Rs 500 crore contract for refit of INS Betwa",
-          "score": 6,
-          "gate": "Policy Desk",
-          "ministry": "Ministry of Defence",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        },
-        {
-          "title": "India and Norway discuss industrial waste-to-resource technologies for sustainable construction",
-          "score": 4,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Environment",
-          "horizon": "Structural (3-5Y+)",
-          "material": false
-        }
-      ]
-    },
-    {
       "run_id": "2026-11-11T18:27:47.786148+05:30",
       "status": "ok",
       "posts_published": 1,
@@ -35758,6 +35607,79 @@
       "ai": {
         "call gemini-3.5-flash-lite": 1
       }
+    },
+    {
+      "run_id": "2027-01-01T07:42:45.784402+05:30",
+      "status": "ok",
+      "posts_published": 3,
+      "policy_published": 1,
+      "items_seen": 27,
+      "items_evaluated": 3,
+      "items_skipped": 18,
+      "views_filtered": 6,
+      "learn_links_matched": 0,
+      "policy_seen": 2,
+      "policy_evaluated": 2,
+      "policy_skipped": 1,
+      "repeats_dropped": 4,
+      "items_detail": [
+        {
+          "title": "Your Kisan Vikas Patra investments will continue earning 7.5% interest",
+          "score": 7,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "new_investor",
+          "category": "product",
+          "actionability": 1,
+          "behavioral_risk": "low"
+        },
+        {
+          "title": "CBIC revises import tariff values for gold, silver and other commodities",
+          "score": 8,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "business_owner",
+          "category": "macro",
+          "actionability": 1,
+          "behavioral_risk": "low"
+        },
+        {
+          "title": "Car prices to increase starting in January",
+          "score": 9,
+          "gate": "Impact post + Premium + Blog",
+          "content_type": "news",
+          "persona": "retail_borrower",
+          "category": "macro",
+          "actionability": 1,
+          "behavioral_risk": "low"
+        }
+      ],
+      "policy_detail": [
+        {
+          "title": "",
+          "score": 1,
+          "effect": "",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "Four labour codes modernise laws, social security and business compliance",
+          "score": 8,
+          "effect": "institution",
+          "gate": "Policy Desk",
+          "ministry": "Ministry of Labour and Employment",
+          "horizon": "Near-term (0-12M)",
+          "material": true
+        }
+      ],
+      "queued_news": 0,
+      "queued_policy": 0,
+      "ai": {
+        "call gemini-3.5-flash-lite": 5
+      },
+      "desk_notes": 4
     }
   ]
 }
