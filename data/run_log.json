@@ -1,15 +1,6 @@
 {
   "runs": [
     {
-      "run_id": "2026-11-12T03:45:23.578404+05:30",
-      "status": "skipped",
-      "posts_published": 0,
-      "policy_published": 0,
-      "items_seen": 0,
-      "items_skipped": 0,
-      "more_reads": 0
-    },
-    {
       "run_id": "2026-11-12T08:02:24.643354+05:30",
       "status": "ok",
       "posts_published": 2,
@@ -36184,6 +36175,221 @@
         }
       ],
       "desk_notes": 7
+    },
+    {
+      "run_id": "2027-01-01T21:36:42.655090+05:30",
+      "status": "ok",
+      "posts_published": 7,
+      "policy_published": 2,
+      "items_seen": 32,
+      "items_evaluated": 10,
+      "items_skipped": 20,
+      "views_filtered": 1,
+      "learn_links_matched": 0,
+      "policy_seen": 7,
+      "policy_evaluated": 7,
+      "policy_skipped": 5,
+      "repeats_dropped": 5,
+      "items_detail": [
+        {
+          "title": "Check your Sovereign Gold Bond dates for early exit in January 2027",
+          "score": 8,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "long_term_investor",
+          "category": "regulatory",
+          "actionability": 2,
+          "behavioral_risk": "medium"
+        },
+        {
+          "title": "RBI launches digital tools to simplify compliance and track unclaimed bank deposits",
+          "score": 7,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "new_investor",
+          "category": "regulatory",
+          "actionability": 1,
+          "behavioral_risk": "medium"
+        },
+        {
+          "title": "Government proposes linking vehicle third-party insurance premiums to your traffic violations",
+          "score": 8,
+          "gate": "Impact post + Premium",
+          "content_type": "regulatory_draft",
+          "persona": "retail_borrower",
+          "category": "regulatory",
+          "actionability": 1,
+          "behavioral_risk": "medium"
+        },
+        {
+          "title": "Book tickets for the Chennai Test match through District by Zomato",
+          "score": 8,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "new_investor",
+          "category": "house",
+          "actionability": 2,
+          "behavioral_risk": "low"
+        },
+        {
+          "title": "Government consumer helpline helps recover money stuck in refunds",
+          "score": 9,
+          "gate": "Impact post + Premium + Blog",
+          "content_type": "news",
+          "persona": "retail_borrower",
+          "category": "regulatory",
+          "actionability": 2,
+          "behavioral_risk": "low"
+        },
+        {
+          "title": "National Stock Exchange sets date for third quarter financial results announcement",
+          "score": 6,
+          "gate": "Impact post",
+          "content_type": "news",
+          "persona": "long_term_investor",
+          "category": "performance",
+          "actionability": 1,
+          "behavioral_risk": "low"
+        },
+        {
+          "title": "Maharashtra cyber police arrest student in connection with bank data breach",
+          "score": 6,
+          "gate": "Impact post",
+          "content_type": "news",
+          "persona": "new_investor",
+          "category": "regulatory",
+          "actionability": 0,
+          "behavioral_risk": null
+        },
+        {
+          "title": "Reserve Bank of India appoints new Executive Director for financial market operations",
+          "score": 6,
+          "gate": "Impact post",
+          "content_type": "news",
+          "persona": "salaried_taxpayer",
+          "category": "macro",
+          "actionability": 0,
+          "behavioral_risk": null
+        },
+        {
+          "title": "Record date fixed for JSW Energy and GE Power demerger",
+          "score": 9,
+          "gate": "Impact post + Premium + Blog",
+          "content_type": "news",
+          "persona": "long_term_investor",
+          "category": null,
+          "actionability": 2,
+          "behavioral_risk": "low"
+        },
+        {
+          "title": "Avenue Supermarts to announce December quarter earnings on January 9",
+          "score": 6,
+          "gate": "Impact post",
+          "content_type": "news",
+          "persona": "long_term_investor",
+          "category": null,
+          "actionability": 1,
+          "behavioral_risk": "low"
+        }
+      ],
+      "policy_detail": [
+        {
+          "title": "",
+          "score": 1,
+          "effect": "",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "\u0906\u0908\u0908\u092a\u0940\u090f\u092b\u090f \u0928\u0947 \u0932\u093e\u092d\u093e\u0902\u0936 \u092d\u0941\u0917\u0924\u093e\u0928 \u0915\u0947 \u0932\u0902\u092c\u093f\u0924 \u092e\u093e\u092e\u0932\u094b\u0902 \u0915\u093e \u0928\u093f\u092a\u091f\u093e\u0930\u093e \u0915\u093f\u092f\u093e",
+          "score": 6,
+          "effect": "entitled",
+          "gate": "Policy Desk",
+          "ministry": "\u0915\u0949\u0930\u092a\u094b\u0930\u0947\u091f \u0915\u093e\u0930\u094d\u092f \u092e\u0902\u0924\u094d\u0930\u093e\u0932\u092f",
+          "horizon": "Immediate",
+          "material": false
+        },
+        {
+          "title": "",
+          "score": 2,
+          "effect": "",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "",
+          "score": 1,
+          "effect": "",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "Proposed changes in third-party motor insurance to reward safe driving",
+          "score": 6,
+          "effect": "pays",
+          "gate": "Policy Desk",
+          "ministry": "\u0938\u0921\u093c\u0915 \u092a\u0930\u093f\u0935\u0939\u0928 \u0914\u0930 \u0930\u093e\u091c\u092e\u093e\u0930\u094d\u0917 \u092e\u0902\u0924\u094d\u0930\u093e\u0932\u092f",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "",
+          "score": 3,
+          "effect": "",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "",
+          "score": 3,
+          "effect": "none",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        }
+      ],
+      "queued_news": 0,
+      "queued_policy": 0,
+      "ai": {
+        "call gemini-3.5-flash-lite": 11,
+        "bad_reply gemini-3.5-flash-lite": 1
+      },
+      "quarantined": [
+        {
+          "title": "Check your Sovereign Gold Bond dates for early exit in January 2027",
+          "reasons": [
+            "portfolio direction: continue holding"
+          ],
+          "source": "https://www.livemint.com/money/personal-finance/sovereign-gold-bonds-early-redemption-in-january-2027-is-your-bond-on-the-list-check-dates-and-deadlines-sgb-11798811590075.html",
+          "story": "20270101-2134-check-your-sovereign-gold-bond-dates-for-early"
+        },
+        {
+          "title": "Record date fixed for JSW Energy and GE Power demerger",
+          "reasons": [
+            "public issue of one company: Record date"
+          ],
+          "source": "https://www.ndtvprofit.com/markets/jsw-energy-ge-power-demerger-effective-jan-1-record-date-fixed-on-jan-15-what-will-shareholders-get-12539029#publisher=newsstand",
+          "story": "20270101-2134-record-date-fixed-for-jsw-energy-and-ge"
+        },
+        {
+          "title": "Avenue Supermarts to announce December quarter earnings on January 9",
+          "reasons": [
+            "company results: earnings"
+          ],
+          "source": "https://www.livemint.com/market/stock-market-news/avenue-supermarts-q3-results-dmart-to-declare-december-quarter-earnings-on-january-9-stock-down-41-from-peak-11798818257078.html",
+          "story": "20270101-2134-avenue-supermarts-to-announce-december-quarter-earnings-on"
+        }
+      ],
+      "desk_notes": 10
     }
   ]
 }

@@ -1,540 +1,8 @@
 {
  "news": [],
  "policy": [],
- "desk": [
-  {
-   "url": "20270101-1927-new-100-notes-will-have-a-shiny-finish",
-   "title": "New ₹100 notes will have a shiny finish for longer life",
-   "facts": "New ₹100 notes will have a shiny finish for longer life\nThe RBI is adding a protective coating to ₹100 notes to make them last longer against dirt and moisture. Additionally, ₹10 and ₹20 notes will get improved security features, including clearer watermarks and better fibers that glow under UV light. These notes will be slightly thicker for durability.\nThe RBI will issue ₹100 notes with a glossy coating, and ₹10 and ₹20 notes with better security features.\nEveryone who uses physical cash.\nNew notes will look slightly glossy.\nExisting notes of all these values remain legal tender.\nThe protective coating helps protect against dirt and weather.\nThese changes are meant to make your cash last longer and harder to copy, but your current money is still perfectly fine to use.",
-   "queued_at": "2027-01-01T14:00:40.200152+00:00",
-   "attempts": 1
-  }
- ],
+ "desk": [],
  "recent_titles": [
-  {
-   "title": "Higher trading costs for 22 stocks starting January 1",
-   "at": "2026-12-29T14:00:04.708883+00:00",
-   "headline": true
-  },
-  {
-   "title": "Consumer court orders compensation for interior design service failure",
-   "at": "2026-12-29T14:00:04.709303+00:00",
-   "headline": true
-  },
-  {
-   "title": "Checking your mutual fund app too often may hurt your wealth",
-   "at": "2026-12-29T14:00:04.709776+00:00",
-   "headline": true
-  },
-  {
-   "title": "Seven common mistakes to avoid when starting your investment journey",
-   "at": "2026-12-29T14:00:04.710193+00:00",
-   "headline": true
-  },
-  {
-   "title": "Check your health insurance before 2027 to avoid gaps in coverage",
-   "at": "2026-12-29T14:00:04.711003+00:00",
-   "headline": true
-  },
-  {
-   "title": "More rain and snow expected in Northern India",
-   "at": "2026-12-29T14:00:04.711384+00:00",
-   "headline": true
-  },
-  {
-   "title": "Extra buses in Mumbai for New Year's Eve travel",
-   "at": "2026-12-29T14:00:04.711808+00:00",
-   "headline": true
-  },
-  {
-   "title": "New football facility opens in Aizawl for public use",
-   "at": "2026-12-29T14:00:04.712218+00:00",
-   "headline": true
-  },
-  {
-   "title": "US markets: Not any AI stock, but this Covid-19 winner is 2026's best performing stock, up 661%; is more steam left?",
-   "at": "2026-12-29T14:00:04.712810+00:00"
-  },
-  {
-   "title": "BSE vs NSE vs Groww vs Angel One: Motilal Oswal shares target prices after earnings upgrade for capital market stocks",
-   "at": "2026-12-29T14:00:04.712814+00:00"
-  },
-  {
-   "title": "HUDCO share price jumps 7%, still down 32% in 2026: Relief rally or fresh uptrend? Check support and resistance levels",
-   "at": "2026-12-29T14:00:04.712815+00:00"
-  },
-  {
-   "title": "Small-cap pharma stock under ₹100 shows resilience against sharp sell-off in Indian stock market today; do you own it?",
-   "at": "2026-12-29T14:00:04.712817+00:00"
-  },
-  {
-   "title": "Emami shares rally 9% on heavy volumes, hit a four-week high; what's driving the FMCG stock higher?",
-   "at": "2026-12-29T14:00:04.712819+00:00"
-  },
-  {
-   "title": "Bonus shares, stock split: Up 180% in 2026! Multibagger stock hits new high rising 10% after announcement of record date",
-   "at": "2026-12-29T14:00:04.712820+00:00"
-  },
-  {
-   "title": "Solar Industries bags ₹3,400-crore defence export orders",
-   "at": "2026-12-29T14:00:04.712821+00:00"
-  },
-  {
-   "title": "ASK Private Wealth urges greater selectivity in 2027",
-   "at": "2026-12-29T14:00:04.712823+00:00"
-  },
-  {
-   "title": "Sensex today | Stock Market Highlights: Sensex closed at 0.41%, Nifty down at 0.46% due to rising crude prices, rupee depreciation, elevated US Treasury yields",
-   "at": "2026-12-29T14:00:04.712824+00:00"
-  },
-  {
-   "title": "Tailwinds return to Dalal Street",
-   "at": "2026-12-29T14:00:04.712825+00:00"
-  },
-  {
-   "title": "Top 3 worst-performing sectors in 2026: What dragged them down?",
-   "at": "2026-12-29T14:00:04.712826+00:00"
-  },
-  {
-   "title": "Rupee edges closer to 94 against US dollar as oil prices, corporate demand weigh",
-   "at": "2026-12-29T14:00:04.712828+00:00"
-  },
-  {
-   "title": "BSE to levy 15% additional margin on select equity derivatives from January 1",
-   "at": "2026-12-29T14:00:04.712829+00:00"
-  },
-  {
-   "title": "Top 10 IPO stories of 2026: Biggest IPOs & market highlights",
-   "at": "2026-12-29T14:00:04.712830+00:00"
-  },
-  {
-   "title": "India bonds slide as US debt selloff compounds supply pain",
-   "at": "2026-12-29T14:00:04.712832+00:00"
-  },
-  {
-   "title": "US Stock Market live updates: US stock futures slip as AI concerns and Cuba tensions weigh, Treasury yields jump",
-   "at": "2026-12-29T14:00:04.712833+00:00"
-  },
-  {
-   "title": "NBFC stocks down up to 30% in 3 months! InCred sees up to 70% upside in these 9 stocks. Time to buy?",
-   "at": "2026-12-29T14:00:04.712834+00:00"
-  },
-  {
-   "title": "Ashok Leyland among 4 stocks hitting 52-week low; slipped up to 11% in a month",
-   "at": "2026-12-29T14:00:04.712835+00:00"
-  },
-  {
-   "title": "Gold rebounds after a sharp sell-off, but rate hike fears persist: What does this mean for investors heading into 2027?",
-   "at": "2026-12-29T14:00:04.712837+00:00"
-  },
-  {
-   "title": "Gold price outlook: Technical indicators signal recovery towards $3,825 in 2027; key levels investors should watch",
-   "at": "2026-12-29T14:00:04.712838+00:00"
-  },
-  {
-   "title": "All you need is ₹1 lakh before you even think about complex investments: This one move fixes what most budgets miss",
-   "at": "2026-12-29T14:00:04.712839+00:00"
-  },
-  {
-   "title": "Non-PF assets drive PMS industry’s strongest monthly growth of FY27",
-   "at": "2026-12-29T14:00:04.712840+00:00"
-  },
-  {
-   "title": "Tata Flexi Cap among 4 flexi-cap mutual funds that delivered single-digit returns in 3 years. Check laggards",
-   "at": "2026-12-29T14:00:04.712841+00:00"
-  },
-  {
-   "title": "What return can investors expect from Indian equities in 2027? Here is what Lakshmi Iyer and 6 others predict",
-   "at": "2026-12-29T14:00:04.712843+00:00"
-  },
-  {
-   "title": "MSME financing: RXIL completes securitisation of TReDS receivables",
-   "at": "2026-12-29T14:00:04.712844+00:00"
-  },
-  {
-   "title": "Padmini Kolhapure Watches Shraddha Kapoor’s Eetha In 'Packed' Theatre 3 Weeks After Release",
-   "at": "2026-12-29T14:00:04.712845+00:00"
-  },
-  {
-   "title": "4 AM Emails And Immediate Exit: How Meta, Oracle Informed Employees Of Job Cuts In 2026",
-   "at": "2026-12-29T14:00:04.712846+00:00"
-  },
-  {
-   "title": "Allahabad HC stays declaration of results of LT grade teacher post exam over reservation roster",
-   "at": "2026-12-29T14:00:04.712847+00:00"
-  },
-  {
-   "title": "India Missed The 2026 AI Rally. Geojit Says 2027 Could Be Different, Sees Nifty At 29,000",
-   "at": "2026-12-29T14:00:04.712848+00:00"
-  },
-  {
-   "title": "Avengers: Doomsday Box Office Collection Day 12: Marvel Film Takes Sharp Dip After Strong Weekend Run",
-   "at": "2026-12-29T14:00:04.712850+00:00"
-  },
-  {
-   "title": "Replaced By AI Twice In 7 Months, Employee Loses Third Job In Two Years",
-   "at": "2026-12-29T14:00:04.712851+00:00"
-  },
-  {
-   "title": "Budget 2027: 8th Pay Commission And Your Home Loan. Should Central Employees Wait Before Buying?",
-   "at": "2026-12-29T14:00:04.712852+00:00"
-  },
-  {
-   "title": "Tata Safari EV Spotted Undisguised During TVC Shoot; Triple Screens, 600km+ Range Expected",
-   "at": "2026-12-29T14:00:04.712853+00:00"
-  },
-  {
-   "title": "Redmi A8 Pro 5G India Launch Confirmed For Jan 11 — Check Features, Design, Where To Buy",
-   "at": "2026-12-29T14:00:04.712855+00:00"
-  },
-  {
-   "title": "Laid Off From Her Job, Indian-Origin Techie Built A Rs 9.35-Crore Tea Business In Australia",
-   "at": "2026-12-29T14:00:04.712856+00:00"
-  },
-  {
-   "title": "AI’s Thirst Problem: Nearly 40% Of India’s Data Centres Sit In Water-Stressed States",
-   "at": "2026-12-29T14:00:04.712857+00:00"
-  },
-  {
-   "title": "IIT Kanpur Graduate Quit A High-Paying Job To Pursue UPSC; Became IAS And Left After 16 Years. Find Out Why",
-   "at": "2026-12-29T14:00:04.712858+00:00"
-  },
-  {
-   "title": "Why India Dropped Japan's Shinkansen For Its Own Bullet Train: Vaishnaw Explains",
-   "at": "2026-12-29T14:00:04.712860+00:00"
-  },
-  {
-   "title": "Gautam Gambhir Wins Hearts With Bhandara After Facing 'Kohli-Kohli' Chants",
-   "at": "2026-12-29T14:00:04.712861+00:00"
-  },
-  {
-   "title": "Arjun Kapoor Reveals Why Anshula Is His Favourite Travel Partner In Special Birthday Post",
-   "at": "2026-12-29T14:00:04.712862+00:00"
-  },
-  {
-   "title": "Reality Box Office Collection Day 4: Kiran Abbavaram Film Takes Monday Dip, Closes In On Rs 25 Crore",
-   "at": "2026-12-29T14:00:04.712863+00:00"
-  },
-  {
-   "title": "Mukul Agrawal portfolio stock up 440% in 5 years, SBI Sec bullish on Daawat rice maker, LT Foods | Check target price",
-   "at": "2026-12-29T14:00:04.712865+00:00"
-  },
-  {
-   "title": "Nifty 50 prediction for tomorrow, Wednesday, December 30: A break below this level could trigger more selling",
-   "at": "2026-12-29T14:00:04.712866+00:00"
-  },
-  {
-   "title": "Vedanta Aluminium vs NALCO: Which stock could gain as experts see aluminium prices stabilising in 2027? Target price",
-   "at": "2026-12-29T14:00:04.712867+00:00"
-  },
-  {
-   "title": "Gold, silver rate forecast: Will US Fed minutes trigger fresh rally or extend correction? Price prediction, levels",
-   "at": "2026-12-29T14:00:04.712868+00:00"
-  },
-  {
-   "title": "India gold rate forecast 2027: After 33% correction from peak, is a rebound on the cards next year? Experts weigh in",
-   "at": "2026-12-29T14:00:04.712869+00:00"
-  },
-  {
-   "title": "360 ONE WAM, Divis Lab, KFin Tech shares: Top 3 stocks to buy; check ratings, target price, stop loss by Jay Thakkar",
-   "at": "2026-12-29T14:00:04.712871+00:00"
-  },
-  {
-   "title": "Tata Group's 2026 roller coaster: ₹3 lakh crore market-cap loss, TCS selloff and 10 defining events | Experts decode",
-   "at": "2026-12-29T14:00:04.712872+00:00"
-  },
-  {
-   "title": "Broker’s Call: IIFL Finance (Buy)",
-   "at": "2026-12-29T14:00:04.712873+00:00"
-  },
-  {
-   "title": "F&O trading: BSE to charge 15% additional exposure margin on 22 futures and options stocks from January 1 | List",
-   "at": "2026-12-29T14:00:04.712877+00:00"
-  },
-  {
-   "title": "Livspace customer left without furniture work updates after paying ₹2.28 lakh; here’s what the Delhi Commission ordered",
-   "at": "2026-12-29T14:00:04.712879+00:00"
-  },
-  {
-   "title": "Missed ITR deadline? Filing belated AY 2026-27 return by Dec 31 still costs you capital loss benefits and interest",
-   "at": "2026-12-29T14:00:04.712880+00:00"
-  },
-  {
-   "title": "Checking your mutual fund app every day makes you poorer: See how 3 minutes on your screen costs you lakhs over time",
-   "at": "2026-12-29T14:00:04.712881+00:00"
-  },
-  {
-   "title": "Starting your first investment portfolio? 7 costly mistakes young earners must avoid to build long-term wealth",
-   "at": "2026-12-29T14:00:04.712882+00:00"
-  },
-  {
-   "title": "₹1.93 lakh cr in inactive accounts: What happens to your money and how to reclaim it — RBI portal, bank rules explained",
-   "at": "2026-12-29T14:00:04.712883+00:00"
-  },
-  {
-   "title": "Health insurance checklist for 2027: 5 important things every family should review before the new year begins",
-   "at": "2026-12-29T14:00:04.712885+00:00"
-  },
-  {
-   "title": "More Snow And Rain Ahead? Fresh Western Disturbance To Hit J&K, Himachal, Uttarakhand, Delhi And Punjab",
-   "at": "2026-12-29T14:00:04.712886+00:00"
-  },
-  {
-   "title": "Heading Out On New Year’s Eve? BEST To Run Extra Buses Across Mumbai From 10 PM",
-   "at": "2026-12-29T14:00:04.712887+00:00"
-  },
-  {
-   "title": "Rs 25-Crore Football Ground Opens In Aizawl; Check Timings, Seating, Hourly Fee",
-   "at": "2026-12-29T14:00:04.712888+00:00"
-  },
-  {
-   "title": "BSE to levy 15% additional margin on 22 F&O stocks from January 1",
-   "at": "2026-12-29T14:00:04.712889+00:00"
-  },
-  {
-   "title": "Online bond platforms must now warn you about risks",
-   "at": "2026-12-29T15:59:34.229895+00:00",
-   "headline": true
-  },
-  {
-   "title": "Complete this course to get your second PM-VBRY payment",
-   "at": "2026-12-29T15:59:34.230310+00:00",
-   "headline": true
-  },
-  {
-   "title": "Falling gold prices may put your pledged jewellery at risk",
-   "at": "2026-12-29T15:59:34.230731+00:00",
-   "headline": true
-  },
-  {
-   "title": "Key tax and compliance changes you should know for 2027",
-   "at": "2026-12-29T15:59:34.231156+00:00",
-   "headline": true
-  },
-  {
-   "title": "How to report missed foreign assets before the year ends",
-   "at": "2026-12-29T15:59:34.231587+00:00",
-   "headline": true
-  },
-  {
-   "title": "Update your bank KYC from home without visiting the branch",
-   "at": "2026-12-29T15:59:34.232027+00:00",
-   "headline": true
-  },
-  {
-   "title": "Bandhan Bank reports a cyber security incident",
-   "at": "2026-12-29T15:59:34.232431+00:00",
-   "headline": true
-  },
-  {
-   "title": "New income tax law changes for taxpayers",
-   "at": "2026-12-29T15:59:34.232859+00:00",
-   "headline": true
-  },
-  {
-   "title": "Ceasefire announced in Russia-Ukraine conflict",
-   "at": "2026-12-29T15:59:34.233263+00:00",
-   "headline": true
-  },
-  {
-   "title": "Bulk sugar users can now store more stock for 30 days",
-   "at": "2026-12-29T15:59:34.233736+00:00",
-   "headline": true
-  },
-  {
-   "title": "Protect your bank account from fraud with basic safety steps",
-   "at": "2026-12-29T15:59:34.234216+00:00",
-   "headline": true
-  },
-  {
-   "title": "Mumbai traffic fine discount scheme extended until January 31",
-   "at": "2026-12-29T15:59:34.234689+00:00",
-   "headline": true
-  },
-  {
-   "title": "Broker’s Call: Apollo Tyres (Buy)",
-   "at": "2026-12-29T15:59:34.234786+00:00"
-  },
-  {
-   "title": "AI trade faces tougher test as investors seek winners beyond tech in 2027",
-   "at": "2026-12-29T15:59:34.234788+00:00"
-  },
-  {
-   "title": "Market Trading Guide: Motilal Oswal among 4 stocks to buy on Wednesday for strong returns",
-   "at": "2026-12-29T15:59:34.234790+00:00"
-  },
-  {
-   "title": "8 remarkable trades in global markets in 2026",
-   "at": "2026-12-29T15:59:34.234791+00:00"
-  },
-  {
-   "title": "Brokerages' choice: Kotak Neo, Motilal Oswal, ICICI Direct pick 15 stocks for 2027",
-   "at": "2026-12-29T15:59:34.234792+00:00"
-  },
-  {
-   "title": "US Stock Market live updates: US stocks churn as Treasury yields rise ahead of Fed minutes",
-   "at": "2026-12-29T15:59:34.234794+00:00"
-  },
-  {
-   "title": "Investing in 2027? 5 investment options Indian investors should watch - from mutual funds to gold ETFs; list",
-   "at": "2026-12-29T15:59:34.234795+00:00"
-  },
-  {
-   "title": "Airline cancels couple's Rajkot-Delhi tickets days before departure; consumer court orders ₹45,000 compensation",
-   "at": "2026-12-29T15:59:34.234796+00:00"
-  },
-  {
-   "title": "Banks may be reluctant to sell G-Sec as as RBI weighs liquidity infusion",
-   "at": "2026-12-29T15:59:34.234797+00:00"
-  },
-  {
-   "title": "Alleged extra payments to MSRDC: US Court appoints Dutch investment firm as the lead plaintiff in lawsuit against HDFC Bank",
-   "at": "2026-12-29T15:59:34.234799+00:00"
-  },
-  {
-   "title": "Fintech industry hold back on MDR push amid cyber risks",
-   "at": "2026-12-29T15:59:34.234800+00:00"
-  },
-  {
-   "title": "India seeks to avoid premature legitimisation of crypto-assets, FinMin to House Panel",
-   "at": "2026-12-29T15:59:34.234801+00:00"
-  },
-  {
-   "title": "EPF SWP: Over Rs 1 lakh monthly retirement income with Rs 25,000 basic salary?",
-   "at": "2026-12-29T15:59:34.234803+00:00"
-  },
-  {
-   "title": "India not ready to regulate cryptocurrencies, lawmakers' panel says",
-   "at": "2026-12-29T15:59:34.234804+00:00"
-  },
-  {
-   "title": "'All I'll Ever Need': Arshdeep Singh's Romantic Post With Fiancee Samreen Kaur Wins Hearts",
-   "at": "2026-12-29T15:59:34.234805+00:00"
-  },
-  {
-   "title": "'Likes And Dislikes': Mohammed Shami's Blunt Reply On Whether Gambhir Pushed Him Into Politics",
-   "at": "2026-12-29T15:59:34.234806+00:00"
-  },
-  {
-   "title": "'King' Embroiled In Another Row: Complaint Against SRK, Makers Over Portrayal Of Burqa-Clad Woman",
-   "at": "2026-12-29T15:59:34.234807+00:00"
-  },
-  {
-   "title": "Satellite Internet Closer? Starlink, Jio, OneWeb Have Shown Security Compliance, Spectrum Pending: Govt",
-   "at": "2026-12-29T15:59:34.234808+00:00"
-  },
-  {
-   "title": "US Stock Market Today: Nvidia Bounces After Selloff, But Dow, S&P 500 Barely Move At Open",
-   "at": "2026-12-29T15:59:34.234809+00:00"
-  },
-  {
-   "title": "Irandu Vaanam Box Office Collection Day 5: Vishnu Vishal-Mamitha Baiju Starrer Refuses To Slow Down",
-   "at": "2026-12-29T15:59:34.234810+00:00"
-  },
-  {
-   "title": "Flipkart's 2027 Game Plan: AI At The Core, Quick Commerce Push, Interim CEO Tells Employees",
-   "at": "2026-12-29T15:59:34.234812+00:00"
-  },
-  {
-   "title": "Ahead Of India Vs Zimbabwe ODI, BRS MLA Seeks 5-6 Free Tickets For Every Telangana Lawmaker",
-   "at": "2026-12-29T15:59:34.234813+00:00"
-  },
-  {
-   "title": "'Major Step In Atmanirbharta’: Rajnath Singh Hails DRDO’s Successful Pinaka Long Range Guided Rocket Test",
-   "at": "2026-12-29T15:59:34.234814+00:00"
-  },
-  {
-   "title": "Dada Box Office Collection Day 6: Telugu Action-Drama Crosses Rs 25-Crore Net",
-   "at": "2026-12-29T15:59:34.234815+00:00"
-  },
-  {
-   "title": "Will Budget 2027 Cut Capital Gains Tax For Foreign Investors? Geojit Thinks It Might",
-   "at": "2026-12-29T15:59:34.234817+00:00"
-  },
-  {
-   "title": "NEET-PG 2026 Cut-Off May Drop As 20,000 Seats Remain Vacant Even In Popular Specialities",
-   "at": "2026-12-29T15:59:34.234818+00:00"
-  },
-  {
-   "title": "Relief For Tata Sons? Charity Commissioner's Order May Pave Way For IPO, AGM, Chandrasekaran Vote",
-   "at": "2026-12-29T15:59:34.234819+00:00"
-  },
-  {
-   "title": "IIT Delhi Opens Six-Month Online Course In Chip Design For Rs 1,59,300; Check Last Date To Apply",
-   "at": "2026-12-29T15:59:34.234820+00:00"
-  },
-  {
-   "title": "Buy, Sell Or Hold: Reliance Industries, Cupid, L&T, Hitachi Energy And Dixon Tech — Ask Profit",
-   "at": "2026-12-29T15:59:34.234826+00:00"
-  },
-  {
-   "title": "Invested in BSE shares at the start of 2026? Here's how much your investment would be worth now as stock surges 60%",
-   "at": "2026-12-29T15:59:34.234827+00:00"
-  },
-  {
-   "title": "US markets: Xerox shares fly 245% in 8 days, Eastman Kodak rises 45%; what's behind big jump? Can it last? Experts speak",
-   "at": "2026-12-29T15:59:34.234828+00:00"
-  },
-  {
-   "title": "Sensex, Nifty fall on F&O expiry; rupee weakens to six-week low",
-   "at": "2026-12-29T15:59:34.234829+00:00"
-  },
-  {
-   "title": "PE-backed IPO exits hit record 50 in 2026 as investors turn to public markets",
-   "at": "2026-12-29T15:59:34.234831+00:00"
-  },
-  {
-   "title": "Rabi onion acreage dips 3% amid drought, moisture stress in key producing States",
-   "at": "2026-12-29T15:59:34.234832+00:00"
-  },
-  {
-   "title": "Sebi tightens advertising rules for online bond platforms, mandates warning that fixed returns are not guaranteed",
-   "at": "2026-12-29T15:59:34.234833+00:00"
-  },
-  {
-   "title": "PM-VBRY second instalment ₹7,500: 12-month job rule, mandatory course – Who is eligible? How to check the status?",
-   "at": "2026-12-29T15:59:34.234834+00:00"
-  },
-  {
-   "title": "Have you taken a gold loan? A 29% fall in gold prices could trigger margin calls and put your jewellery at risk",
-   "at": "2026-12-29T15:59:34.234835+00:00"
-  },
-  {
-   "title": "Year-end tax review 2026: Key income tax, GST and compliance changes that taxpayers and salaried employees should know",
-   "at": "2026-12-29T15:59:34.234837+00:00"
-  },
-  {
-   "title": "Missed disclosing foreign assets? Can FAST-DS help you come clean?",
-   "at": "2026-12-29T15:59:34.234838+00:00"
-  },
-  {
-   "title": "Bank KYC update without visiting branch? Centre shares good news for senior citizens and pensioners",
-   "at": "2026-12-29T15:59:34.234839+00:00"
-  },
-  {
-   "title": "Bandhan Bank detects cyber security incident, takes necessary steps",
-   "at": "2026-12-29T15:59:34.234840+00:00"
-  },
-  {
-   "title": "Budget 2027: A New Income Tax Law Kicked In This Year. What Changed, And What Could Change Next",
-   "at": "2026-12-29T15:59:34.234841+00:00"
-  },
-  {
-   "title": "Trump Announces Dec 31 Russia-Ukraine Ceasefire, Final 1,400 POW Swap In Belarus",
-   "at": "2026-12-29T15:59:34.234842+00:00"
-  },
-  {
-   "title": "Halwais, Soft Drink Makers Can Now Hold 30 Days Of Sugar, With One Condition",
-   "at": "2026-12-29T15:59:34.234843+00:00"
-  },
-  {
-   "title": "'All These Attacks Were Preventable': Maharashtra Cyber Chief On Rs 500-Crore Bank Heists",
-   "at": "2026-12-29T15:59:34.234844+00:00"
-  },
-  {
-   "title": "Mumbai Traffic Police Extends E-Challan Amnesty Scheme Till Jan 31: Check How To Get 20% Off",
-   "at": "2026-12-29T15:59:34.234846+00:00"
-  },
   {
    "title": "Telecom firm ordered to pay for unfair mobile bill",
    "at": "2026-12-29T17:34:05.670440+00:00",
@@ -5521,10 +4989,188 @@
   {
    "title": "Chartered Speed files for ₹600-crore IPO",
    "at": "2027-01-01T13:59:26.914069+00:00"
+  },
+  {
+   "title": "Check your Sovereign Gold Bond dates for early exit in January 2027",
+   "at": "2027-01-01T16:05:58.913504+00:00",
+   "headline": true
+  },
+  {
+   "title": "RBI launches digital tools to simplify compliance and track unclaimed bank deposits",
+   "at": "2027-01-01T16:05:58.914042+00:00",
+   "headline": true
+  },
+  {
+   "title": "Government proposes linking vehicle third-party insurance premiums to your traffic violations",
+   "at": "2027-01-01T16:05:58.914594+00:00",
+   "headline": true
+  },
+  {
+   "title": "Book tickets for the Chennai Test match through District by Zomato",
+   "at": "2027-01-01T16:05:58.915105+00:00",
+   "headline": true
+  },
+  {
+   "title": "Government consumer helpline helps recover money stuck in refunds",
+   "at": "2027-01-01T16:05:58.915638+00:00",
+   "headline": true
+  },
+  {
+   "title": "National Stock Exchange sets date for third quarter financial results announcement",
+   "at": "2027-01-01T16:05:58.916695+00:00",
+   "headline": true
+  },
+  {
+   "title": "Maharashtra cyber police arrest student in connection with bank data breach",
+   "at": "2027-01-01T16:05:58.917245+00:00",
+   "headline": true
+  },
+  {
+   "title": "Reserve Bank of India appoints new Executive Director for financial market operations",
+   "at": "2027-01-01T16:05:58.917823+00:00",
+   "headline": true
+  },
+  {
+   "title": "Record date fixed for JSW Energy and GE Power demerger",
+   "at": "2027-01-01T16:05:58.918355+00:00",
+   "headline": true
+  },
+  {
+   "title": "Avenue Supermarts to announce December quarter earnings on January 9",
+   "at": "2027-01-01T16:05:58.918904+00:00",
+   "headline": true
+  },
+  {
+   "title": "Sebi clears Rs 1,500-cr IPOs of Royal Chain, Shreejikrupa Project",
+   "at": "2027-01-01T16:05:58.919002+00:00"
+  },
+  {
+   "title": "Wall Street's 2026 report card: Fourth straight year of gains, but a rocky finish",
+   "at": "2027-01-01T16:05:58.919005+00:00"
+  },
+  {
+   "title": "Canara, PNB global business up 16.3% and 13.6% in Q3FY27",
+   "at": "2027-01-01T16:05:58.919006+00:00"
+  },
+  {
+   "title": "$167 b flowed into India via FCNR(B), ECB, OFCB routes under RBI’s swap facility",
+   "at": "2027-01-01T16:05:58.919008+00:00"
+  },
+  {
+   "title": "Break Traffic Rules, Pay More: Govt Proposes Challan-Linked Motor Insurance Premiums",
+   "at": "2027-01-01T16:05:58.919010+00:00"
+  },
+  {
+   "title": "IRCONPatel Infra JV Bags Around Rs 920 Crore Ahmedabad Metro Order; IRCON Holds 51% Stake",
+   "at": "2027-01-01T16:05:58.919011+00:00"
+  },
+  {
+   "title": "Sivaramakrishnan Makes U-Turn On Commentary Exit After Racism Row, Sends Request To BCCI",
+   "at": "2027-01-01T16:05:58.919013+00:00"
+  },
+  {
+   "title": "Virginia To Kansas: Five US States Declare AI-Driven Cyberattacks; What’s Disrupted, Whose Data Is At Risk?",
+   "at": "2027-01-01T16:05:58.919014+00:00"
+  },
+  {
+   "title": "TVS Motor Total Dispatches Jump 27% To 6.10 Lakh Units In December, EV Sales Surge 83%",
+   "at": "2027-01-01T16:05:58.919015+00:00"
+  },
+  {
+   "title": "Irandu Vaanam Box Office: Vishnu Vishal-Mamitha Baiju Film Nears Rs 100 Crore Gross",
+   "at": "2027-01-01T16:05:58.919017+00:00"
+  },
+  {
+   "title": "Trump Signs NASA Law Backing Moon Base, ISS Extension; What It Means For India",
+   "at": "2027-01-01T16:05:58.919018+00:00"
+  },
+  {
+   "title": "Upcoming IPOs: SEBI Approves Royal Chain, Shreejikrupa Project To Raise Rs 1,500-Crore Via Public Issues",
+   "at": "2027-01-01T16:05:58.919019+00:00"
+  },
+  {
+   "title": "Al Nassr Vs Al Hilal Live Streaming: When And Where To Watch Cristiano Ronaldo's Saudi Pro League Match?",
+   "at": "2027-01-01T16:05:58.919021+00:00"
+  },
+  {
+   "title": "Upcoming IPOs in 2027: Royal Chain, Shreejikrupa Project get SEBI nod to raise ₹1,500 cr; key details of both issues",
+   "at": "2027-01-01T16:05:58.919022+00:00"
+  },
+  {
+   "title": "IRCON International shares to be in focus as JV bags ₹920 crore Gujarat Metro order; stock down 71% from peak",
+   "at": "2027-01-01T16:05:58.919023+00:00"
+  },
+  {
+   "title": "Centre revives fortnightly sugar quota, allocates 13 lakh tonnes for first half of January",
+   "at": "2027-01-01T16:05:58.919025+00:00"
+  },
+  {
+   "title": "New year starts on lacklustre note for Sensex, Nifty",
+   "at": "2027-01-01T16:05:58.919026+00:00"
+  },
+  {
+   "title": "SEBI scraps additional disclosure norms for FPIs with immediate effect",
+   "at": "2027-01-01T16:05:58.919027+00:00"
+  },
+  {
+   "title": "Waking up dormant demat a/cs: A lighter touch, not a looser one",
+   "at": "2027-01-01T16:05:58.919029+00:00"
+  },
+  {
+   "title": "BSE corners a third of index options premium turnover in 2026",
+   "at": "2027-01-01T16:05:58.919030+00:00"
+  },
+  {
+   "title": "QSF pays ₹27.63 lakh to settle FPI disclosure case with SEBI",
+   "at": "2027-01-01T16:05:58.919031+00:00"
+  },
+  {
+   "title": "Sovereign Gold Bonds early redemption in January 2027: Is your bond on the list? Check dates and deadlines",
+   "at": "2027-01-01T16:05:58.919032+00:00"
+  },
+  {
+   "title": "RBI launches four digital initiatives to ease compliance, improve access to financial information",
+   "at": "2027-01-01T16:05:58.919033+00:00"
+  },
+  {
+   "title": "Govt proposes linking third-party motor insurance premium rates to traffic violations",
+   "at": "2027-01-01T16:05:58.919035+00:00"
+  },
+  {
+   "title": "India vs Australia Chennai Test: How To Book Tickets, Prices And Stadium Entry Rules",
+   "at": "2027-01-01T16:05:58.919036+00:00"
+  },
+  {
+   "title": "Is Your Refund Stuck? Govt's 1915 Helpline Recovers Rs 165 Crore: How New SAJAG Dashboard Helps Consumers",
+   "at": "2027-01-01T16:05:58.919037+00:00"
+  },
+  {
+   "title": "Relief For Foreign Investors: SEBI Lifts Purchase Freezes, Scraps Additional Disclosure Norms For FPIs",
+   "at": "2027-01-01T16:05:58.919039+00:00"
+  },
+  {
+   "title": "NSE Q3 Results: Date, Dividend News, Earnings Call, Trading Window And More",
+   "at": "2027-01-01T16:05:58.919040+00:00"
+  },
+  {
+   "title": "SBI Data Breach: Maharashtra Cyber Police Arrests 20-Year-Old Student, Telegram Link Under Probe",
+   "at": "2027-01-01T16:05:58.919041+00:00"
+  },
+  {
+   "title": "Who Is Reeny Ajith? RBI’s New Executive Director To Oversee Financial Market Operations",
+   "at": "2027-01-01T16:05:58.919042+00:00"
+  },
+  {
+   "title": "JSW Energy-GE Power Demerger Effective Jan 1, Record Date Fixed On Jan 15 : What Will Shareholders Get?",
+   "at": "2027-01-01T16:05:58.919044+00:00"
+  },
+  {
+   "title": "Avenue Supermarts Q3 results: DMart to declare December quarter earnings on January 9; stock down 41% from peak",
+   "at": "2027-01-01T16:05:58.919045+00:00"
   }
  ],
  "edition": {
   "day": "2027-01-01",
-  "read": 283
+  "read": 319
  }
 }
