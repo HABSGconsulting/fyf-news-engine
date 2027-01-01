@@ -1,91 +1,6 @@
 {
   "runs": [
     {
-      "run_id": "2026-11-11T18:27:47.786148+05:30",
-      "status": "ok",
-      "posts_published": 1,
-      "policy_published": 1,
-      "items_seen": 3,
-      "items_evaluated": 1,
-      "items_skipped": 2,
-      "views_filtered": 0,
-      "more_reads": 0,
-      "learn_links_matched": 0,
-      "policy_seen": 7,
-      "policy_evaluated": 7,
-      "policy_skipped": 6,
-      "items_detail": [
-        {
-          "title": "Your HDFC Bank loan EMI may rise following 5-15 bps MCLR hike",
-          "score": 9,
-          "gate": "Impact post + Premium + Blog",
-          "content_type": "news",
-          "persona": "retail_borrower",
-          "category": "macro",
-          "actionability": 2,
-          "behavioral_risk": "medium"
-        }
-      ],
-      "policy_detail": [
-        {
-          "title": "NHAI bans Bijwasan toll collection agency for one month due to misconduct with road users.",
-          "score": 3,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Road Transport and Highways",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        },
-        {
-          "title": "Conclusion of Special Campaign 6.0 regarding institutionalizing cleanliness and clearing pendency.",
-          "score": 2,
-          "gate": "Skip entirely",
-          "ministry": "Department of Drinking Water and Sanitation",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        },
-        {
-          "title": "DGFT bans export of lithium-ion battery black mass to promote domestic recycling and critical mineral recovery.",
-          "score": 7,
-          "gate": "Policy Desk",
-          "ministry": "Directorate General of Foreign Trade",
-          "horizon": "Cyclical (1-3Y)",
-          "material": false
-        },
-        {
-          "title": "Vice President attends 105th Foundation Day of Tamilnad Mercantile Bank.",
-          "score": 1,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Finance",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        },
-        {
-          "title": "Vice President attends Platinum Jubilee celebration of V.O. Chidambaram College.",
-          "score": 1,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Education",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        },
-        {
-          "title": "Central Bureau of Narcotics busts illicit mephedrone laboratory in Mau, Uttar Pradesh.",
-          "score": 3,
-          "gate": "Skip entirely",
-          "ministry": "Central Bureau of Narcotics",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        },
-        {
-          "title": "Bureau of Energy Efficiency organizes webinar and awareness activities during BRICS Sustainable Lifestyle Week.",
-          "score": 2,
-          "gate": "Skip entirely",
-          "ministry": "Bureau of Energy Efficiency",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        }
-      ]
-    },
-    {
       "run_id": "2026-11-11T21:09:53.999414+05:30",
       "status": "ok",
       "posts_published": 3,
@@ -35679,6 +35594,92 @@
       "ai": {
         "call gemini-3.5-flash-lite": 5
       },
+      "desk_notes": 4
+    },
+    {
+      "run_id": "2027-01-01T09:34:19.099546+05:30",
+      "status": "ok",
+      "posts_published": 4,
+      "policy_published": 0,
+      "items_seen": 43,
+      "items_evaluated": 5,
+      "items_skipped": 21,
+      "views_filtered": 15,
+      "learn_links_matched": 0,
+      "policy_seen": 0,
+      "policy_evaluated": 0,
+      "policy_skipped": 0,
+      "repeats_dropped": 13,
+      "items_detail": [
+        {
+          "title": "Steps to ensure your loan is officially closed after final payment",
+          "score": 8,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "retail_borrower",
+          "category": null,
+          "actionability": 2,
+          "behavioral_risk": "medium"
+        },
+        {
+          "title": "New Income Tax Act 2025 applies to your tax filing this year",
+          "score": 9,
+          "gate": "Impact post + Premium + Blog",
+          "content_type": "news",
+          "persona": "salaried_taxpayer",
+          "category": "taxation",
+          "actionability": 1,
+          "behavioral_risk": "medium"
+        },
+        {
+          "title": "Domestic airlines get relief as ATF prices fall for second month",
+          "score": 8,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "business_owner",
+          "category": "macro",
+          "actionability": 0,
+          "behavioral_risk": null
+        },
+        {
+          "title": "IRCTC and Kama Holdings set January 1 as record date for corporate actions",
+          "score": 8,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "long_term_investor",
+          "category": "performance",
+          "actionability": 1,
+          "behavioral_risk": "medium"
+        },
+        {
+          "title": "New trade rules in China may impact several Indian business sectors",
+          "score": 8,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "long_term_investor",
+          "category": "macro",
+          "actionability": 1,
+          "behavioral_risk": "medium"
+        }
+      ],
+      "policy_detail": [],
+      "queued_news": 0,
+      "queued_policy": 0,
+      "ai": {
+        "call gemini-3.5-flash-lite": 9,
+        "bad_reply gemini-3.5-flash-lite": 6,
+        "call gemini-3.1-flash-lite": 3
+      },
+      "quarantined": [
+        {
+          "title": "IRCTC and Kama Holdings set January 1 as record date for corporate actions",
+          "reasons": [
+            "public issue of one company: record date"
+          ],
+          "source": "https://www.livemint.com/market/stock-market-news/dividend-buyback-record-date-today-1st-january-2027-irctc-kama-holdings-check-details-history-11798771642865.html",
+          "story": "20270101-0932-irctc-and-kama-holdings-set-january-1-as"
+        }
+      ],
       "desk_notes": 4
     }
   ]
