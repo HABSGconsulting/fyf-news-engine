@@ -1,23 +1,6 @@
 {
   "runs": [
     {
-      "run_id": "2026-11-13T02:35:28.663516+05:30",
-      "status": "ok",
-      "posts_published": 0,
-      "policy_published": 0,
-      "items_seen": 2,
-      "items_evaluated": 0,
-      "items_skipped": 1,
-      "views_filtered": 0,
-      "more_reads": 1,
-      "learn_links_matched": 0,
-      "policy_seen": 0,
-      "policy_evaluated": 0,
-      "policy_skipped": 0,
-      "items_detail": [],
-      "policy_detail": []
-    },
-    {
       "run_id": "2026-11-13T03:24:55.128945+05:30",
       "status": "skipped",
       "posts_published": 0,
@@ -36532,6 +36515,126 @@
         "call gemini-3.5-flash-lite": 8
       },
       "desk_notes": 6
+    },
+    {
+      "run_id": "2027-01-02T18:10:25.709476+05:30",
+      "status": "ok",
+      "posts_published": 3,
+      "policy_published": 2,
+      "items_seen": 24,
+      "items_evaluated": 3,
+      "items_skipped": 14,
+      "views_filtered": 5,
+      "learn_links_matched": 0,
+      "policy_seen": 7,
+      "policy_evaluated": 7,
+      "policy_skipped": 5,
+      "repeats_dropped": 3,
+      "items_detail": [
+        {
+          "title": "Travel between India and the Gulf faces disruptions",
+          "score": 6,
+          "gate": "Impact post",
+          "content_type": "news",
+          "persona": "salaried_taxpayer",
+          "category": "macro",
+          "actionability": 0,
+          "behavioral_risk": null
+        },
+        {
+          "title": "Ras Laffan Port suspends operations amid direct threat",
+          "score": 8,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "long_term_investor",
+          "category": "macro",
+          "actionability": 1,
+          "behavioral_risk": "low"
+        },
+        {
+          "title": "Yes Bank sets meeting date for bank merger and capital infusion",
+          "score": 9,
+          "gate": "Impact post + Premium + Blog",
+          "content_type": "news",
+          "persona": "long_term_investor",
+          "category": null,
+          "actionability": 2,
+          "behavioral_risk": "medium"
+        }
+      ],
+      "policy_detail": [
+        {
+          "title": "",
+          "score": 1,
+          "effect": "",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "CRCS Declares Six Directors of Two Multi-State Cooperatives Vacant",
+          "score": 6,
+          "effect": "institution",
+          "gate": "Policy Desk",
+          "ministry": "Ministry of Finance",
+          "horizon": "Immediate",
+          "material": false
+        },
+        {
+          "title": "",
+          "score": 3,
+          "effect": "",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "",
+          "score": 2,
+          "effect": "",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "",
+          "score": 4,
+          "effect": "",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "",
+          "score": 2,
+          "effect": "",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "BIS issues India's first quality standard for school shoes",
+          "score": 6,
+          "effect": "must_do",
+          "gate": "Policy Desk",
+          "ministry": "\u0909\u092a\u092d\u094b\u0915\u094d\u0924\u093e \u0915\u093e\u0930\u094d\u092f, \u0916\u093e\u0926\u094d\u092f \u090f\u0935\u0902 \u0938\u093e\u0930\u094d\u0935\u091c\u0928\u093f\u0915 \u0935\u093f\u0924\u0930\u0923 \u092e\u0902\u0924\u094d\u0930\u093e\u0932\u092f",
+          "horizon": "Immediate",
+          "material": false
+        }
+      ],
+      "queued_news": 0,
+      "queued_policy": 0,
+      "ai": {
+        "call gemini-3.5-flash-lite": 7,
+        "503 gemini-3.5-flash-lite": 1,
+        "call gemini-3.1-flash-lite": 1
+      },
+      "desk_notes": 9
     }
   ]
 }

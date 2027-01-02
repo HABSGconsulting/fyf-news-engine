@@ -1,302 +1,8 @@
 {
  "news": [],
  "policy": [],
- "desk": [
-  {
-   "url": "20270102-1618-your-flights-to-the-middle-east-may-be",
-   "title": "Your flights to the Middle East may be affected by cancellations",
-   "facts": "Your flights to the Middle East may be affected by cancellations\nSeveral airlines have cancelled their flights following US-Israeli strikes on Iran. This sudden disruption has raised questions about what happens to booked flight tickets and refund options for travellers.\nSeveral airlines have cancelled their flight services following recent strikes.\nTravellers holding flight tickets to or through the Middle East.\nCancellations follow US-Israeli strikes on Iran.\nMultiple airlines have halted services.\nYour travel plans may get delayed or cancelled, requiring you to look into refunds or alternative arrangements with airlines.",
-   "queued_at": "2027-01-02T10:50:26.940862+00:00",
-   "attempts": 1
-  },
-  {
-   "url": "20270102-1618-delhi-metro-yellow-line-faces-delay-as-services",
-   "title": "Delhi Metro Yellow Line faces delay as services hit",
-   "facts": "Delhi Metro Yellow Line faces delay as services hit\nDelhi Metro's Yellow Line faced delay on Saturday. Services were hit for three hours. Commuters experienced slow movement and longer waiting times.\nServices on the Delhi Metro Yellow Line faced delays on Saturday.\nDaily commuters using the Delhi Metro Yellow Line.\nAffected line: Yellow Line\nDuration: Three hours\nDay: Saturday\nTravel plans for the day get disrupted, requiring commuters to find alternate transport.\n3: hours of service disruption",
-   "queued_at": "2027-01-02T10:50:26.940885+00:00",
-   "attempts": 1
-  },
-  {
-   "url": "20270102-1618-us-suspends-transit-support-through-hormuz-after-strikes",
-   "title": "US suspends transit support through Hormuz after strikes",
-   "facts": "US suspends transit support through Hormuz after strikes\nIran strikes resumed, prompting the United States to suspend transit support for the Hormuz chokepoint. Shipowners were told that safety of crews or vessels cannot be guaranteed.\nShipowners have been told that transit support through the chokepoint is suspended following renewed strikes.\nExporters, importers, and businesses reliant on global shipping routes.\nLocation: Hormuz chokepoint\nReason: Resumption of strikes\nDecision: Transit support suspended\nDisruptions in major shipping lanes can increase transport costs and influence inflation.",
-   "queued_at": "2027-01-02T10:50:26.940890+00:00",
-   "attempts": 1
-  },
-  {
-   "url": "20270102-1618-telecom-sector-submits-budget-proposals-on-5g-and",
-   "title": "Telecom sector submits Budget proposals on 5G and satellite internet",
-   "facts": "Telecom sector submits Budget proposals on 5G and satellite internet\nThe Cellular Operators Association of India has submitted its proposal outlining what telecom companies want on 5G, satellite internet, and levies ahead of Budget 2027.\nThe Cellular Operators Association of India has submitted its proposals for the upcoming Budget.\nAnyone using mobile networks, 5G services, or satellite internet.\nBody: Cellular Operators Association of India\nFocus areas: 5G, satellite internet, levies\nEvent: Budget 2027 submissions\nBudget decisions on levies and spectrum rules can shape the cost and reach of digital services for households.",
-   "queued_at": "2027-01-02T10:50:26.940895+00:00",
-   "attempts": 1
-  }
- ],
+ "desk": [],
  "recent_titles": [
-  {
-   "title": "Three companies make their stock market debut on the NSE and BSE",
-   "at": "2026-12-30T11:19:50.926043+00:00",
-   "headline": true
-  },
-  {
-   "title": "MoveInSync Technology Solutions files papers for a new IPO",
-   "at": "2026-12-30T11:19:50.926671+00:00",
-   "headline": true
-  },
-  {
-   "title": "SEBI chief says IPOs should focus on business growth, not just debt",
-   "at": "2026-12-30T11:19:50.927363+00:00",
-   "headline": true
-  },
-  {
-   "title": "Save up to 50% on your pending traffic fines in two states",
-   "at": "2026-12-30T11:19:50.928238+00:00",
-   "headline": true
-  },
-  {
-   "title": "Jharkhand government transfers ₹2,500 aid to eligible women",
-   "at": "2026-12-30T11:19:50.929001+00:00",
-   "headline": true
-  },
-  {
-   "title": "Guru Randhawa Apologises After Backlash Over 'AI-Generated' Photo With Guru Nanak, Deletes Post",
-   "at": "2026-12-30T11:19:50.929264+00:00"
-  },
-  {
-   "title": "'This Is Negligence': Ramya Demands Independent Probe Into Forest Fires At Bandipur, Nagarahole",
-   "at": "2026-12-30T11:19:50.929269+00:00"
-  },
-  {
-   "title": "Personal Finance Changes From January 2027: Top 5 Changes That Will Impact Your ITR, Credit Card Spending",
-   "at": "2026-12-30T11:19:50.929272+00:00"
-  },
-  {
-   "title": "Turkey Tweaks Free-Float Rules to Appease MSCI, Protect Status",
-   "at": "2026-12-30T11:19:50.929276+00:00"
-  },
-  {
-   "title": "Quick Heal shares hit 5% lower circuit after 131% rally: What's triggering the latest sell-off in cybersecurity stock?",
-   "at": "2026-12-30T11:19:50.929278+00:00"
-  },
-  {
-   "title": "Smallcap realty stock tanks 24% in 6 days despite 55-60% revenue, PAT growth outlook in FY27, ₹20K cr project pipeline",
-   "at": "2026-12-30T11:19:50.929281+00:00"
-  },
-  {
-   "title": "Jio Platforms shares up 22.6% from IPO price - HDFC Sec sees 18% upside in Reliance Industries arm | Should you buy?",
-   "at": "2026-12-30T11:19:50.929283+00:00"
-  },
-  {
-   "title": "Indian Condom Maker Erases $1.4 Billion on Derivatives Debut",
-   "at": "2026-12-30T11:19:50.929284+00:00"
-  },
-  {
-   "title": "This Aditya Birla group stock jumps 6% after 5% fall in a month | Buy, sell or hold? Check target price, returns",
-   "at": "2026-12-30T11:19:50.929286+00:00"
-  },
-  {
-   "title": "BSE shares plunge 4% to one-week low, but remain on track for fourth annual gain, up 55% in 2026: What drove the rally?",
-   "at": "2026-12-30T11:19:50.929288+00:00"
-  },
-  {
-   "title": "Laurus Labs shares crash 9%: What's driving pharma stock lower today after multibagger return of 135% in 2026?",
-   "at": "2026-12-30T11:19:50.929289+00:00"
-  },
-  {
-   "title": "Kaynes Technology share price crashes 10% to 52-week low; stock down 40% in 2026 | What's weighing on the stock?",
-   "at": "2026-12-30T11:19:50.929291+00:00"
-  },
-  {
-   "title": "IIFL Finance gets interim tax relief, but re-rating triggers remain scarce",
-   "at": "2026-12-30T11:19:50.929293+00:00"
-  },
-  {
-   "title": "DMart stock analysis: What lies ahead for Radhakishan Damani-led Avenue Supermarts and why it's facing stiff competition",
-   "at": "2026-12-30T11:19:50.929294+00:00"
-  },
-  {
-   "title": "Last stock split of 2026! This small-cap multibagger stock hits 5% lower circuit on record date | Check ratio, returns",
-   "at": "2026-12-30T11:19:50.929296+00:00"
-  },
-  {
-   "title": "Sun TV Network share price surges 7%; stock still down 15% in a month | Can bulls regain control? What lies ahead?",
-   "at": "2026-12-30T11:19:50.929300+00:00"
-  },
-  {
-   "title": "Avenue Supermarts share price rebounds 2% after 20% fall in 6 months: Is Radhakishan Damani's DMart set for comeback?",
-   "at": "2026-12-30T11:19:50.929301+00:00"
-  },
-  {
-   "title": "Gold vs Silver vs Copper price prediction 2027: Which metal's rate may outperform others on MCX? Experts forecast",
-   "at": "2026-12-30T11:19:50.929303+00:00"
-  },
-  {
-   "title": "Gold prices crash over 36% from Jan 2026 record high: Can rates bounce back in 2027? Forecast by expert",
-   "at": "2026-12-30T11:19:50.929304+00:00"
-  },
-  {
-   "title": "Trent share price: Tata group stock jumps 3%; trades above all key moving averages, signals fresh breakout, says analyst",
-   "at": "2026-12-30T11:19:50.929306+00:00"
-  },
-  {
-   "title": "Cupid shares: Multibagger stock hits 20% lower circuit despite Sensex, Nifty rally | What should investors do?",
-   "at": "2026-12-30T11:19:50.929308+00:00"
-  },
-  {
-   "title": "Expiring IPO Lockups Trigger 40% Drops for Three HK Stocks",
-   "at": "2026-12-30T11:19:50.929309+00:00"
-  },
-  {
-   "title": "Ambuja Cement shares jump 4% today after 40% fall in 2026 | Experts remain bullish; check target, returns",
-   "at": "2026-12-30T11:19:50.929311+00:00"
-  },
-  {
-   "title": "Ashoka Buildcon share price jumps 9% on ₹2,758 crore order win, but stock down 37% in 2026 | experts decode key levels",
-   "at": "2026-12-30T11:19:50.929313+00:00"
-  },
-  {
-   "title": "PSU dividend stock alert: Indian Oil record date today; IRCON, RVNL set deadlines for Dec 31 - Amount, stock returns",
-   "at": "2026-12-30T11:19:50.929314+00:00"
-  },
-  {
-   "title": "IRCTC dividend 2026 record date: When to buy railway share to get highest-ever payout post stock split; Amount, deadline",
-   "at": "2026-12-30T11:19:50.929316+00:00"
-  },
-  {
-   "title": "Sandisk shares have crashed 70% from their peak | Is it time to buy the dip?",
-   "at": "2026-12-30T11:19:50.929318+00:00"
-  },
-  {
-   "title": "IRFC GST notice tax demand cut to ₹50,000 from ₹397 crore; stock rises 3%: Buy, sell or hold before Budget 2027?",
-   "at": "2026-12-30T11:19:50.929319+00:00"
-  },
-  {
-   "title": "Why are Physicswallah shares rising today? Edutech stock jumps 4% after key acquisition | Check details, stock returns",
-   "at": "2026-12-30T11:19:50.929321+00:00"
-  },
-  {
-   "title": "Jio Financial Services shares: 10% dip in one month! Reliance Group stock jumps after this IRDAI approval; buy or wait?",
-   "at": "2026-12-30T11:19:50.929322+00:00"
-  },
-  {
-   "title": "Dixon Tech share price crashes to lower circuit after scrapping HKC JV; shares down 12% in a week | Is more pain ahead?",
-   "at": "2026-12-30T11:19:50.929324+00:00"
-  },
-  {
-   "title": "Sensex today | Stock Market Live: Sensex down 500 pts, Nifty trades at 25,100; BSE, Jio Finance top losers",
-   "at": "2026-12-30T11:19:50.929326+00:00"
-  },
-  {
-   "title": "From West Asia war to weak rupee: Five factors that battered Indian markets in 2026",
-   "at": "2026-12-30T11:19:50.929327+00:00"
-  },
-  {
-   "title": "HDFC Bank shares dip around 2%",
-   "at": "2026-12-30T11:19:50.929329+00:00"
-  },
-  {
-   "title": "Today’s Gold Rate in India December 30: Gold prices down in Delhi, Mumbai, Kolkata, Chennai, Bengaluru",
-   "at": "2026-12-30T11:19:50.929333+00:00"
-  },
-  {
-   "title": "Today’s Gold Rate in India December 30: Gold prices down in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur",
-   "at": "2026-12-30T11:19:50.929335+00:00"
-  },
-  {
-   "title": "Sensex falls 277 points, Nifty slips below 25,200 as markets reverse morning gains",
-   "at": "2026-12-30T11:19:50.929336+00:00"
-  },
-  {
-   "title": "Mamaearth parent Honasa to take control of Fang Oral with ₹85-crore stake purchase",
-   "at": "2026-12-30T11:19:50.929338+00:00"
-  },
-  {
-   "title": "Supreet Chemicals shares list at 9.15% premium on BSE after strong IPO subscription",
-   "at": "2026-12-30T11:19:50.929340+00:00"
-  },
-  {
-   "title": "Dixon shares trim sharp losses after HKC venture ends",
-   "at": "2026-12-30T11:19:50.929341+00:00"
-  },
-  {
-   "title": "Krishna Buildspace shares list at nearly 3% premium over IPO price on BSE",
-   "at": "2026-12-30T11:19:50.929343+00:00"
-  },
-  {
-   "title": "GIFT City’s treasury business surges 131% in a year; Bosch, AdaniConneX, NMDC among fresh entrants",
-   "at": "2026-12-30T11:19:50.929344+00:00"
-  },
-  {
-   "title": "Sagar Defence Engineering shares list at 7.1% premium over IPO price",
-   "at": "2026-12-30T11:19:50.929346+00:00"
-  },
-  {
-   "title": "Rupee falls 2 paise to 93.65 against dollar as geopolitical tensions weigh",
-   "at": "2026-12-30T11:19:50.929347+00:00"
-  },
-  {
-   "title": "Gold faces biggest annual decline since 2013, down over 17% this year",
-   "at": "2026-12-30T11:19:50.929349+00:00"
-  },
-  {
-   "title": "Sensex up 533 points as Trent leads gains",
-   "at": "2026-12-30T11:19:50.929351+00:00"
-  },
-  {
-   "title": "Rupee records steepest weekly fall since mid-September",
-   "at": "2026-12-30T11:19:50.929352+00:00"
-  },
-  {
-   "title": "Rupee lingers near one-month low as dollar climbs, oil firms step up bids",
-   "at": "2026-12-30T11:19:50.929354+00:00"
-  },
-  {
-   "title": "Softer oil, US yields buoy India bonds ahead of New Year",
-   "at": "2026-12-30T11:19:50.929355+00:00"
-  },
-  {
-   "title": "Rupee dips 2 paise to 93.65 against US dollar in early trade",
-   "at": "2026-12-30T11:19:50.929357+00:00"
-  },
-  {
-   "title": "China issues $6 billion in special bonds for goods trade-in funds",
-   "at": "2026-12-30T11:19:50.929359+00:00"
-  },
-  {
-   "title": "South Korea blocks Naver's $11 billion takeover of crypto exchange operator",
-   "at": "2026-12-30T11:19:50.929361+00:00"
-  },
-  {
-   "title": "Want to Rely Less on Your Monthly Salary? Take the 20% Expense Challenge in 2027",
-   "at": "2026-12-30T11:19:50.929362+00:00"
-  },
-  {
-   "title": "Tata Motors PV and TCS among 6 Tata group stocks that fell over 20% in 2026. How many do you own?",
-   "at": "2026-12-30T11:19:50.929364+00:00"
-  },
-  {
-   "title": "Best performing mutual funds in India in last 1 year, all top 5 schemes from healthcare sector | check returns in 2026",
-   "at": "2026-12-30T11:19:50.929366+00:00"
-  },
-  {
-   "title": "IPO Listing LIVE: Supreet Chemicals, Sagar Defence, Krishna Buildspace Shares Debut at Premium",
-   "at": "2026-12-30T11:19:50.929367+00:00"
-  },
-  {
-   "title": "Nexus Ventures, Qualcomm-backed MoveInSync Technology Solutions files IPO papers",
-   "at": "2026-12-30T11:19:50.929369+00:00"
-  },
-  {
-   "title": "IPOs must fund business growth, not merely pare debt: SEBI chief",
-   "at": "2026-12-30T11:19:50.929370+00:00"
-  },
-  {
-   "title": "Traffic e-challan pending? Maharashtra, Kerala offer up to 50% off till January 31, 2027; Check if you qualify now",
-   "at": "2026-12-30T11:19:50.929372+00:00"
-  },
-  {
-   "title": "Maiya Samman Yojana: ₹2,500 payment update, which Jharkhand districts have received the money and how to check status",
-   "at": "2026-12-30T11:19:50.929374+00:00"
-  },
   {
    "title": "Key changes to mutual fund rules you should know",
    "at": "2026-12-30T13:12:19.969071+00:00",
@@ -5028,10 +4734,121 @@
   {
    "title": "Budget 2027: What Telecom Companies Want On 5G, Satellite Internet And Levies",
    "at": "2027-01-02T10:50:01.600565+00:00"
+  },
+  {
+   "title": "Travel between India and the Gulf faces disruptions",
+   "at": "2027-01-02T12:39:46.026301+00:00",
+   "headline": true
+  },
+  {
+   "title": "Ras Laffan Port suspends operations amid direct threat",
+   "at": "2027-01-02T12:39:46.026851+00:00",
+   "headline": true
+  },
+  {
+   "title": "Yes Bank sets meeting date for bank merger and capital infusion",
+   "at": "2027-01-02T12:39:46.027741+00:00",
+   "headline": true
+  },
+  {
+   "title": "Iran War Live Updates: Khamenei, IRGC Chief Killed, Says Israeli Media; Tehran Denies",
+   "at": "2027-01-02T12:39:46.027831+00:00"
+  },
+  {
+   "title": "Mojtaba Khamenei, IRGC Chief Ahmad Vahidi Killed In Mashhad Strike, Israeli Media Reports",
+   "at": "2027-01-02T12:39:46.027834+00:00"
+  },
+  {
+   "title": "Oil At $70 Or $110? Mirae Asset's Three Scenarios That Will Decide India's 2027",
+   "at": "2027-01-02T12:39:46.027835+00:00"
+  },
+  {
+   "title": "Mojtaba Khamenei Survived US-Israeli Strike, Araghchi Tells Regional Leaders: Report",
+   "at": "2027-01-02T12:39:46.027837+00:00"
+  },
+  {
+   "title": "Farah Khan Opens Up About Legal Troubles, Says 13 FIRs Were Filed Against Her Over The Years",
+   "at": "2027-01-02T12:39:46.027839+00:00"
+  },
+  {
+   "title": "'Crushing Response': Pezeshkian Defies MOAB Strike, But No Word On Mojtaba Khamenei's Fate",
+   "at": "2027-01-02T12:39:46.027841+00:00"
+  },
+  {
+   "title": "Iran Says Minab School, Where US Strike Killed Over 150 Children Last Year, Was Hit Again",
+   "at": "2027-01-02T12:39:46.027843+00:00"
+  },
+  {
+   "title": "Upcoming Smartphone Launches In India: Xiaomi, Redmi, iQOO And Oppo Expected To Unveil New Phones Next Week",
+   "at": "2027-01-02T12:39:46.027845+00:00"
+  },
+  {
+   "title": "Can WhatsApp Read Your Private Chats? New Study Reveals What The App Can Track",
+   "at": "2027-01-02T12:39:46.027847+00:00"
+  },
+  {
+   "title": "Flying To Dubai, Doha Or Riyadh? Which Airlines Are Cancelling And How To Get A Refund",
+   "at": "2027-01-02T12:39:46.027848+00:00"
+  },
+  {
+   "title": "Malaika Arora Welcomes 2027 With A Nostalgic Glimpse Into Her 'Months Well Spent'",
+   "at": "2027-01-02T12:39:46.027850+00:00"
+  },
+  {
+   "title": "In Ajit Doval’s Team: Vikram Misri Named Additional NSA Days After Foreign Secretary Exit",
+   "at": "2027-01-02T12:39:46.027852+00:00"
+  },
+  {
+   "title": "Jaideep Ahlawat Praises Shah Rukh Khan For His Special Gesture Before Joining King Cast",
+   "at": "2027-01-02T12:39:46.027853+00:00"
+  },
+  {
+   "title": "Gippy Grewal's Warning 3 Teaser Promises Bloodshed, Action And A Bigger Revenge Saga",
+   "at": "2027-01-02T12:39:46.027855+00:00"
+  },
+  {
+   "title": "Stocks to buy next week with up to 17% upside potential - Milky Mist, Urban Co, Bajaj Auto | Check target, stop loss",
+   "at": "2027-01-02T12:39:46.027857+00:00"
+  },
+  {
+   "title": "Honasa nearly doubles; Lenskart, Meesho, Nykaa gain up to 64%: What’s next for new-age stocks in 2027? Jefferies decodes",
+   "at": "2027-01-02T12:39:46.027858+00:00"
+  },
+  {
+   "title": "Nifty prediction for Monday: Experts see bearish trend continuing, flag downside risk to 24,300",
+   "at": "2027-01-02T12:39:46.027876+00:00"
+  },
+  {
+   "title": "US-Iran war, Dubai strikes rattle oil markets: Will higher crude prices hurt OMC stocks? What do experts say?",
+   "at": "2027-01-02T12:39:46.027878+00:00"
+  },
+  {
+   "title": "India better prepared for fresh Gulf flare-up with oil stocks and higher domestic LPG output",
+   "at": "2027-01-02T12:39:46.027879+00:00"
+  },
+  {
+   "title": "UP pension hike: CM raises monthly payout to ₹1,500 for 1.32 crore beneficiaries",
+   "at": "2027-01-02T12:39:46.027881+00:00"
+  },
+  {
+   "title": "Millions Of Indians, Billions In Remittances: What The Iran War Means For India's Economy",
+   "at": "2027-01-02T12:39:46.027883+00:00"
+  },
+  {
+   "title": "World’s Biggest LNG Hub Goes Quiet: QatarEnergy Suspends All Port Operations Amid 'Direct Threat’",
+   "at": "2027-01-02T12:39:46.027885+00:00"
+  },
+  {
+   "title": "Don’t Film, Don’t Share: India Issues Advisories For Citizens In UAE, Bahrain, Oman As Iran War Flares",
+   "at": "2027-01-02T12:39:46.027887+00:00"
+  },
+  {
+   "title": "Merger news: Yes Bank important meeting on this date; SMBC merger, capital infusion on agenda - Info for shareholders",
+   "at": "2027-01-02T12:39:46.027889+00:00"
   }
  ],
  "edition": {
   "day": "2027-01-02",
-  "read": 146
+  "read": 171
  }
 }
