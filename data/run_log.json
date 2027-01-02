@@ -1,23 +1,6 @@
 {
   "runs": [
     {
-      "run_id": "2026-11-13T00:39:08.975827+05:30",
-      "status": "ok",
-      "posts_published": 0,
-      "policy_published": 0,
-      "items_seen": 1,
-      "items_evaluated": 0,
-      "items_skipped": 1,
-      "views_filtered": 0,
-      "more_reads": 0,
-      "learn_links_matched": 0,
-      "policy_seen": 0,
-      "policy_evaluated": 0,
-      "policy_skipped": 0,
-      "items_detail": [],
-      "policy_detail": []
-    },
-    {
       "run_id": "2026-11-13T02:35:28.663516+05:30",
       "status": "ok",
       "posts_published": 0,
@@ -36407,6 +36390,148 @@
         "call gemini-3.5-flash-lite": 12
       },
       "desk_notes": 12
+    },
+    {
+      "run_id": "2027-01-02T16:20:26.946032+05:30",
+      "status": "ok",
+      "posts_published": 9,
+      "policy_published": 1,
+      "items_seen": 31,
+      "items_evaluated": 9,
+      "items_skipped": 19,
+      "views_filtered": 3,
+      "learn_links_matched": 0,
+      "policy_seen": 3,
+      "policy_evaluated": 3,
+      "policy_skipped": 2,
+      "repeats_dropped": 5,
+      "items_detail": [
+        {
+          "title": "Central government employees could see take-home salary change from allowances",
+          "score": 6,
+          "gate": "Impact post",
+          "content_type": "news",
+          "persona": "salaried_taxpayer",
+          "category": null,
+          "actionability": 1,
+          "behavioral_risk": "medium"
+        },
+        {
+          "title": "First tax return filing season under Income Tax Act 2025 approaches",
+          "score": 7,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "salaried_taxpayer",
+          "category": null,
+          "actionability": 1,
+          "behavioral_risk": "medium"
+        },
+        {
+          "title": "Import tariff values for gold, silver and edible oils revised by CBIC",
+          "score": 9,
+          "gate": "Impact post + Premium + Blog",
+          "content_type": "news",
+          "persona": "long_term_investor",
+          "category": "macro",
+          "actionability": 1,
+          "behavioral_risk": "medium"
+        },
+        {
+          "title": "Your Suryoday Small Finance Bank internet banking is temporarily suspended",
+          "score": 9,
+          "gate": "Impact post + Premium + Blog",
+          "content_type": "news",
+          "persona": "new_investor",
+          "category": "regulatory",
+          "actionability": 2,
+          "behavioral_risk": "medium"
+        },
+        {
+          "title": "You can change your JEE Main 2027 exam city by January 4",
+          "score": 9,
+          "gate": "Impact post + Premium + Blog",
+          "content_type": "news",
+          "persona": "new_investor",
+          "category": null,
+          "actionability": 2,
+          "behavioral_risk": "medium"
+        },
+        {
+          "title": "Your flights to the Middle East may be affected by cancellations",
+          "score": 9,
+          "gate": "Impact post + Premium + Blog",
+          "content_type": "news",
+          "persona": "new_investor",
+          "category": "macro",
+          "actionability": 2,
+          "behavioral_risk": "medium"
+        },
+        {
+          "title": "Delhi Metro Yellow Line faces delay as services hit",
+          "score": 7,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "new_investor",
+          "category": "behavioral",
+          "actionability": 1,
+          "behavioral_risk": "low"
+        },
+        {
+          "title": "US suspends transit support through Hormuz after strikes",
+          "score": 6,
+          "gate": "Impact post",
+          "content_type": "news",
+          "persona": "long_term_investor",
+          "category": "macro",
+          "actionability": 1,
+          "behavioral_risk": "medium"
+        },
+        {
+          "title": "Telecom sector submits Budget proposals on 5G and satellite internet",
+          "score": 6,
+          "gate": "Impact post",
+          "content_type": "news",
+          "persona": "long_term_investor",
+          "category": "macro",
+          "actionability": 1,
+          "behavioral_risk": "low"
+        }
+      ],
+      "policy_detail": [
+        {
+          "title": "",
+          "score": 1,
+          "effect": "",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "",
+          "score": 1,
+          "effect": "",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "\u0911\u0928\u0932\u093e\u0907\u0928 \u0938\u0941\u0930\u0915\u094d\u0937\u093e \u092a\u0930\u093e\u092e\u0930\u094d\u0936 \u092a\u0930 31 \u091c\u0928\u0935\u0930\u0940 \u0924\u0915 \u092d\u0947\u091c\u0947\u0902 \u0905\u092a\u0928\u0947 \u0938\u0941\u091d\u093e\u0935",
+          "score": 6,
+          "effect": "must_do",
+          "gate": "Policy Desk",
+          "ministry": "\u0907\u0932\u0947\u0915\u094d\u091f\u094d\u0930\u093e\u0928\u093f\u0915\u094d\u0938 \u090f\u0935\u0902 \u0906\u0908\u091f\u0940 \u092e\u0902\u0924\u094d\u0930\u093e\u0932\u092f",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        }
+      ],
+      "queued_news": 0,
+      "queued_policy": 0,
+      "ai": {
+        "call gemini-3.5-flash-lite": 8
+      },
+      "desk_notes": 6
     }
   ]
 }

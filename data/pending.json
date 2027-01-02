@@ -1,328 +1,37 @@
 {
  "news": [],
  "policy": [],
- "desk": [],
+ "desk": [
+  {
+   "url": "20270102-1618-your-flights-to-the-middle-east-may-be",
+   "title": "Your flights to the Middle East may be affected by cancellations",
+   "facts": "Your flights to the Middle East may be affected by cancellations\nSeveral airlines have cancelled their flights following US-Israeli strikes on Iran. This sudden disruption has raised questions about what happens to booked flight tickets and refund options for travellers.\nSeveral airlines have cancelled their flight services following recent strikes.\nTravellers holding flight tickets to or through the Middle East.\nCancellations follow US-Israeli strikes on Iran.\nMultiple airlines have halted services.\nYour travel plans may get delayed or cancelled, requiring you to look into refunds or alternative arrangements with airlines.",
+   "queued_at": "2027-01-02T10:50:26.940862+00:00",
+   "attempts": 1
+  },
+  {
+   "url": "20270102-1618-delhi-metro-yellow-line-faces-delay-as-services",
+   "title": "Delhi Metro Yellow Line faces delay as services hit",
+   "facts": "Delhi Metro Yellow Line faces delay as services hit\nDelhi Metro's Yellow Line faced delay on Saturday. Services were hit for three hours. Commuters experienced slow movement and longer waiting times.\nServices on the Delhi Metro Yellow Line faced delays on Saturday.\nDaily commuters using the Delhi Metro Yellow Line.\nAffected line: Yellow Line\nDuration: Three hours\nDay: Saturday\nTravel plans for the day get disrupted, requiring commuters to find alternate transport.\n3: hours of service disruption",
+   "queued_at": "2027-01-02T10:50:26.940885+00:00",
+   "attempts": 1
+  },
+  {
+   "url": "20270102-1618-us-suspends-transit-support-through-hormuz-after-strikes",
+   "title": "US suspends transit support through Hormuz after strikes",
+   "facts": "US suspends transit support through Hormuz after strikes\nIran strikes resumed, prompting the United States to suspend transit support for the Hormuz chokepoint. Shipowners were told that safety of crews or vessels cannot be guaranteed.\nShipowners have been told that transit support through the chokepoint is suspended following renewed strikes.\nExporters, importers, and businesses reliant on global shipping routes.\nLocation: Hormuz chokepoint\nReason: Resumption of strikes\nDecision: Transit support suspended\nDisruptions in major shipping lanes can increase transport costs and influence inflation.",
+   "queued_at": "2027-01-02T10:50:26.940890+00:00",
+   "attempts": 1
+  },
+  {
+   "url": "20270102-1618-telecom-sector-submits-budget-proposals-on-5g-and",
+   "title": "Telecom sector submits Budget proposals on 5G and satellite internet",
+   "facts": "Telecom sector submits Budget proposals on 5G and satellite internet\nThe Cellular Operators Association of India has submitted its proposal outlining what telecom companies want on 5G, satellite internet, and levies ahead of Budget 2027.\nThe Cellular Operators Association of India has submitted its proposals for the upcoming Budget.\nAnyone using mobile networks, 5G services, or satellite internet.\nBody: Cellular Operators Association of India\nFocus areas: 5G, satellite internet, levies\nEvent: Budget 2027 submissions\nBudget decisions on levies and spectrum rules can shape the cost and reach of digital services for households.",
+   "queued_at": "2027-01-02T10:50:26.940895+00:00",
+   "attempts": 1
+  }
+ ],
  "recent_titles": [
-  {
-   "title": "Ten financial habits to fix before the new year starts",
-   "at": "2026-12-30T08:44:08.000916+00:00",
-   "headline": true
-  },
-  {
-   "title": "How to keep your money safe amid rising cyber threats",
-   "at": "2026-12-30T08:44:08.001298+00:00",
-   "headline": true
-  },
-  {
-   "title": "Government to decide interest rates for small savings schemes soon",
-   "at": "2026-12-30T08:44:08.001681+00:00",
-   "headline": true
-  },
-  {
-   "title": "Why your retirement goal might need more than one crore",
-   "at": "2026-12-30T08:44:08.002042+00:00",
-   "headline": true
-  },
-  {
-   "title": "How to declare foreign bank accounts under the new disclosure scheme",
-   "at": "2026-12-30T08:44:08.002424+00:00",
-   "headline": true
-  },
-  {
-   "title": "No decision yet on changing stock market tax rules",
-   "at": "2026-12-30T08:44:08.003105+00:00",
-   "headline": true
-  },
-  {
-   "title": "Check your bank account settings to stay safe in 2027",
-   "at": "2026-12-30T08:44:08.003470+00:00",
-   "headline": true
-  },
-  {
-   "title": "Uttar Pradesh women to receive ₹10,000 under CM Kamal Yojana",
-   "at": "2026-12-30T08:44:08.003891+00:00",
-   "headline": true
-  },
-  {
-   "title": "UPI payments to merchants hit ₹9.6 lakh crore in November",
-   "at": "2026-12-30T08:44:08.004480+00:00",
-   "headline": true
-  },
-  {
-   "title": "Atal Pension Yojana reaches 10 crore subscribers for retirement security",
-   "at": "2026-12-30T08:44:08.004871+00:00",
-   "headline": true
-  },
-  {
-   "title": "New income tax rules for 2026: What you need to know",
-   "at": "2026-12-30T08:44:08.005242+00:00",
-   "headline": true
-  },
-  {
-   "title": "New RBI rules for gold loans: What you should know",
-   "at": "2026-12-30T08:44:08.005611+00:00",
-   "headline": true
-  },
-  {
-   "title": "Protect yourself from investment scams on WhatsApp and Telegram",
-   "at": "2026-12-30T08:44:08.006502+00:00",
-   "headline": true
-  },
-  {
-   "title": "New banking and loan rules start in January 2027",
-   "at": "2026-12-30T08:44:08.006889+00:00",
-   "headline": true
-  },
-  {
-   "title": "Tribunal rules against GST on housing society maintenance",
-   "at": "2026-12-30T08:44:08.007278+00:00",
-   "headline": true
-  },
-  {
-   "title": "MH-SET 2026 results are out; check your scorecards",
-   "at": "2026-12-30T08:44:08.007669+00:00",
-   "headline": true
-  },
-  {
-   "title": "Micron shares fall 4.5% for seventh straight session: What's behind the decline?",
-   "at": "2026-12-30T08:44:08.007800+00:00"
-  },
-  {
-   "title": "Critical Metals stock jumps: Why the Greenland rare-earth developer is back in focus",
-   "at": "2026-12-30T08:44:08.007802+00:00"
-  },
-  {
-   "title": "Want to ride the 2027 market rally? Axis Direct names 9 stocks with up to 54% upside",
-   "at": "2026-12-30T08:44:08.007803+00:00"
-  },
-  {
-   "title": "Investors seek new winners on D-Street as blue-chip bets unravel",
-   "at": "2026-12-30T08:44:08.007804+00:00"
-  },
-  {
-   "title": "HEG Advanced Materials among 5 stocks closing below VWAP. Do you own any?",
-   "at": "2026-12-30T08:44:08.007806+00:00"
-  },
-  {
-   "title": "​Stocks to buy in 2027: Motilal Oswal raises earnings estimates for BSE, NSE, 2 other capital market stocks. Check target prices",
-   "at": "2026-12-30T08:44:08.007807+00:00"
-  },
-  {
-   "title": "HUDCO among 6 stocks showing RSI Trending Up",
-   "at": "2026-12-30T08:44:08.007808+00:00"
-  },
-  {
-   "title": "Don’t buy the rally, buy the goal",
-   "at": "2026-12-30T08:44:08.007809+00:00"
-  },
-  {
-   "title": "Investors’ costly mistakes of 2026: A lesson in behaviour",
-   "at": "2026-12-30T08:44:08.007810+00:00"
-  },
-  {
-   "title": "WhatsApp SIM binding, UPI alerts, cyber fraud compensation, online shopping: 8 new money rules from 1 January 2027",
-   "at": "2026-12-30T08:44:08.007818+00:00"
-  },
-  {
-   "title": "Gold rate today Tanishq vs Malabar vs Kalyan Jewellers vs Joyalukkas December 30, Wednesday: How much does 22k gold cost",
-   "at": "2026-12-30T08:44:08.007819+00:00"
-  },
-  {
-   "title": "Gold, silver prices today, 30 December: Check retail rates of 24K, 22K gold, 999 silver in Delhi, Mumbai and Kolkata",
-   "at": "2026-12-30T08:44:08.007820+00:00"
-  },
-  {
-   "title": "How climate change is putting microfinance lenders and poor borrowers under pressure",
-   "at": "2026-12-30T08:44:08.007821+00:00"
-  },
-  {
-   "title": "Roast your 2026 finances: 8 warning signs your money management needs a reality check",
-   "at": "2026-12-30T08:44:08.007822+00:00"
-  },
-  {
-   "title": "New money rules from January 1: Banking rules, fraud compensation, credit card charges and more",
-   "at": "2026-12-30T08:44:08.007823+00:00"
-  },
-  {
-   "title": "Why Indians now buy their first home at 40, not 36: How prices, inflation and later marriages changed the timeline",
-   "at": "2026-12-30T08:44:08.007824+00:00"
-  },
-  {
-   "title": "AI-linked cyber risks for India's banks: What experts say and what customers can do",
-   "at": "2026-12-30T08:44:08.007825+00:00"
-  },
-  {
-   "title": "Gold, silver today: Check latest MCX rates, market outlook",
-   "at": "2026-12-30T08:44:08.007827+00:00"
-  },
-  {
-   "title": "Where do affluent Indians park their wealth? Kotak Bank decodes HNI trends in 2026",
-   "at": "2026-12-30T08:44:08.007827+00:00"
-  },
-  {
-   "title": "Jio Financial confirms Jio Payments Bank cyber incident on Dec 19; corrective action completed",
-   "at": "2026-12-30T08:44:08.007829+00:00"
-  },
-  {
-   "title": "DA, DR hike every three months? Centre clarifies its stand in Rajya Sabha",
-   "at": "2026-12-30T08:44:08.007830+00:00"
-  },
-  {
-   "title": "8th Pay Commission announces Andaman visit on Feb 2: Last date to apply, other details",
-   "at": "2026-12-30T08:44:08.007830+00:00"
-  },
-  {
-   "title": "Parliamentary panel seeks RBI framework to monitor banks' crypto exposure, time-bound review of account freezes",
-   "at": "2026-12-30T08:44:08.007831+00:00"
-  },
-  {
-   "title": "Yearender 2026: Investment trends, key lessons and 5 financial resolutions for 2027",
-   "at": "2026-12-30T08:44:08.007832+00:00"
-  },
-  {
-   "title": "Arshad Warsi's Special Note For Shah Rukh Khan And Suhana Khan After King Release",
-   "at": "2026-12-30T08:44:08.007833+00:00"
-  },
-  {
-   "title": "Ajay Devgn, Rohit Shetty And Golmaal 5 Cast To Join Kapil Sharma For New Year Special Episode",
-   "at": "2026-12-30T08:44:08.007834+00:00"
-  },
-  {
-   "title": "NCERT Rewrites Class 10 Political Science Textbook, Brings Operation Sindoor And Dharma Into Classrooms",
-   "at": "2026-12-30T08:44:08.007835+00:00"
-  },
-  {
-   "title": "Mahindra Beacon Teased Ahead Of January 11 Unveiling: Soft-Close Doors, Frameless Windows And More Revealed",
-   "at": "2026-12-30T08:44:08.007836+00:00"
-  },
-  {
-   "title": "How Much Monthly Salary Do You Need To Buy A 650-Sq-Ft Home In 50 Indian Cities? Influencer Weighs In",
-   "at": "2026-12-30T08:44:08.007837+00:00"
-  },
-  {
-   "title": "Stock Market Today: Sensex Crashes Over 1,100 Points From Day's High, Nifty 50 Below 25,100; BSE, Jio Finance Top Losers",
-   "at": "2026-12-30T08:44:08.007838+00:00"
-  },
-  {
-   "title": "Uday Kotak Reacts To Microsoft AI CEO's 15 Predictions: 'Hope Human Has Enough Sense To Keep Final Levers Of Control'",
-   "at": "2026-12-30T08:44:08.007839+00:00"
-  },
-  {
-   "title": "'Judge-In-The-Loop Is Mandatory': Delhi High Court Sets Aside Rs.1 Crore Decree Over AI Use In Akasa Air Case",
-   "at": "2026-12-30T08:44:08.007840+00:00"
-  },
-  {
-   "title": "BITSAT 2027 Registrations Open For Four Campuses, Two Attempts To Cost Up To Rs 9,250",
-   "at": "2026-12-30T08:44:08.007841+00:00"
-  },
-  {
-   "title": "Caught On Camera: Girl Pulled Out Of School Bus Amid Parents' Dispute In Greater Noida",
-   "at": "2026-12-30T08:44:08.007842+00:00"
-  },
-  {
-   "title": "Kangana Ranaut, R Madhavan Reunite For Psychological Thriller 'Circle'; Release Date Out",
-   "at": "2026-12-30T08:44:08.007843+00:00"
-  },
-  {
-   "title": "Sharad Pawar's Journey To Unfold On Big Screen: Supriya Sule Unveils First Look Of Biopic On 'Baba'",
-   "at": "2026-12-30T08:44:08.007844+00:00"
-  },
-  {
-   "title": "Gold Investment Strategy 2027: How Much Yellow Metal Should Your Portfolio Hold? Experts Explain",
-   "at": "2026-12-30T08:44:08.007845+00:00"
-  },
-  {
-   "title": "Down 33% In One Month: Multibagger Condom Maker's Stock Falls Another 26%: What's Behind The Sudden Fall? Explained",
-   "at": "2026-12-30T08:44:08.007846+00:00"
-  },
-  {
-   "title": "Meet Ranjana Raj: How A Rs 15 Lakh Investment Became A Rs 3.5 Crore Waste-To-Wealth Business",
-   "at": "2026-12-30T08:44:08.007847+00:00"
-  },
-  {
-   "title": "Ghaziabad consumer panel directs NoBroker, Cherry Express to pay complainant ₹6,000 after misplacing his boxes",
-   "at": "2026-12-30T08:44:08.007848+00:00"
-  },
-  {
-   "title": "2026 year-end money check-up: 10 financial mistakes you should fix before entering 2027",
-   "at": "2026-12-30T08:44:08.007848+00:00"
-  },
-  {
-   "title": "AI-driven cyberattacks on Indian banks: Should investors move their money to cash or stay invested? What experts says",
-   "at": "2026-12-30T08:44:08.007849+00:00"
-  },
-  {
-   "title": "Small savings scheme interest rates Jan-Mar 2027: Will Finance Ministry announce PPF, SCSS, NSC rates by 31 December?",
-   "at": "2026-12-30T08:44:08.007850+00:00"
-  },
-  {
-   "title": "Is ₹1 crore enough for retirement in India? IIT Madras professor explains how inflation can push your needs to ₹4 crore",
-   "at": "2026-12-30T08:44:08.007851+00:00"
-  },
-  {
-   "title": "Omitted reporting UK bank account in India tax filing? Here is what you need to do",
-   "at": "2026-12-30T08:44:08.007852+00:00"
-  },
-  {
-   "title": "Pension revision 8th Pay Commission: What govt said in Lok Sabha on pension increase for employees | Full statement",
-   "at": "2026-12-30T08:44:08.007853+00:00"
-  },
-  {
-   "title": "Will Budget 2027 bring tax relief for stock market investors? Government responds on LTCG, STCG and STT",
-   "at": "2026-12-30T08:44:08.007855+00:00"
-  },
-  {
-   "title": "RBI banking changes: 7 rules on digital fraud, fixed deposits, UPI payments and ATM withdrawals to know before 2027",
-   "at": "2026-12-30T08:44:08.007856+00:00"
-  },
-  {
-   "title": "CM Kamal Yojana: 50 lakh more women to get ₹10,000 on Thursday, 31 Dec; step-by-step guide to check status, eligibility",
-   "at": "2026-12-30T08:44:08.007857+00:00"
-  },
-  {
-   "title": "Jio Financial Services reports cyber incident at payments bank unit",
-   "at": "2026-12-30T08:44:08.007858+00:00"
-  },
-  {
-   "title": "UPI merchant payments surge 25.6% to ₹9.6 lakh crore in November",
-   "at": "2026-12-30T08:44:08.007859+00:00"
-  },
-  {
-   "title": "Atal Pension Yojana crosses 10 crore enrolments, adds 1 crore subscribers at record pace",
-   "at": "2026-12-30T08:44:08.007860+00:00"
-  },
-  {
-   "title": "Income tax changes in 2026: 5 major updates taxpayers should know",
-   "at": "2026-12-30T08:44:08.007861+00:00"
-  },
-  {
-   "title": "Have a gold loan? 8 new RBI rules on valuation, loan limits and repayment you should know",
-   "at": "2026-12-30T08:44:08.007862+00:00"
-  },
-  {
-   "title": "Rising cyber threats in banking: How much can insurance help",
-   "at": "2026-12-30T08:44:08.007863+00:00"
-  },
-  {
-   "title": "PM-RAHAT scheme: 28,213 hospital claims disbursed; how cashless road accident treatment works",
-   "at": "2026-12-30T08:44:08.007864+00:00"
-  },
-  {
-   "title": "Zerodha flags WhatsApp, Telegram investment scams; explains how users can spot fraud",
-   "at": "2026-12-30T08:44:08.007865+00:00"
-  },
-  {
-   "title": "UPI alerts, RBI rules, credit card updates and ITR fees: 10 money changes to take effect in Jan 2027",
-   "at": "2026-12-30T08:44:08.007866+00:00"
-  },
-  {
-   "title": "Major Relief For Mumbai Flat Owners? Tribunal Rules Against GST On Housing Society Maintenance Dues",
-   "at": "2026-12-30T08:44:08.007867+00:00"
-  },
-  {
-   "title": "MH-SET 2026 Results Declared: 6.63% Clear Exam, Scorecards To Be Available From 6 PM Today",
-   "at": "2026-12-30T08:44:08.007868+00:00"
-  },
   {
    "title": "Three companies make their stock market debut on the NSE and BSE",
    "at": "2026-12-30T11:19:50.926043+00:00",
@@ -5150,10 +4859,179 @@
   {
    "title": "JKBOSE Class 12 Results 2026: Over 82,000 Students Get Winter Zone Scores",
    "at": "2027-01-02T08:33:41.792991+00:00"
+  },
+  {
+   "title": "Central government employees could see take-home salary change from allowances",
+   "at": "2027-01-02T10:50:01.596074+00:00",
+   "headline": true
+  },
+  {
+   "title": "First tax return filing season under Income Tax Act 2025 approaches",
+   "at": "2027-01-02T10:50:01.596645+00:00",
+   "headline": true
+  },
+  {
+   "title": "Import tariff values for gold, silver and edible oils revised by CBIC",
+   "at": "2027-01-02T10:50:01.597219+00:00",
+   "headline": true
+  },
+  {
+   "title": "Your Suryoday Small Finance Bank internet banking is temporarily suspended",
+   "at": "2027-01-02T10:50:01.597731+00:00",
+   "headline": true
+  },
+  {
+   "title": "You can change your JEE Main 2027 exam city by January 4",
+   "at": "2027-01-02T10:50:01.598264+00:00",
+   "headline": true
+  },
+  {
+   "title": "Your flights to the Middle East may be affected by cancellations",
+   "at": "2027-01-02T10:50:01.598791+00:00",
+   "headline": true
+  },
+  {
+   "title": "Delhi Metro Yellow Line faces delay as services hit",
+   "at": "2027-01-02T10:50:01.599329+00:00",
+   "headline": true
+  },
+  {
+   "title": "US suspends transit support through Hormuz after strikes",
+   "at": "2027-01-02T10:50:01.599849+00:00",
+   "headline": true
+  },
+  {
+   "title": "Telecom sector submits Budget proposals on 5G and satellite internet",
+   "at": "2027-01-02T10:50:01.600423+00:00",
+   "headline": true
+  },
+  {
+   "title": "Concurrent Gainers: 9 stocks that gain for 5 days in a row",
+   "at": "2027-01-02T10:50:01.600512+00:00"
+  },
+  {
+   "title": "Craftsman Automation, subsidiary hit by ransomware attack; production, dispatch unaffected",
+   "at": "2027-01-02T10:50:01.600515+00:00"
+  },
+  {
+   "title": "US Embassy In Riyadh On Fire After Being Struck At Least Twice, Say Officials",
+   "at": "2027-01-02T10:50:01.600517+00:00"
+  },
+  {
+   "title": "JEE Main 2027: Got Your 3rd Or 4th Exam City Preference? NTA Gives Another Chance",
+   "at": "2027-01-02T10:50:01.600518+00:00"
+  },
+  {
+   "title": "'Watching For Results': IDF Confirms Mojtaba Khamenei Was Target As 200 Aircraft Pound Iran",
+   "at": "2027-01-02T10:50:01.600529+00:00"
+  },
+  {
+   "title": "Punjab Govt Jobs Cross 78,000 As CM Mann Issues Over 1,000 Appointment Letters",
+   "at": "2027-01-02T10:50:01.600531+00:00"
+  },
+  {
+   "title": "India’s Cheetah Count Touches 68 As Five Cubs Born At Kuno On New Year’s Day",
+   "at": "2027-01-02T10:50:01.600533+00:00"
+  },
+  {
+   "title": "Jhimma 3 Box Office Collection Day 1: Hemant Dhome's Sequel Gets A Decent Start After Strong Pre-Sales",
+   "at": "2027-01-02T10:50:01.600534+00:00"
+  },
+  {
+   "title": "'A Friend, Not A Hitler': Mohammed Shami's Cryptic Dig At Gautam Gambhir",
+   "at": "2027-01-02T10:50:01.600536+00:00"
+  },
+  {
+   "title": "KBC 18: Amitabh Bachchan Recalls How Shatrughan Sinha Refused To Take A Kick During Kaala Patthar’s Shoot",
+   "at": "2027-01-02T10:50:01.600537+00:00"
+  },
+  {
+   "title": "Planning A Dubai Holiday? How Iran War Could Affect Your Flights, Hotel Bookings And Travel Insurance",
+   "at": "2027-01-02T10:50:01.600538+00:00"
+  },
+  {
+   "title": "Did Putin Get Cheek Fillers? New Year Appearance Triggers Speculation",
+   "at": "2027-01-02T10:50:01.600540+00:00"
+  },
+  {
+   "title": "'Next Big Thing Is Going To Be Coaches': Lalit Modi Predicts New IPL Battle",
+   "at": "2027-01-02T10:50:01.600541+00:00"
+  },
+  {
+   "title": "Iran War: IndiGo cancels 102 flights to and from Middle East between January 2 and 3",
+   "at": "2027-01-02T10:50:01.600543+00:00"
+  },
+  {
+   "title": "Reality Box Office Collection Day 8: Kiran Abbavaram Film Records Over 100% Jump, Enters Rs 50 Crore Club",
+   "at": "2027-01-02T10:50:01.600544+00:00"
+  },
+  {
+   "title": "Best 3 stocks to buy: Sumeet Bagadia recommends Nestle, Axis Bank, Coal India shares | Targets, stoploss, market outlook",
+   "at": "2027-01-02T10:50:01.600545+00:00"
+  },
+  {
+   "title": "Stock split, bonus next week: Sheetal Cool Products, Stylam Industries shares in focus; check record date",
+   "at": "2027-01-02T10:50:01.600546+00:00"
+  },
+  {
+   "title": "US-Iran war, Dubai strike impact on Indian OMC Stocks: Indian Oil, BPCL, HPCL in focus on Monday; crude hits $90/barrel",
+   "at": "2027-01-02T10:50:01.600548+00:00"
+  },
+  {
+   "title": "Zepto's pre-IPO fundraising begins: Quick commerce startup raises ₹444 cr from 10 investors - Who are they? Full list",
+   "at": "2027-01-02T10:50:01.600549+00:00"
+  },
+  {
+   "title": "El Nino, freight activity push India’s diesel consumption to record 8.93 mt in December",
+   "at": "2027-01-02T10:50:01.600551+00:00"
+  },
+  {
+   "title": "Derivatives trading volumes likely to remain resilient despite VIX normalisation as activity sustains: Nuvama",
+   "at": "2027-01-02T10:50:01.600552+00:00"
+  },
+  {
+   "title": "Supply disruption in West Asia may see India lean towards Russia, Venezuela",
+   "at": "2027-01-02T10:50:01.600554+00:00"
+  },
+  {
+   "title": "8th Pay Commission: Beyond basic pay, these 4 allowances could impact central government employees' take-home salary",
+   "at": "2027-01-02T10:50:01.600555+00:00"
+  },
+  {
+   "title": "Income Tax Act, 2025: CBDT chief says first ITR filing season will test tax compliance simplification",
+   "at": "2027-01-02T10:50:01.600556+00:00"
+  },
+  {
+   "title": "CBIC revises gold, silver and edible oil import tariff values from 1 January 2027: What it means for your pocket",
+   "at": "2027-01-02T10:50:01.600558+00:00"
+  },
+  {
+   "title": "Suryoday Small Finance Bank suspends internet banking after detecting cyber incident",
+   "at": "2027-01-02T10:50:01.600559+00:00"
+  },
+  {
+   "title": "JEE Main 2027: Over 43,000 Aspirants Get Another Shot at Choosing Exam City, Deadline January 4",
+   "at": "2027-01-02T10:50:01.600560+00:00"
+  },
+  {
+   "title": "Middle East Travel Alert: What Happens To Your Flight Tickets If Airlines Cancel Services?",
+   "at": "2027-01-02T10:50:01.600562+00:00"
+  },
+  {
+   "title": "Delhi Metro’s Yellow Line Faces Delay As Services Hit For 3 Hours",
+   "at": "2027-01-02T10:50:01.600563+00:00"
+  },
+  {
+   "title": "US Suspends Hormuz Transit Support As Iran Strikes Resume",
+   "at": "2027-01-02T10:50:01.600564+00:00"
+  },
+  {
+   "title": "Budget 2027: What Telecom Companies Want On 5G, Satellite Internet And Levies",
+   "at": "2027-01-02T10:50:01.600565+00:00"
   }
  ],
  "edition": {
   "day": "2027-01-02",
-  "read": 110
+  "read": 146
  }
 }
