@@ -1,159 +1,6 @@
 {
   "runs": [
     {
-      "run_id": "2026-11-13T14:18:01.668642+05:30",
-      "status": "ok",
-      "posts_published": 3,
-      "policy_published": 2,
-      "items_seen": 25,
-      "items_evaluated": 3,
-      "items_skipped": 22,
-      "views_filtered": 0,
-      "more_reads": 0,
-      "learn_links_matched": 0,
-      "policy_seen": 13,
-      "policy_evaluated": 13,
-      "policy_skipped": 11,
-      "items_detail": [
-        {
-          "title": "Tesla and SpaceX merger rumors: What investors should know",
-          "score": 5,
-          "gate": "Impact post",
-          "content_type": "news",
-          "persona": "long_term_investor",
-          "category": "macro",
-          "actionability": 0,
-          "behavioral_risk": null
-        },
-        {
-          "title": "MSCI index rejig: How your portfolio might be affected",
-          "score": 5,
-          "gate": "Impact post",
-          "content_type": "news",
-          "persona": "mutual_fund_investor",
-          "category": "performance",
-          "actionability": 1,
-          "behavioral_risk": "low"
-        },
-        {
-          "title": "Bond yields rise: What this means for your debt investments",
-          "score": 8,
-          "gate": "Impact post + Premium",
-          "content_type": "news",
-          "persona": "fixed_income_investor",
-          "category": "macro",
-          "actionability": 1,
-          "behavioral_risk": "medium"
-        }
-      ],
-      "policy_detail": [
-        {
-          "title": "MHA extends ban on Islamic Research Foundation under UAPA",
-          "score": 3,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Home Affairs",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        },
-        {
-          "title": "PM address at golden jubilee of Prashanti Kutiram",
-          "score": 1,
-          "gate": "Skip entirely",
-          "ministry": "Prime Minister's Office",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        },
-        {
-          "title": "Overview of India's renewable energy journey",
-          "score": 2,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of New and Renewable Energy",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        },
-        {
-          "title": "NPPA mandates strict monitoring of Trade Margin Rationalization (TMR) for 137 anti-cancer drugs",
-          "score": 6,
-          "gate": "Policy Desk",
-          "ministry": "Ministry of Chemicals and Fertilizers",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        },
-        {
-          "title": "DIPAM participates in Special Campaign 6.0 for institutionalizing cleanliness",
-          "score": 2,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Finance",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        },
-        {
-          "title": "PM greetings on Chhath Mahaparv",
-          "score": 1,
-          "gate": "Skip entirely",
-          "ministry": "Prime Minister's Office",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        },
-        {
-          "title": "PM shares Sanskrit Subhashitam on life values",
-          "score": 1,
-          "gate": "Skip entirely",
-          "ministry": "Prime Minister's Office",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        },
-        {
-          "title": "PM visit to Manila, Philippines",
-          "score": 2,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of External Affairs",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        },
-        {
-          "title": "PM participates in Kisan Tak Bharat Krishi Sammelan 2026",
-          "score": 2,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Agriculture and Farmers Welfare",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        },
-        {
-          "title": "Proposed reforms in cab rental regulations to boost business and passenger services",
-          "score": 6,
-          "gate": "Policy Desk",
-          "ministry": "Ministry of Road Transport and Highways",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        },
-        {
-          "title": "India achieves 38% reduction in TB mortality and 94% treatment success rate",
-          "score": 3,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Health and Family Welfare",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        },
-        {
-          "title": "ANRF organizes IRG/EMEQ conclave at BRIC-NIPGR",
-          "score": 2,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Science and Technology",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        },
-        {
-          "title": "Over 20 lakh defence pensioners verify digital life certificates under Campaign 5.0",
-          "score": 3,
-          "gate": "Skip entirely",
-          "ministry": "Ministry of Defence",
-          "horizon": "Near-term (0-12M)",
-          "material": false
-        }
-      ]
-    },
-    {
       "run_id": "2026-11-13T17:01:45.788796+05:30",
       "status": "ok",
       "posts_published": 1,
@@ -36864,6 +36711,72 @@
         "call gemini-3.1-flash-lite": 1
       },
       "desk_notes": 3
+    },
+    {
+      "run_id": "2027-01-03T00:38:27.576138+05:30",
+      "status": "ok",
+      "posts_published": 4,
+      "policy_published": 0,
+      "items_seen": 15,
+      "items_evaluated": 4,
+      "items_skipped": 10,
+      "views_filtered": 1,
+      "learn_links_matched": 0,
+      "policy_seen": 0,
+      "policy_evaluated": 0,
+      "policy_skipped": 0,
+      "repeats_dropped": 2,
+      "items_detail": [
+        {
+          "title": "Court orders refund for failed holiday membership plan",
+          "score": 6,
+          "gate": "Impact post",
+          "content_type": "news",
+          "persona": "retail_borrower",
+          "category": "regulatory",
+          "actionability": 1,
+          "behavioral_risk": "medium"
+        },
+        {
+          "title": "UP households to get rooftop solar systems with 90% subsidy",
+          "score": 10,
+          "gate": "Impact post + Premium + Blog",
+          "content_type": "news",
+          "persona": "salaried_taxpayer",
+          "category": "regulatory",
+          "actionability": 2,
+          "behavioral_risk": "low"
+        },
+        {
+          "title": "Geopolitical tensions lead to flight disruptions and higher travel costs",
+          "score": 8,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "salaried_taxpayer",
+          "category": "macro",
+          "actionability": 1,
+          "behavioral_risk": "medium"
+        },
+        {
+          "title": "New rules for gold coin purity certification starting February 2027",
+          "score": 8,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "new_investor",
+          "category": "regulatory",
+          "actionability": 1,
+          "behavioral_risk": "medium"
+        }
+      ],
+      "policy_detail": [],
+      "queued_news": 0,
+      "queued_policy": 0,
+      "ai": {
+        "call gemini-3.5-flash-lite": 3,
+        "503 gemini-3.5-flash-lite": 2,
+        "call gemini-3.1-flash-lite": 3
+      },
+      "desk_notes": 4
     }
   ]
 }
