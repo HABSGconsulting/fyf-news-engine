@@ -1,34 +1,6 @@
 {
   "runs": [
     {
-      "run_id": "2026-11-13T07:40:53.739642+05:30",
-      "status": "ok",
-      "posts_published": 1,
-      "policy_published": 0,
-      "items_seen": 4,
-      "items_evaluated": 1,
-      "items_skipped": 2,
-      "views_filtered": 0,
-      "more_reads": 1,
-      "learn_links_matched": 0,
-      "policy_seen": 0,
-      "policy_evaluated": 0,
-      "policy_skipped": 0,
-      "items_detail": [
-        {
-          "title": "Bank branches closed today: Plan your visits accordingly",
-          "score": 6,
-          "gate": "Impact post",
-          "content_type": "news",
-          "persona": "retail_borrower",
-          "category": "regulatory",
-          "actionability": 1,
-          "behavioral_risk": "low"
-        }
-      ],
-      "policy_detail": []
-    },
-    {
       "run_id": "2026-11-13T09:06:06.885705+05:30",
       "status": "ok",
       "posts_published": 2,
@@ -36788,6 +36760,92 @@
         "503 gemini-3.1-flash-lite": 1
       },
       "desk_notes": 9
+    },
+    {
+      "run_id": "2027-01-02T22:08:53.713360+05:30",
+      "status": "ok",
+      "posts_published": 4,
+      "policy_published": 1,
+      "items_seen": 19,
+      "items_evaluated": 4,
+      "items_skipped": 11,
+      "views_filtered": 2,
+      "learn_links_matched": 0,
+      "policy_seen": 2,
+      "policy_evaluated": 2,
+      "policy_skipped": 1,
+      "repeats_dropped": 2,
+      "items_detail": [
+        {
+          "title": "Jammu and Kashmir begins advance lifting and distribution of three months' ration",
+          "score": 7,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "new_investor",
+          "category": "macro",
+          "actionability": 1,
+          "behavioral_risk": "low"
+        },
+        {
+          "title": "US operations against Iran will continue until military infrastructure is destroyed, says Trump",
+          "score": 6,
+          "gate": "Impact post",
+          "content_type": "news",
+          "persona": "long_term_investor",
+          "category": "macro",
+          "actionability": 0,
+          "behavioral_risk": null
+        },
+        {
+          "title": "Your cooking gas and fuel supplies face risks from Hormuz closure",
+          "score": 9,
+          "gate": "Impact post + Premium + Blog",
+          "content_type": "news",
+          "persona": "salaried_taxpayer",
+          "category": "macro",
+          "actionability": 1,
+          "behavioral_risk": "medium"
+        },
+        {
+          "title": "Property sales below circle rate require careful agreement records",
+          "score": 7,
+          "gate": "Impact post + Premium",
+          "content_type": "news",
+          "persona": "salaried_taxpayer",
+          "category": "taxation",
+          "actionability": 1,
+          "behavioral_risk": "medium"
+        }
+      ],
+      "policy_detail": [
+        {
+          "title": "",
+          "score": 1,
+          "effect": "",
+          "gate": "Skip entirely",
+          "ministry": "",
+          "horizon": "Near-term (0-12M)",
+          "material": false
+        },
+        {
+          "title": "West Asia flight disruptions prompt travel help and refunds",
+          "score": 7,
+          "effect": "entitled",
+          "gate": "Policy Desk",
+          "ministry": "\u0928\u093e\u0917\u0930 \u0935\u093f\u092e\u093e\u0928\u0928 \u092e\u0902\u0924\u094d\u0930\u093e\u0932\u092f",
+          "horizon": "Immediate",
+          "material": false
+        }
+      ],
+      "queued_news": 0,
+      "queued_policy": 0,
+      "ai": {
+        "call gemini-3.5-flash-lite": 7,
+        "503 gemini-3.5-flash-lite": 2,
+        "call gemini-3.1-flash-lite": 2,
+        "503 gemini-3.1-flash-lite": 2
+      },
+      "desk_notes": 5
     }
   ]
 }
